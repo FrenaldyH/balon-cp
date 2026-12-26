@@ -108,7 +108,7 @@ export function TreeStage({ panel }: { panel: TreePanel }) {
         {panel.nodes.map((n) => {
           const b = place(n.id)
           const a = n.parent === null ? b : place(n.parent)
-          return <Line key={n.id} d={`M${a.x} ${a.y} L${b.x} ${b.y}`} />
+          return <Line key={n.id} d={`M${a.x} ${a.y} L${b.x} ${b.y}`} tone={n.edge} />
         })}
         {panel.nodes.map((n) => (
           <Node key={n.id} {...n} {...place(n.id)} />
@@ -162,7 +162,8 @@ export function PlaneStage({ panel }: { panel: PlanePanel }) {
           <g key={p.id} className="cell" data-tone={p.tone} style={at(x(p.x), y(p.y))}>
             <circle r={9} />
             {p.text && (
-              <text x={16} y={-14} className="sub">
+              // Near the right edge the text goes to the left of the point.
+              <text x={p.x > 18 ? -16 : 16} y={-14} className="sub">
                 {p.text}
               </text>
             )}

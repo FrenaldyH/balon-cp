@@ -44,7 +44,8 @@ export interface TreePanel {
   /** Number of levels to reserve, so the height does not jump between steps. Filled in by toPlay. */
   levels?: number
   slots?: number
-  nodes: { id: number; parent: number | null; text: string | number; sub?: string; tone?: Tone }[]
+  /** `edge` colours the line to the parent. */
+  nodes: { id: number; parent: number | null; text: string | number; sub?: string; tone?: Tone; edge?: Tone }[]
   jumps?: { from: number; to: number; text: string }[]
 }
 

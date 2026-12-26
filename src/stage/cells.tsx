@@ -27,7 +27,8 @@ function Box({ cell, x, y, wall }: { cell: Cell; x: number; y: number; wall?: bo
 /** Row of cells, optionally with bars above them and named pointers below. */
 export function ArrayStage({ panel }: { panel: ArrayPanel }) {
   const { cells, bars, pointers } = panel
-  const slots = Math.max(panel.slots ?? cells.length, 1)
+  // One place alone is too narrow for the word "kosong".
+  const slots = panel.slots === 1 ? 2 : Math.max(panel.slots ?? cells.length, 1)
   const top = bars ? 116 : PAD
   const max = Math.max(1, ...cells.map((c) => Number(c.text) || 0))
   const h = top + SIZE + (panel.subs ? 22 : PAD) + (pointers ? 26 : 0)
