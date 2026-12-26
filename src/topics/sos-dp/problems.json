@@ -1,0 +1,84 @@
+[
+  {
+    "name": "SOS Bit Problem",
+    "url": "https://cses.fi/problemset/task/1654",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Tiga pertanyaan: bagian, yang memuat, dan yang beririsan.",
+    "via": {
+      "label": "USACO Guide: Sum over Subsets DP",
+      "url": "https://usaco.guide/plat/dp-sos"
+    }
+  },
+  {
+    "name": "Compatible Numbers",
+    "url": "https://codeforces.com/contest/165/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Cari satu bilangan yang AND-nya 0. Balik bitnya dulu.",
+    "via": {
+      "label": "USACO Guide: Sum over Subsets DP",
+      "url": "https://usaco.guide/plat/dp-sos"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "Vowels",
+    "url": "https://codeforces.com/contest/383/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Himpunan vokal dari 24 huruf.",
+    "via": {
+      "label": "USACO Guide: Sum over Subsets DP",
+      "url": "https://usaco.guide/plat/dp-sos"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "Jzzhu and Numbers",
+    "url": "https://codeforces.com/contest/449/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Banyak himpunan dengan AND 0: SOS lalu inklusi-eksklusi.",
+    "via": {
+      "label": "USACO Guide: Sum over Subsets DP",
+      "url": "https://usaco.guide/plat/dp-sos"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Bits And Pieces",
+    "url": "https://codeforces.com/contest/1208/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Simpan dua indeks terbesar untuk tiap mask.",
+    "via": {
+      "label": "USACO Guide: Sum over Subsets DP",
+      "url": "https://usaco.guide/plat/dp-sos"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Problem Setting",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1309",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Rantai himpunan yang makin besar, dihitung setingkat demi setingkat.",
+    "via": {
+      "label": "USACO Guide: Sum over Subsets DP",
+      "url": "https://usaco.guide/plat/dp-sos"
+    }
+  },
+  {
+    "name": "Wise Men (Hard Version)",
+    "url": "https://codeforces.com/contest/1326/problem/F2",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Kelompokkan pola menurut panjang bagiannya, lalu SOS di tiap panjang.",
+    "via": {
+      "label": "USACO Guide: Sum over Subsets DP",
+      "url": "https://usaco.guide/plat/dp-sos"
+    },
+    "rating": 3200
+  }
+]

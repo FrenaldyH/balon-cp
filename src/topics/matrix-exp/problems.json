@@ -1,0 +1,81 @@
+[
+  {
+    "name": "Fibonacci Numbers",
+    "url": "https://cses.fi/problemset/task/1722",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Matrix Exponentiation",
+      "url": "https://usaco.guide/plat/matrix-expo"
+    }
+  },
+  {
+    "name": "Graph Paths I",
+    "url": "https://cses.fi/problemset/task/1723",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Matriks ketetanggaan pangkat k = banyak jalur dengan k sisi.",
+    "via": {
+      "label": "USACO Guide: Matrix Exponentiation",
+      "url": "https://usaco.guide/plat/matrix-expo"
+    }
+  },
+  {
+    "name": "Graph Paths II",
+    "url": "https://cses.fi/problemset/task/1724",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Ganti tambah dan kali menjadi minimum dan tambah.",
+    "via": {
+      "label": "USACO Guide: Matrix Exponentiation",
+      "url": "https://usaco.guide/plat/matrix-expo"
+    }
+  },
+  {
+    "name": "Recursive Sequence",
+    "url": "https://www.spoj.com/problems/SEQ",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Rekurens umum dengan sampai 10 suku sebelumnya.",
+    "via": {
+      "label": "USACO Guide: Matrix Exponentiation",
+      "url": "https://usaco.guide/plat/matrix-expo"
+    }
+  },
+  {
+    "name": "Xor-sequences",
+    "url": "https://codeforces.com/contest/691/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Bentuk matriks dari pasangan yang boleh bersebelahan.",
+    "via": {
+      "label": "USACO Guide: Matrix Exponentiation",
+      "url": "https://usaco.guide/plat/matrix-expo"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Sasha and Array",
+    "url": "https://codeforces.com/contest/718/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Matriks sebagai titipan di segment tree.",
+    "via": {
+      "label": "USACO Guide: Matrix Exponentiation",
+      "url": "https://usaco.guide/plat/matrix-expo"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "COWBASIC",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=746",
+    "judge": "USACO Platinum",
+    "level": 4,
+    "note": "Program bertingkat diterjemahkan menjadi perkalian matriks.",
+    "via": {
+      "label": "USACO Guide: Matrix Exponentiation",
+      "url": "https://usaco.guide/plat/matrix-expo"
+    }
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "name": "Prime Multiples",
+    "url": "https://cses.fi/problemset/task/2185",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, dengan n sampai 10¹⁸ dan sampai 20 bilangan prima.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2185"
+    }
+  },
+  {
+    "name": "The Lottery",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1266",
+    "judge": "UVa 10325",
+    "level": 1,
+    "note": "Yang dicari bilangan yang tidak habis dibagi satu pun.",
+    "via": {
+      "label": "cp-algorithms: The Inclusion-Exclusion Principle",
+      "url": "https://cp-algorithms.com/combinatorics/inclusion-exclusion.html"
+    }
+  },
+  {
+    "name": "Cheerleaders",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2906",
+    "judge": "UVa 11806",
+    "level": 2,
+    "note": "Empat syarat: baris dan kolom tepi tidak boleh kosong.",
+    "via": {
+      "label": "cp-algorithms: The Inclusion-Exclusion Principle",
+      "url": "https://cp-algorithms.com/combinatorics/inclusion-exclusion.html"
+    }
+  },
+  {
+    "name": "Counting Coprime Pairs",
+    "url": "https://cses.fi/problemset/task/2417",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Banyak pasangan saling prima: jumlahkan menurut pembagi, tandanya dari faktor prima.",
+    "via": {
+      "label": "USACO Guide: Inclusion-Exclusion Principle",
+      "url": "https://usaco.guide/plat/PIE"
+    }
+  },
+  {
+    "name": "Grid 2",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_y",
+    "judge": "AtCoder Educational DP",
+    "level": 3,
+    "note": "Jalur yang menghindari dinding: kurangi menurut dinding pertama yang ditabrak.",
+    "via": {
+      "label": "cp-algorithms: The Inclusion-Exclusion Principle",
+      "url": "https://cp-algorithms.com/combinatorics/inclusion-exclusion.html"
+    }
+  },
+  {
+    "name": "Count GCD",
+    "url": "https://codeforces.com/contest/1750/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Banyak bilangan sampai batas tertentu yang saling prima dengan hasil bagi.",
+    "via": {
+      "label": "cp-algorithms: The Inclusion-Exclusion Principle",
+      "url": "https://cp-algorithms.com/combinatorics/inclusion-exclusion.html"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Counting Reorders",
+    "url": "https://cses.fi/problemset/task/2421",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Susun ulang huruf tanpa dua huruf sama bersebelahan.",
+    "via": {
+      "label": "USACO Guide: Inclusion-Exclusion Principle",
+      "url": "https://usaco.guide/plat/PIE"
+    }
+  },
+  {
+    "name": "Grid Completion",
+    "url": "https://cses.fi/problemset/task/2429",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Lengkapi grid supaya tiap baris dan kolom punya tepat satu A dan satu B.",
+    "via": {
+      "label": "USACO Guide: Inclusion-Exclusion Principle",
+      "url": "https://usaco.guide/plat/PIE"
+    }
+  },
+  {
+    "name": "Control Towers",
+    "url": "https://codeforces.com/contest/2073/problem/A",
+    "judge": "ICPC Asia Pacific Championship 2025",
+    "level": 5,
+    "note": "Hitung semua susunan empat menara, lalu buang yang menempati sel sama.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2025-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "GCDDCG",
+    "url": "https://codeforces.com/contest/2045/problem/K",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Himpunan dengan FPB 1, dihitung dengan fungsi Möbius.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2900
+  }
+]
