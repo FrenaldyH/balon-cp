@@ -1,3 +1,4 @@
+import { parseParents, randomParents } from '../../engine/graph.ts'
 import { parseInts } from '../../engine/input.ts'
 import { rand, toPlay } from '../../engine/run.ts'
 import type { Topic } from '../../engine/types.ts'
@@ -34,15 +35,12 @@ const topic: Topic = {
   sampleSmall: { parents: '1 1 2 4 4 5 6 7', pair: '9 8' },
   random: () => {
     const n = rand(9, 13)
-    const parents = Array.from({ length: n - 1 }, (_, i) => rand(Math.max(1, i - 1), i + 1))
+    const parents = randomParents(n, 3)
     const a = rand(2, n)
     return { parents: parents.join(' '), pair: `${a} ${((a + rand(1, n - 1) - 1) % n) + 1}` }
   },
   play: (raw) => {
-    const parents = parseInts(raw.parents, { name: 'Induk', min: 1, max: 15 }, 2, 15)
-    parents.forEach((p, i) => {
-      if (p > i + 1) throw new Error(`Induk simpul ${i + 2} adalah ${p}. Seharusnya bernomor lebih kecil dari ${i + 2}.`)
-    })
+    const parents = parseParents(raw.parents, 2, 15)
     const [a, b] = parseInts(raw.pair, { name: 'Dua simpul', min: 1, max: parents.length + 1 }, 2, 2)
     return toPlay(lca(parents, a, b), String)
   },

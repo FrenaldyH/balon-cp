@@ -1,5 +1,5 @@
 /** Input for graph topics: parsing and random graphs that stay easy to read. */
-import { parseRows } from './input.ts'
+import { parseInts, parseRows } from './input.ts'
 import { rand } from './run.ts'
 
 export type Edge = [from: number, to: number]
@@ -24,12 +24,24 @@ export function parseEdges(text: string | undefined, n: number, max: number, dir
   return rows
 }
 
-/** Lines of "u v", without weights or directions. */
-export function parsePairs(text: string | undefined, n: number, max: number): Edge[] {
+/** Lines of "u v", without weights. */
+export function parsePairs(text: string | undefined, n: number, max: number, directed = false): Edge[] {
   const rows = parseRows(text, { name: 'Sisi', min: 1, max: 99 }, 2, 1, max) as Edge[]
-  checkEdges(rows, n, false)
+  checkEdges(rows, n, directed)
   return rows
 }
+
+/** A tree with root 1: the parents of nodes 2, 3, 4, …, each with a smaller number than its child. */
+export function parseParents(text: string | undefined, minCount: number, maxCount: number): number[] {
+  const parents = parseInts(text, { name: 'Induk', min: 1, max: maxCount }, minCount, maxCount)
+  parents.forEach((p, i) => {
+    if (p > i + 1) throw new Error(`Induk simpul ${i + 2} adalah ${p}. Seharusnya bernomor lebih kecil dari ${i + 2}.`)
+  })
+  return parents
+}
+
+/** Parents for a random tree with n nodes. A small `reach` gives deep trees. */
+export const randomParents = (n: number, reach: number) => Array.from({ length: n - 1 }, (_, i) => rand(Math.max(1, i + 2 - reach), i + 1))
 
 /** Neighbours of nodes 1..n, smallest first. */
 export function neighbours(n: number, edges: Edge[]): number[][] {
