@@ -1,6 +1,6 @@
 # Balon
 
-Situs belajar algoritma competitive programming dalam bahasa Indonesia. Setiap topik punya panggung yang bisa diputar, dimundurkan, dan diberi input sendiri, lalu Gym berisi soal dari "pertama kali coba" sampai ICPC World Finals.
+Situs belajar algoritma competitive programming dalam bahasa Indonesia. Setiap topik punya panggung yang bisa diputar, dimundurkan, dan diberi input sendiri, lalu tabel soal latihan dari "pertama kali coba" sampai ICPC World Finals.
 
 Namanya dari tradisi ICPC: satu soal selesai, satu balon.
 
@@ -32,8 +32,8 @@ src/
   engine/              tipe data, pemutar langkah, pembaca input
   stage/               panggung: array, graf, tree, grid, bidang, teks, tabel
   topics/<id>/         satu folder per topik
-  pages/               halaman depan, topik, Gym, Kenali, Sumber
-  components/          balon, kode, tangga soal, pemanasan, pencarian
+  pages/               daftar materi, topik, Soal (`#/gym`), Kenali, Sumber
+  components/          logo, kode, tabel soal, sidebar, pemanasan, pencarian
   progress.ts          tanda AC di localStorage, ekspor dan impor
   index.css            warna dan semua gaya
 scripts/               isi perintah problems, status, dan test:cpp
@@ -50,7 +50,7 @@ Pilih topik dari `pnpm status`. Id-nya sudah ada di `src/curriculum.ts`. Contoh 
 1. **`src/topics/<id>/code.cpp`**: kode C++ yang tampil di halaman. Beri penanda `// @nama` di akhir baris yang akan menyala. Penanda dibuang sebelum kode ditampilkan atau disalin.
 2. **`src/topics/<id>/steps.ts`**: generator langkahnya. `line` diisi nama penanda tadi. `ask` (boleh kosong) adalah pertanyaan Tebak tentang apa yang terjadi berikutnya.
 3. **`src/topics/<id>/index.ts`**: teks, sumber, contoh input, dan batas input.
-4. **`src/topics/<id>/problems.json`**: tangga soal.
+4. **`src/topics/<id>/problems.json`**: soal latihan per tingkat.
 5. **`tests/cpp/<id>.cpp`**: membandingkan `code.cpp` dengan brute force.
 6. **Tes langkah**: di `tests/dasar.test.ts` untuk topik tingkat Dasar, atau satu berkas baru per tingkat. `tests/topics.test.ts` berisi 12 topik pertama, dan `tests/helpers.ts` alat bersama. Tambahkan brute force untuk hasil akhir generator, dan periksa bahwa jawaban `ask` cocok dengan langkah sesudahnya.
 
@@ -76,4 +76,4 @@ Setiap push ke `main` menjalankan lint, tes, dan build, lalu menerbitkan `dist/`
 
 Teks, gambar, dan kode ditulis sendiri. Faktanya diperiksa ke [USACO Guide](https://usaco.guide/) (CC BY-NC-SA 4.0), [cp-algorithms](https://cp-algorithms.com/) (CC BY-SA 4.0), dan pembahasan resmi ICPC. Soal hanya ditautkan, tidak disalin. Daftar lengkapnya ada di halaman Sumber.
 
-Font [Bricolage Grotesque](https://fontsource.org/fonts/bricolage-grotesque) dan [Atkinson Hyperlegible](https://fontsource.org/fonts/atkinson-hyperlegible-next) memakai lisensi SIL Open Font License 1.1.
+Font [Atkinson Hyperlegible](https://fontsource.org/fonts/atkinson-hyperlegible-next) memakai lisensi SIL Open Font License 1.1.
