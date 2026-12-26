@@ -44,6 +44,11 @@ const SIGNS = [
   { text: '"Jarak dua simpul di tree, 200.000 pertanyaan"', topic: 'lca', why: 'Jalurnya selalu lewat leluhur bersama terdekat.' },
   { text: '"Untuk semua bilangan sampai 10⁶, hitung banyak pembaginya"', topic: 'sieve', why: 'Lebih murah mencoret kelipatan daripada membagi.' },
   { text: '"Berapa kali kata ini muncul di teks sepanjang 10⁶?"', topic: 'kmp', why: 'Satu pola, dan teksnya hanya boleh dibaca sekali.' },
+  { text: '"Ada 1.000 kata terlarang. Mana saja yang muncul di teks ini?"', topic: 'aho-corasick', why: 'Banyak pola, tapi teksnya tetap cukup dibaca sekali.' },
+  { text: '"Berapa kata di kamus yang diawali huruf-huruf ini?"', topic: 'trie', why: 'Awalan yang sama cukup disimpan sekali.' },
+  { text: '"Ada berapa potongan berbeda dari string sepanjang 10⁵?"', topic: 'suffix-array', why: 'Akhiran yang terurut menaruh potongan kembar bersebelahan.' },
+  { text: '"Pilih beberapa angka supaya XOR-nya sebesar mungkin"', topic: 'xor-basis', why: 'Boleh memilih bebas, jadi paling banyak 60 angka yang penting.' },
+  { text: '"Dua pemain bergantian, dan keduanya bermain sempurna"', topic: 'game-theory', why: 'Posisi kalah adalah yang semua langkahnya menuju posisi menang.' },
   { text: '"Pagar terpendek yang mengelilingi semua pohon"', topic: 'convex-hull', why: 'Bentuk cembung terkecil yang memuat semua titik.' },
 ]
 
