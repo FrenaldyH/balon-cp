@@ -2,8 +2,8 @@
 import { useId, useState, type SyntheticEvent } from 'react'
 import type { Raw, Topic } from '../engine/types.ts'
 
-/** Commas, extra spaces and the typographic minus all count as the same answer. */
-const normal = (s: string) => s.replace(/−/g, '-').split(/[\s,]+/).filter(Boolean).join(' ')
+/** Commas, points, extra spaces and the typographic minus all count as the same answer. */
+const normal = (s: string) => s.replace(/−/g, '-').split(/[\s,.]+/).filter(Boolean).join(' ')
 
 export function Warmup({ topic, onShow }: { topic: Topic; onShow: (raw: Raw) => void }) {
   const [raw, setRaw] = useState(topic.random)
