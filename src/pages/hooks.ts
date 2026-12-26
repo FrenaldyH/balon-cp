@@ -5,7 +5,6 @@ import { loadTopic } from '../topics.ts'
 
 export function useTopic(id: string) {
   const [state, setState] = useState<{ id: string; topic?: Topic; failed?: boolean }>({ id })
-  const [attempt, setAttempt] = useState(0)
   useEffect(() => {
     let live = true
     loadTopic(id).then(
@@ -15,10 +14,9 @@ export function useTopic(id: string) {
     return () => {
       live = false
     }
-  }, [id, attempt])
+  }, [id])
   // Until the new topic arrives, the old one must not be shown under the new address.
-  const now = state.id === id ? state : { id }
-  return { ...now, retry: () => (setState({ id }), setAttempt((a) => a + 1)) }
+  return state.id === id ? state : { id, topic: undefined, failed: false }
 }
 
 export function useProblems() {

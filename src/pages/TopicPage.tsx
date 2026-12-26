@@ -13,7 +13,7 @@ import { startInput, useProblems, useTopic } from './hooks.ts'
 
 export function TopicPage({ id }: { id: string }) {
   const e = entry(id)!
-  const { topic, failed, retry } = useTopic(id)
+  const { topic, failed } = useTopic(id)
   usePageReady(`${e.title} | Balon`, Boolean(topic || failed))
   const order = CURRICULUM.filter((t) => built.has(t.id))
   const at = order.indexOf(e)
@@ -33,11 +33,12 @@ export function TopicPage({ id }: { id: string }) {
           </p>
         </div>
         <h1 tabIndex={-1}>{e.title}</h1>
+        {/* A full reload also helps after a new version went online, when the old file names are gone. */}
         {failed && (
           <p>
             Topik ini gagal dimuat. Periksa koneksi, lalu{' '}
-            <button type="button" onClick={retry}>
-              coba lagi
+            <button type="button" onClick={() => location.reload()}>
+              muat ulang
             </button>
           </p>
         )}

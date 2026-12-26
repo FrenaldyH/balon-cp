@@ -8,7 +8,7 @@ export const built = new Set(Object.keys(loaders).map(idOf))
 
 const cache = new Map<string, Promise<Topic>>()
 
-/** Loads a topic once and remembers it. A failed load is forgotten, so a retry can succeed. */
+/** Loads a topic once and remembers it. A failed load is forgotten, so opening the topic again can succeed. */
 export function loadTopic(id: string): Promise<Topic> {
   let found = cache.get(id)
   if (!found) {
