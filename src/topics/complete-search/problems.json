@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Maximum Distance",
+    "url": "https://codeforces.com/gym/102951/problem/A",
+    "judge": "CF",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "USACO Guide: Basic Complete Search",
+      "url": "https://usaco.guide/bronze/intro-complete"
+    }
+  },
+  {
+    "name": "Diamond Collector",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=639",
+    "judge": "USACO Bronze",
+    "level": 1,
+    "note": "Coba tiap berlian sebagai yang terkecil, lalu hitung yang masih boleh ikut.",
+    "via": {
+      "label": "USACO Guide: Basic Complete Search",
+      "url": "https://usaco.guide/bronze/intro-complete"
+    }
+  },
+  {
+    "name": "Daisy Chains",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1060",
+    "judge": "USACO Bronze",
+    "level": 2,
+    "note": "Coba semua subarray, lalu cek apakah ada bunga yang sama dengan rata-ratanya.",
+    "via": {
+      "label": "USACO Guide: Basic Complete Search",
+      "url": "https://usaco.guide/bronze/intro-complete"
+    }
+  },
+  {
+    "name": "Triangles",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1011",
+    "judge": "USACO Bronze",
+    "level": 3,
+    "note": "Tiga loop: titik siku, lalu teman di garis mendatar dan teman di garis tegak.",
+    "via": {
+      "label": "USACO Guide: Basic Complete Search",
+      "url": "https://usaco.guide/bronze/intro-complete"
+    }
+  },
+  {
+    "name": "Load Balancing",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=619",
+    "judge": "USACO Silver",
+    "level": 4,
+    "note": "Kandidat pagarnya hanya di dekat posisi sapi. Setelah satu pagar dipilih, pagar kedua cukup disapu.",
+    "via": {
+      "label": "USACO Guide: Basic Complete Search",
+      "url": "https://usaco.guide/bronze/intro-complete"
+    }
+  },
+  {
+    "name": "Easy As ABC",
+    "url": "https://codeforces.com/contest/1906/problem/A",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Enam loop untuk tiga sel. O(n⁶) aman karena n hanya 3.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 1000
+  },
+  {
+    "name": "Scrambled Scrabble",
+    "url": "https://codeforces.com/contest/2045/problem/A",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Coba semua banyak NG dan semua peran huruf Y, lalu hitung panjang katanya.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "E. Infiltration",
+    "url": "https://codeforces.com/gym/101205#E",
+    "judge": "World Finals 2012 (Codeforces Gym)",
+    "level": 6,
+    "note": "Jawabannya paling banyak 6, jadi semua himpunan kecil bisa dicoba. Cek tiap himpunan dengan bitmask.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2012",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2012-ICPC-World-Finals/finals2012solutions.pdf"
+    }
+  }
+]

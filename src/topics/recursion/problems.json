@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Creating Strings",
+    "url": "https://cses.fi/problemset/task/1622",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Buat semua urutan huruf yang berbeda.",
+    "via": {
+      "label": "USACO Guide: Complete Search with Recursion",
+      "url": "https://usaco.guide/bronze/complete-rec"
+    }
+  },
+  {
+    "name": "Apple Division",
+    "url": "https://cses.fi/problemset/task/1623",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Tiap apel masuk kelompok kiri atau kanan: 2ⁿ kemungkinan.",
+    "via": {
+      "label": "USACO Guide: Complete Search with Recursion",
+      "url": "https://usaco.guide/bronze/complete-rec"
+    }
+  },
+  {
+    "name": "Chessboard and Queens",
+    "url": "https://cses.fi/problemset/task/1624",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Persis algoritma di panggung, di papan 8 × 8.",
+    "via": {
+      "label": "USACO Guide: Complete Search with Recursion",
+      "url": "https://usaco.guide/bronze/complete-rec"
+    }
+  },
+  {
+    "name": "Beautiful Permutation II",
+    "url": "https://cses.fi/problemset/task/3175",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Mencari yang pertama menurut urutan kamus: potong cabang yang tidak mungkin selesai.",
+    "via": {
+      "label": "USACO Guide: Complete Search with Recursion",
+      "url": "https://usaco.guide/bronze/complete-rec"
+    }
+  },
+  {
+    "name": "Printing Sequences",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1493",
+    "judge": "USACO Bronze",
+    "level": 4,
+    "note": "Pecah barisan menjadi dua bagian, atau temukan pola yang berulang di dalamnya.",
+    "via": {
+      "label": "USACO Guide: Complete Search with Recursion",
+      "url": "https://usaco.guide/bronze/complete-rec"
+    }
+  },
+  {
+    "name": "C. Ceiling Function",
+    "url": "https://codeforces.com/gym/101242#C",
+    "judge": "World Finals 2016 (Codeforces Gym)",
+    "level": 6,
+    "note": "Bandingkan bentuk dua pohon: sama jika anak kirinya sama dan anak kanannya sama.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2016",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2016-ICPC-World-Finals/finals2016solutions.pdf"
+    }
+  }
+]

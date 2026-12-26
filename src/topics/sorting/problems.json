@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Distinct Numbers",
+    "url": "https://cses.fi/problemset/task/1621",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Urutkan, lalu hitung tempat nilai berganti.",
+    "via": {
+      "label": "USACO Guide: Introduction to Sorting",
+      "url": "https://usaco.guide/bronze/intro-sorting"
+    }
+  },
+  {
+    "name": "Playing in a Casino",
+    "url": "https://codeforces.com/contest/1808/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Urutkan tiap kolom, lalu hitung sumbangan tiap elemen pada jumlah selisih.",
+    "via": {
+      "label": "USACO Guide: Introduction to Sorting",
+      "url": "https://usaco.guide/bronze/intro-sorting"
+    },
+    "rating": 1200
+  },
+  {
+    "name": "The Smallest String Concatenation",
+    "url": "https://codeforces.com/contest/632/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Pembandingnya bukan a < b, melainkan a + b < b + a.",
+    "via": {
+      "label": "USACO Guide: Custom Comparators and Coordinate Compression",
+      "url": "https://usaco.guide/silver/sorting-custom"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Correct Placement",
+    "url": "https://codeforces.com/contest/1472/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Urutkan menurut satu sisi, lalu bawa minimum sisi lainnya.",
+    "via": {
+      "label": "USACO Guide: Custom Comparators and Coordinate Compression",
+      "url": "https://usaco.guide/silver/sorting-custom"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Out of Sorts",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=834",
+    "judge": "USACO Silver",
+    "level": 4,
+    "note": "Banyak putaran bubble sort, tanpa menjalankannya: lihat seberapa jauh tiap elemen harus pindah.",
+    "via": {
+      "label": "USACO Guide: Custom Comparators and Coordinate Compression",
+      "url": "https://usaco.guide/silver/sorting-custom"
+    }
+  },
+  {
+    "name": "Xorderable Array",
+    "url": "https://codeforces.com/contest/2045/problem/J",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "XOR terkecil selalu muncul di antara tetangga setelah diurutkan.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "K. Stacking Plates",
+    "url": "https://codeforces.com/gym/101205#K",
+    "judge": "World Finals 2012 (Codeforces Gym)",
+    "level": 6,
+    "note": "Urutkan semua piring, lalu hitung pergantian tumpukan. Ukuran kembar ditangani dengan DP.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2012",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2012-ICPC-World-Finals/finals2012solutions.pdf"
+    }
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "name": "Karen and Coffee",
+    "url": "https://codeforces.com/contest/816/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Persis algoritma di panggung, lalu prefix sum sekali lagi untuk menjawab.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    },
+    "rating": 1400
+  },
+  {
+    "name": "Little Girl and Maximum Sum",
+    "url": "https://codeforces.com/contest/276/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Hitung berapa kali tiap posisi ditanya, lalu pasangkan dengan nilai terbesar.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    },
+    "rating": 1500
+  },
+  {
+    "name": "Greg and Array",
+    "url": "https://codeforces.com/contest/295/problem/A",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Dua lapis: update yang dikenai update.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    },
+    "rating": 1400
+  },
+  {
+    "name": "QED's Favorite Permutation",
+    "url": "https://codeforces.com/contest/2030/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Tiap elemen harus menyeberangi satu rentang; cari batas yang menghalanginya.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Painting the Barn",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=923",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Versi dua dimensi, digabung DP untuk memilih dua persegi panjang terbaik.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    }
+  },
+  {
+    "name": "Minesweeper String",
+    "url": "https://codeforces.com/contest/2206/problem/F",
+    "judge": "ICPC Asia Pacific Championship 2026",
+    "level": 5,
+    "note": "Salah satu dari empat kasusnya berupa selang lebar, yang ditumpuk dengan difference array.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2026",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2026-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2400
+  }
+]

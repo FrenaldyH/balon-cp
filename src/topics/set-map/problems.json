@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Distinct Numbers",
+    "url": "https://cses.fi/problemset/task/1621",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Masukkan semuanya ke set, cetak ukurannya.",
+    "via": {
+      "label": "USACO Guide: Introduction to Sets & Maps",
+      "url": "https://usaco.guide/bronze/intro-sets"
+    }
+  },
+  {
+    "name": "Associative Array",
+    "url": "https://judge.yosupo.jp/problem/associative_array",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Map dengan kunci sampai 10¹⁸, tanpa cerita.",
+    "via": {
+      "label": "USACO Guide: Introduction to Sets & Maps",
+      "url": "https://usaco.guide/bronze/intro-sets"
+    }
+  },
+  {
+    "name": "Sum of Two Values",
+    "url": "https://cses.fi/problemset/task/1640",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Persis algoritma di panggung, tapi cetak kedua indeksnya.",
+    "via": {
+      "label": "USACO Guide: Introduction to Sets & Maps",
+      "url": "https://usaco.guide/bronze/intro-sets"
+    }
+  },
+  {
+    "name": "Cities and States",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=667",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Kuncinya gabungan dua kode, lalu cari pasangan kode yang terbalik.",
+    "via": {
+      "label": "USACO Guide: Introduction to Sets & Maps",
+      "url": "https://usaco.guide/bronze/intro-sets"
+    }
+  },
+  {
+    "name": "Jury Marks",
+    "url": "https://codeforces.com/contest/831/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Coba nilai awal yang mungkin, lalu cek semua angka yang diingat dengan set.",
+    "via": {
+      "label": "USACO Guide: Introduction to Sets & Maps",
+      "url": "https://usaco.guide/bronze/intro-sets"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Into Blocks (easy version)",
+    "url": "https://codeforces.com/contest/1209/problem/G1",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Simpan kemunculan pertama dan terakhir tiap nilai, lalu potong menjadi blok.",
+    "via": {
+      "label": "USACO Guide: Introduction to Sets & Maps",
+      "url": "https://usaco.guide/bronze/intro-sets"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Boarding Queue",
+    "url": "https://codeforces.com/contest/2073/problem/L",
+    "judge": "ICPC Asia Pacific Championship 2025",
+    "level": 5,
+    "note": "Kumpulkan semua tetangga yang pernah ada, lalu hitung yang berbeda.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2025-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 1300
+  },
+  {
+    "name": "C. Nightmare Brother",
+    "url": "https://qoj.ac/contest/1109#C",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Set menghitung berapa kata berbeda yang mungkin.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "A. Azulejos",
+    "url": "https://codeforces.com/gym/102511#A",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Pasangkan tiap ubin dengan yang terpendek yang masih cukup, dengan pencarian di set.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]

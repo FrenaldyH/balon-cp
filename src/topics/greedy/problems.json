@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Movie Festival",
+    "url": "https://cses.fi/problemset/task/1629",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "USACO Guide: Greedy Algorithms with Sorting",
+      "url": "https://usaco.guide/silver/greedy-sorting"
+    }
+  },
+  {
+    "name": "Ferris Wheel",
+    "url": "https://cses.fi/problemset/task/1090",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Pasangkan anak terberat dengan yang teringan.",
+    "via": {
+      "label": "USACO Guide: Greedy Algorithms with Sorting",
+      "url": "https://usaco.guide/silver/greedy-sorting"
+    }
+  },
+  {
+    "name": "Tasks and Deadlines",
+    "url": "https://cses.fi/problemset/task/1630",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Urutan mana yang membuat jumlah waktu selesai paling kecil? Buktikan dengan menukar dua tugas.",
+    "via": {
+      "label": "USACO Guide: Greedy Algorithms with Sorting",
+      "url": "https://usaco.guide/silver/greedy-sorting"
+    }
+  },
+  {
+    "name": "Rest Stops",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=810",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Istirahat di tempat terenak yang masih di depan, bukan yang terdekat.",
+    "via": {
+      "label": "USACO Guide: Greedy Algorithms with Sorting",
+      "url": "https://usaco.guide/silver/greedy-sorting"
+    }
+  },
+  {
+    "name": "Yet Another Tournament",
+    "url": "https://codeforces.com/contest/1783/problem/C",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Kemenangan paling banyak ditentukan greedy; lawan di batasnya perlu dicek terpisah.",
+    "via": {
+      "label": "USACO Guide: Greedy Algorithms with Sorting",
+      "url": "https://usaco.guide/silver/greedy-sorting"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "F. Doubled GCD",
+    "url": "https://qoj.ac/contest/1109#F",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Selalu gabungkan dua kartu dengan faktor 2 paling sedikit.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "Time Display Stickers",
+    "url": "https://codeforces.com/contest/2206/problem/K",
+    "judge": "ICPC Asia Pacific Championship 2026",
+    "level": 5,
+    "note": "Isi dulu posisi yang pilihan stikernya paling sedikit.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2026",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2026-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 1300
+  },
+  {
+    "name": "L. Swap Space",
+    "url": "https://codeforces.com/gym/101242#L",
+    "judge": "World Finals 2016 (Codeforces Gym)",
+    "level": 6,
+    "note": "Dua kelompok dengan dua urutan berbeda; keduanya dibuktikan dengan menukar tetangga.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2016",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2016-ICPC-World-Finals/finals2016solutions.pdf"
+    }
+  },
+  {
+    "name": "H. Jet Lag",
+    "url": "https://codeforces.com/gym/105255#H",
+    "judge": "World Finals 2023 (Codeforces Gym)",
+    "level": 6,
+    "note": "Tidur hanya jika itu membuat bisa terjaga lebih lama, lalu rapikan jarak antar tidur.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2023",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2023-ICPC-World-Finals/finals2023solutions.pdf"
+    }
+  }
+]

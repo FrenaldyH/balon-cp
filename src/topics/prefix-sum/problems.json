@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Static Range Sum",
+    "url": "https://judge.yosupo.jp/problem/static_range_sum",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "USACO Guide: Introduction to Prefix Sums",
+      "url": "https://usaco.guide/silver/prefix-sums"
+    }
+  },
+  {
+    "name": "Breed Counting",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=572",
+    "judge": "USACO Silver",
+    "level": 1,
+    "note": "Tiga prefix sum, satu untuk tiap jenis sapi.",
+    "via": {
+      "label": "USACO Guide: Introduction to Prefix Sums",
+      "url": "https://usaco.guide/silver/prefix-sums"
+    }
+  },
+  {
+    "name": "Maximum Subarray Sum",
+    "url": "https://cses.fi/problemset/task/1643",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Untuk tiap ujung kanan, kurangi prefix terkecil di kirinya.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    }
+  },
+  {
+    "name": "Subarray Sums II",
+    "url": "https://cses.fi/problemset/task/1661",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Hitung prefix bernilai p − x yang sudah lewat, dengan map.",
+    "via": {
+      "label": "USACO Guide: Introduction to Prefix Sums",
+      "url": "https://usaco.guide/silver/prefix-sums"
+    }
+  },
+  {
+    "name": "Subarray Divisibility",
+    "url": "https://cses.fi/problemset/task/1662",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Dua prefix dengan sisa pembagian yang sama mengapit subarray yang habis dibagi.",
+    "via": {
+      "label": "USACO Guide: Introduction to Prefix Sums",
+      "url": "https://usaco.guide/silver/prefix-sums"
+    }
+  },
+  {
+    "name": "Good Subarrays",
+    "url": "https://codeforces.com/contest/1398/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Kurangi 1 dari tiap elemen; syaratnya berubah menjadi jumlah nol.",
+    "via": {
+      "label": "USACO Guide: Introduction to Prefix Sums",
+      "url": "https://usaco.guide/silver/prefix-sums"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Sums of Segments",
+    "url": "https://codeforces.com/contest/2026/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Prefix sum dari prefix sum, ditambah mencari blok dengan binary search.",
+    "via": {
+      "label": "USACO Guide: Introduction to Prefix Sums",
+      "url": "https://usaco.guide/silver/prefix-sums"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "M. Game Show",
+    "url": "https://qoj.ac/contest/1109#M",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Dua prefix sum pada jalur melingkar, setelah memastikan tidak ada siklus negatif.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  }
+]

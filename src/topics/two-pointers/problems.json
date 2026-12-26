@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Sum of Two Values",
+    "url": "https://cses.fi/problemset/task/1640",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Versi \"tepat x\" dari algoritma di panggung. Simpan indeks asalnya.",
+    "via": {
+      "label": "USACO Guide: Two Pointers",
+      "url": "https://usaco.guide/silver/two-pointers"
+    }
+  },
+  {
+    "name": "Books",
+    "url": "https://codeforces.com/contest/279/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Kedua penunjuk searah: perpanjang kanan, geser kiri saat waktunya habis.",
+    "via": {
+      "label": "USACO Guide: Two Pointers",
+      "url": "https://usaco.guide/silver/two-pointers"
+    },
+    "rating": 1400
+  },
+  {
+    "name": "Cellular Network",
+    "url": "https://codeforces.com/contest/702/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Dua daftar urut dengan satu penunjuk di masing-masing.",
+    "via": {
+      "label": "USACO Guide: Two Pointers",
+      "url": "https://usaco.guide/silver/two-pointers"
+    },
+    "rating": 1500
+  },
+  {
+    "name": "Sum of Three Values",
+    "url": "https://cses.fi/problemset/task/1641",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Tetapkan satu elemen, lalu two pointers untuk dua sisanya.",
+    "via": {
+      "label": "USACO Guide: Two Pointers",
+      "url": "https://usaco.guide/silver/two-pointers"
+    }
+  },
+  {
+    "name": "An impassioned circulation of affection",
+    "url": "https://codeforces.com/contest/814/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Untuk tiap warna, jendela dengan paling banyak m huruf yang dicat.",
+    "via": {
+      "label": "USACO Guide: Two Pointers",
+      "url": "https://usaco.guide/silver/two-pointers"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "MEX vs MED",
+    "url": "https://codeforces.com/contest/1744/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "MEX dan median sekaligus: perlebar jendela mengikuti posisi 0, 1, 2, dan seterusnya.",
+    "via": {
+      "label": "USACO Guide: Two Pointers",
+      "url": "https://usaco.guide/silver/two-pointers"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "H. Single Cut of Failure",
+    "url": "https://codeforces.com/gym/102482#H",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Dua penunjuk mengelilingi tepi pintu, sambil menghitung kabel yang setengah masuk.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Maximum Subarray Sum",
+    "url": "https://cses.fi/problemset/task/1643",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis dua cara di panggung. Kirim cara O(n²) dulu dan lihat TLE-nya, lalu kirim yang O(n).",
+    "via": {
+      "label": "Competitive Programmer's Handbook, bab 2",
+      "url": "https://cses.fi/book/book.pdf"
+    }
+  },
+  {
+    "name": "Maximum Distance",
+    "url": "https://codeforces.com/gym/102951/problem/A",
+    "judge": "CF",
+    "level": 1,
+    "note": "Hitung dulu putarannya: dengan batasan ini, O(n²) sudah cukup.",
+    "via": {
+      "label": "USACO Guide: Basic Complete Search",
+      "url": "https://usaco.guide/bronze/intro-complete"
+    }
+  },
+  {
+    "name": "Static Range Sum",
+    "url": "https://judge.yosupo.jp/problem/static_range_sum",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Menjumlah tiap rentang berarti O(nq), terlalu lambat. Cari persiapan yang membuat tiap pertanyaan O(1).",
+    "via": {
+      "label": "USACO Guide: Introduction to Prefix Sums",
+      "url": "https://usaco.guide/silver/prefix-sums"
+    }
+  },
+  {
+    "name": "Meet in the Middle",
+    "url": "https://cses.fi/problemset/task/1628",
+    "judge": "CSES",
+    "level": 3,
+    "note": "2⁴⁰ mustahil, tapi 2²⁰ dua kali mudah. Batasannya sendiri yang memberi petunjuk.",
+    "via": {
+      "label": "USACO Guide: (Optional) Meet In The Middle",
+      "url": "https://usaco.guide/gold/meet-in-the-middle"
+    }
+  },
+  {
+    "name": "M. Game Show",
+    "url": "https://qoj.ac/contest/1109#M",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Menjumlah langsung per ronde mendapat TLE; perlu persiapan supaya tiap ronde O(1).",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "F. Go with the Flow",
+    "url": "https://codeforces.com/gym/102482#F",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Mencoba semua panjang baris tampak O(n²L²). Soalnya adalah menemukan penghematan yang cukup.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]

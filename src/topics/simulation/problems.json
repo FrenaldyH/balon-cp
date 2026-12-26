@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Shell Game",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=891",
+    "judge": "USACO Bronze",
+    "level": 1,
+    "note": "Tukar isi array persis seperti ceritanya, untuk tiap posisi awal bola.",
+    "via": {
+      "label": "USACO Guide: Simulation",
+      "url": "https://usaco.guide/bronze/simulation"
+    }
+  },
+  {
+    "name": "Mixing Milk",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=855",
+    "judge": "USACO Bronze",
+    "level": 1,
+    "note": "Tuang secukupnya: yang pindah adalah yang lebih kecil dari isi dan sisa ruang.",
+    "via": {
+      "label": "USACO Guide: Simulation",
+      "url": "https://usaco.guide/bronze/simulation"
+    }
+  },
+  {
+    "name": "Speeding Ticket",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=568",
+    "judge": "USACO Bronze",
+    "level": 2,
+    "note": "Dua daftar ruas jalan; cara termudah adalah mengurainya per mil.",
+    "via": {
+      "label": "USACO Guide: Simulation",
+      "url": "https://usaco.guide/bronze/simulation"
+    }
+  },
+  {
+    "name": "Measuring Traffic",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=917",
+    "judge": "USACO Bronze",
+    "level": 3,
+    "note": "Simulasi dua kali, maju dan mundur, dengan selang kemungkinan, bukan satu nilai.",
+    "via": {
+      "label": "USACO Guide: Simulation",
+      "url": "https://usaco.guide/bronze/simulation"
+    }
+  },
+  {
+    "name": "Stuck in a Rut",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1061",
+    "judge": "USACO Bronze",
+    "level": 4,
+    "note": "Jangan simulasikan jam demi jam: urutkan pertemuan antar sapi.",
+    "via": {
+      "label": "USACO Guide: Simulation",
+      "url": "https://usaco.guide/bronze/simulation"
+    }
+  },
+  {
+    "name": "C. Nightmare Brother",
+    "url": "https://qoj.ac/contest/1109#C",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Untuk tiap petunjuk, anggap petunjuk itu bohong lalu susun ulang katanya.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "M. What Really Happened on Mars?",
+    "url": "https://codeforces.com/gym/101242#M",
+    "judge": "World Finals 2016 (Codeforces Gym)",
+    "level": 6,
+    "note": "Naskahnya sudah memberi algoritmanya. Yang diuji ketelitian menerapkan tiap aturan prioritas.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2016",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2016-ICPC-World-Finals/finals2016solutions.pdf"
+    }
+  }
+]

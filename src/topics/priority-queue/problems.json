@@ -1,0 +1,91 @@
+[
+  {
+    "name": "IPO",
+    "url": "https://leetcode.com/problems/ipo",
+    "judge": "LeetCode",
+    "level": 1,
+    "note": "Ambil proyek paling untung di antara yang modalnya sudah cukup.",
+    "via": {
+      "label": "USACO Guide: Priority Queues",
+      "url": "https://usaco.guide/silver/priority-queues"
+    }
+  },
+  {
+    "name": "Room Allocation",
+    "url": "https://cses.fi/problemset/task/1164",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Kamar mana yang kosong paling awal? Simpan waktu keluarnya di heap.",
+    "via": {
+      "label": "USACO Guide: Priority Queues",
+      "url": "https://usaco.guide/silver/priority-queues"
+    }
+  },
+  {
+    "name": "Convention II",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=859",
+    "judge": "USACO Silver",
+    "level": 2,
+    "note": "Dua urutan: waktu datang untuk masuk, senioritas untuk dilayani.",
+    "via": {
+      "label": "USACO Guide: Priority Queues",
+      "url": "https://usaco.guide/silver/priority-queues"
+    }
+  },
+  {
+    "name": "Packing Under Range Regulations",
+    "url": "https://atcoder.jp/contests/abc214/tasks/abc214_e",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Sapu kotak dari kiri; bola dengan batas kanan terkecil didahulukan.",
+    "via": {
+      "label": "USACO Guide: Priority Queues",
+      "url": "https://usaco.guide/silver/priority-queues"
+    }
+  },
+  {
+    "name": "Stick Divisions",
+    "url": "https://cses.fi/problemset/task/1161",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Bekerja mundur: gabungkan dua potongan terpendek.",
+    "via": {
+      "label": "USACO Guide: Priority Queues",
+      "url": "https://usaco.guide/silver/priority-queues"
+    }
+  },
+  {
+    "name": "Carrots for Rabbits",
+    "url": "https://codeforces.com/contest/1428/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Potong wortel yang penghematannya paling besar, satu potongan tiap kali.",
+    "via": {
+      "label": "USACO Guide: Priority Queues",
+      "url": "https://usaco.guide/silver/priority-queues"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "G. Greedy Knapsack",
+    "url": "https://qoj.ac/contest/989#G",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Simpan rentang kemungkinan di priority queue; hanya yang terbesar yang perlu disentuh.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "A. Balanced Diet",
+    "url": "https://codeforces.com/gym/101242#A",
+    "judge": "World Finals 2016 (Codeforces Gym)",
+    "level": 6,
+    "note": "Penjadwalan: di antara manisan yang boleh dibeli, ambil yang tenggatnya paling dekat.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2016",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2016-ICPC-World-Finals/finals2016solutions.pdf"
+    }
+  }
+]

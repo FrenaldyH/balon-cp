@@ -1,0 +1,96 @@
+[
+  {
+    "name": "Data Structures Fan",
+    "url": "https://codeforces.com/contest/1872/problem/E",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "XOR dua kelompok; membalik rentang sama dengan meng-XOR-kan rentangnya.",
+    "via": {
+      "label": "USACO Guide: Intro to Bitwise Operators",
+      "url": "https://usaco.guide/silver/intro-bitwise"
+    },
+    "rating": 1500
+  },
+  {
+    "name": "Powered Addition",
+    "url": "https://codeforces.com/contest/1338/problem/A",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Tiap detik satu bit: cari selisih terbesar, lalu hitung panjang bitnya.",
+    "via": {
+      "label": "USACO Guide: Intro to Bitwise Operators",
+      "url": "https://usaco.guide/silver/intro-bitwise"
+    },
+    "rating": 1500
+  },
+  {
+    "name": "AND, OR and square sum",
+    "url": "https://codeforces.com/contest/1368/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Pindahkan bit yang sama ke satu bilangan; jumlah kuadrat naik jika bit menumpuk.",
+    "via": {
+      "label": "USACO Guide: Intro to Bitwise Operators",
+      "url": "https://usaco.guide/silver/intro-bitwise"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Take a Guess",
+    "url": "https://codeforces.com/contest/1556/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Kuncinya a + b = (a XOR b) + 2 × (a AND b), untuk soal interaktif.",
+    "via": {
+      "label": "USACO Guide: Intro to Bitwise Operators",
+      "url": "https://usaco.guide/silver/intro-bitwise"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Ehab and another another xor problem",
+    "url": "https://codeforces.com/contest/1088/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Tentukan dua bilangan bit demi bit, dari bit tertinggi, lewat jawaban perbandingan.",
+    "via": {
+      "label": "USACO Guide: Intro to Bitwise Operators",
+      "url": "https://usaco.guide/silver/intro-bitwise"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "A. XOR Pairs",
+    "url": "https://qoj.ac/contest/989#A",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Hitung pasangan dengan melihat bit mana yang pertama kali dibalik.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "Bit Counting Sequence",
+    "url": "https://codeforces.com/contest/1938/problem/C",
+    "judge": "ICPC Asia Pacific Championship 2024",
+    "level": 5,
+    "note": "Turunnya banyak bit 1 dari y ke y + 1 memberi tahu ekor bilangan itu.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2024",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2024-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "E. Infiltration",
+    "url": "https://codeforces.com/gym/101205#E",
+    "judge": "World Finals 2012 (Codeforces Gym)",
+    "level": 6,
+    "note": "Tiap simpul menjadi satu bitmask, sehingga satu himpunan dicek dengan beberapa OR.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2012",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2012-ICPC-World-Finals/finals2012solutions.pdf"
+    }
+  }
+]
