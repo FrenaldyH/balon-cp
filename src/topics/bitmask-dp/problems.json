@@ -1,0 +1,102 @@
+[
+  {
+    "name": "O - Matching",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_o",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Seperti di panggung, tapi menghitung banyaknya cara.",
+    "via": {
+      "label": "AtCoder Educational DP",
+      "url": "https://atcoder.jp/contests/dp/tasks/dp_o"
+    }
+  },
+  {
+    "name": "Hamiltonian Flights",
+    "url": "https://cses.fi/problemset/task/1690",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Rute lewat semua kota: tambahkan kota terakhir ke keadaannya.",
+    "via": {
+      "label": "USACO Guide: Bitmask DP",
+      "url": "https://usaco.guide/gold/dp-bitmasks"
+    }
+  },
+  {
+    "name": "U - Grouping",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_u",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Pecah tiap himpunan menjadi satu kelompok dan sisanya, O(3ⁿ).",
+    "via": {
+      "label": "AtCoder Educational DP",
+      "url": "https://atcoder.jp/contests/dp/tasks/dp_u"
+    }
+  },
+  {
+    "name": "Elevator Rides",
+    "url": "https://cses.fi/problemset/task/1653",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Nilainya sepasang: banyak perjalanan, lalu berat di lift terakhir.",
+    "via": {
+      "label": "USACO Guide: Bitmask DP",
+      "url": "https://usaco.guide/gold/dp-bitmasks"
+    }
+  },
+  {
+    "name": "Uddered but not Herd",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1089",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "Himpunan huruf yang sudah ditempatkan di abjad baru. Hitung dulu banyak tiap pasangan huruf.",
+    "via": {
+      "label": "USACO Guide: Bitmask DP",
+      "url": "https://usaco.guide/gold/dp-bitmasks"
+    }
+  },
+  {
+    "name": "Team Building",
+    "url": "https://codeforces.com/contest/1316/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Urutkan penonton dulu, supaya yang tidak menjadi pemain dipilih secara greedy.",
+    "via": {
+      "label": "USACO Guide: Bitmask DP",
+      "url": "https://usaco.guide/gold/dp-bitmasks"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "Redistributing Gifts",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1209",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Hitung susunan siklus untuk tiap himpunan sapi, lalu kalikan kedua jenisnya.",
+    "via": {
+      "label": "USACO Guide: Bitmask DP",
+      "url": "https://usaco.guide/gold/dp-bitmasks"
+    }
+  },
+  {
+    "name": "A. Storing Eggs",
+    "url": "https://qoj.ac/contest/1109#A",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Bitmask kecil untuk isi dua kolom terakhir.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "C. Bus Tour",
+    "url": "https://codeforces.com/gym/101205#C",
+    "judge": "World Finals 2012 (Codeforces Gym)",
+    "level": 6,
+    "note": "Rute lewat semua hotel, dua kali, dengan setengah pertama yang sama. Bagi himpunannya di tengah.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2012",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2012-ICPC-World-Finals/finals2012solutions.pdf"
+    }
+  }
+]

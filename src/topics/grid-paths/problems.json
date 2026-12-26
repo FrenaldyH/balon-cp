@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Grid Paths I",
+    "url": "https://cses.fi/problemset/task/1638",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  },
+  {
+    "name": "H - Grid 1",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_h",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Soal yang sama, dengan grid sampai 1000 × 1000.",
+    "via": {
+      "label": "AtCoder Educational DP",
+      "url": "https://atcoder.jp/contests/dp/tasks/dp_h"
+    }
+  },
+  {
+    "name": "Array Description",
+    "url": "https://cses.fi/problemset/task/1746",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Gridnya tidak terlihat: posisi × nilai, dan tiap langkah nilainya berubah paling banyak 1.",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  },
+  {
+    "name": "Minimal Grid Path",
+    "url": "https://cses.fi/problemset/task/3359",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Mencari string terkecil. Maju per diagonal, dan simpan hanya sel yang masih seri.",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  },
+  {
+    "name": "Palindromic Paths",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=553",
+    "judge": "USACO Old Gold",
+    "level": 4,
+    "note": "Jalan dari dua ujung bersamaan. Keadaannya satu diagonal dan dua baris.",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  },
+  {
+    "name": "Swap",
+    "url": "https://atcoder.jp/contests/abc227/tasks/abc227_e",
+    "judge": "AtCoder",
+    "level": 4,
+    "note": "Banyak K, E, dan Y yang sudah dipakai menjadi tiga koordinat, ditambah banyak tukaran.",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  }
+]

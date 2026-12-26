@@ -1,0 +1,94 @@
+[
+  {
+    "name": "P - Independent Set",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_p",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Aturan yang sama dengan panggung, tapi menghitung banyaknya cara.",
+    "via": {
+      "label": "AtCoder Educational DP",
+      "url": "https://atcoder.jp/contests/dp/tasks/dp_p"
+    }
+  },
+  {
+    "name": "Tree Matching",
+    "url": "https://cses.fi/problemset/task/1130",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Yang dipilih sisi, bukan simpul: apakah simpul ini sudah punya pasangan?",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Introduction",
+      "url": "https://usaco.guide/gold/dp-trees"
+    }
+  },
+  {
+    "name": "Barn Painting",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=766",
+    "judge": "USACO Gold",
+    "level": 2,
+    "note": "Tiga keadaan per simpul, satu untuk tiap warna.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Introduction",
+      "url": "https://usaco.guide/gold/dp-trees"
+    }
+  },
+  {
+    "name": "Infected Tree",
+    "url": "https://codeforces.com/contest/1689/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Di tiap langkah satu anak diselamatkan dan yang lain ditinggalkan. Butuh ukuran subtree.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Introduction",
+      "url": "https://usaco.guide/gold/dp-trees"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Parsa's Humongous Tree",
+    "url": "https://codeforces.com/contest/1528/problem/A",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Buktikan dulu bahwa nilai terbaik selalu di ujung selang, jadi cukup dua keadaan.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Introduction",
+      "url": "https://usaco.guide/gold/dp-trees"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Distance in Tree",
+    "url": "https://codeforces.com/contest/161/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Tiap simpul menyimpan banyak simpul pada tiap jarak sampai k.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Introduction",
+      "url": "https://usaco.guide/gold/dp-trees"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Delegation",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1019",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Untuk tiap panjang K, sisa jalur dari anak-anak harus bisa dipasangkan.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Introduction",
+      "url": "https://usaco.guide/gold/dp-trees"
+    }
+  },
+  {
+    "name": "Christmas Tree Un-decoration",
+    "url": "https://codeforces.com/contest/2206/problem/D",
+    "judge": "ICPC Asia Pacific Championship 2026",
+    "level": 5,
+    "note": "DP-nya satu baris. Yang sulit pembaruannya, dan itu butuh heavy-light decomposition.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2026",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2026-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2600
+  }
+]

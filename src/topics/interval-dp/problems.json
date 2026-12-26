@@ -1,0 +1,103 @@
+[
+  {
+    "name": "N - Slimes",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_n",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "AtCoder Educational DP",
+      "url": "https://atcoder.jp/contests/dp/tasks/dp_n"
+    }
+  },
+  {
+    "name": "248",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=647",
+    "judge": "USACO Gold",
+    "level": 1,
+    "note": "Dua bagian hanya bisa digabung kalau nilainya sama.",
+    "via": {
+      "label": "USACO Guide: Range DP",
+      "url": "https://usaco.guide/gold/dp-ranges"
+    }
+  },
+  {
+    "name": "Zuma",
+    "url": "https://codeforces.com/contest/607/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Kalau ujungnya sama, keduanya ikut hilang bersama isinya.",
+    "via": {
+      "label": "USACO Guide: Range DP",
+      "url": "https://usaco.guide/gold/dp-ranges"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Empty String",
+    "url": "https://cses.fi/problemset/task/1080",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Menghitung cara: tentukan pasangan huruf pertama, lalu kalikan dengan banyak cara menyelang urutannya.",
+    "via": {
+      "label": "USACO Guide: Range DP",
+      "url": "https://usaco.guide/gold/dp-ranges"
+    }
+  },
+  {
+    "name": "Modern Art 3",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1114",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "Warna di ujung bisa menumpang pada sapuan yang sama.",
+    "via": {
+      "label": "USACO Guide: Range DP",
+      "url": "https://usaco.guide/gold/dp-ranges"
+    }
+  },
+  {
+    "name": "Greedy Pie Eaters",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=972",
+    "judge": "USACO Platinum",
+    "level": 4,
+    "note": "Tentukan pai yang dimakan terakhir. Siapkan dulu sapi terbaik untuk tiap rentang.",
+    "via": {
+      "label": "USACO Guide: Range DP",
+      "url": "https://usaco.guide/gold/dp-ranges"
+    }
+  },
+  {
+    "name": "Gathering Sharks",
+    "url": "https://codeforces.com/contest/2073/problem/J",
+    "judge": "ICPC Asia Pacific Championship 2025",
+    "level": 5,
+    "note": "Hiu paling kiri di tiap rentang memakan sisanya. Tentukan yang dimakannya terakhir.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2025-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "D. Count DFS Graph",
+    "url": "https://qoj.ac/contest/2755#D",
+    "judge": "ICPC Jakarta 2025 (QOJ)",
+    "level": 5,
+    "note": "Menghitung tree DFS yang menghasilkan urutan tertentu: tiap subtree adalah satu rentang.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2025",
+      "url": "https://competition.binus.ac.id/icpc2025/icpc_analysis.pdf"
+    }
+  },
+  {
+    "name": "H. Матрёшка",
+    "url": "https://codeforces.com/gym/101208#H",
+    "judge": "World Finals 2013 (Codeforces Gym)",
+    "level": 6,
+    "note": "Dua DP bertingkat: biaya merakit satu rentang boneka, lalu membagi deretan menjadi set lengkap.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2013",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2013-ICPC-World-Finals/finals2013solutions.pdf"
+    }
+  }
+]

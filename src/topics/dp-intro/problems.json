@@ -1,0 +1,114 @@
+[
+  {
+    "name": "A - Frog 1",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_a",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "AtCoder Educational DP",
+      "url": "https://atcoder.jp/contests/dp/tasks/dp_a"
+    }
+  },
+  {
+    "name": "Dice Combinations",
+    "url": "https://cses.fi/problemset/task/1633",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Jumlah dadu n: dadu terakhir bernilai 1 sampai 6, jadi enam sumber, dan dijumlahkan.",
+    "via": {
+      "label": "USACO Guide: Knapsack DP",
+      "url": "https://usaco.guide/gold/knapsack"
+    }
+  },
+  {
+    "name": "Mortal Kombat Tower",
+    "url": "https://codeforces.com/contest/1418/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Keadaannya butuh satu informasi lagi: giliran siapa sekarang.",
+    "via": {
+      "label": "USACO Guide: Introduction to DP",
+      "url": "https://usaco.guide/gold/intro-dp"
+    },
+    "rating": 1500
+  },
+  {
+    "name": "Hoof, Paper, Scissors",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=694",
+    "judge": "USACO Gold",
+    "level": 2,
+    "note": "Keadaan: permainan ke berapa, sudah berganti berapa kali, dan gerakan terakhir.",
+    "via": {
+      "label": "USACO Guide: Introduction to DP",
+      "url": "https://usaco.guide/gold/intro-dp"
+    }
+  },
+  {
+    "name": "Increasing Frequency",
+    "url": "https://codeforces.com/contest/1082/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Ubah satu segmen. Untuk tiap nilai, tentukan apakah segmennya diperpanjang atau dimulai dari sini.",
+    "via": {
+      "label": "USACO Guide: Introduction to DP",
+      "url": "https://usaco.guide/gold/intro-dp"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Time is Mooney",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=993",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "DP menurut hari dan kota. Cari dulu batas hari yang masih menguntungkan.",
+    "via": {
+      "label": "USACO Guide: Introduction to DP",
+      "url": "https://usaco.guide/gold/intro-dp"
+    }
+  },
+  {
+    "name": "Stamp Painting",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=791",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Hitung kebalikannya: lukisan yang tidak punya K kotak sewarna berurutan.",
+    "via": {
+      "label": "USACO Guide: Introduction to DP",
+      "url": "https://usaco.guide/gold/intro-dp"
+    }
+  },
+  {
+    "name": "B. Burning Blocks",
+    "url": "https://qoj.ac/contest/2755#B",
+    "judge": "ICPC Jakarta 2025 (QOJ)",
+    "level": 5,
+    "note": "Dua DP satu arah, dari kiri dan dari kanan, lalu gabungkan di tiap kolom.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2025",
+      "url": "https://competition.binus.ac.id/icpc2025/icpc_analysis.pdf"
+    }
+  },
+  {
+    "name": "F. Posterize",
+    "url": "https://codeforces.com/gym/101471#F",
+    "judge": "World Finals 2017 (Codeforces Gym)",
+    "level": 6,
+    "note": "Keadaan: piksel ke berapa dan sudah memakai berapa warna. Coba semua awal kelompok terakhir.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2017",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2017-ICPC-World-Finals/finals2017solutions.pdf"
+    }
+  },
+  {
+    "name": "B. Beautiful Bridges",
+    "url": "https://codeforces.com/gym/102511#B",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Biaya menutup i titik pertama. Bagian sulitnya memeriksa apakah sebuah lengkungan muat.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]

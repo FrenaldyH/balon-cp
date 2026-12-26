@@ -1,0 +1,91 @@
+[
+  {
+    "name": "F - LCS",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_f",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Persis soal di panggung: cetak satu subsequence bersama terpanjang.",
+    "via": {
+      "label": "AtCoder Educational DP",
+      "url": "https://atcoder.jp/contests/dp/tasks/dp_f"
+    }
+  },
+  {
+    "name": "Longest Common Subsequence",
+    "url": "https://cses.fi/problemset/task/3403",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Soal yang sama untuk array bilangan.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3403"
+    }
+  },
+  {
+    "name": "Edit Distance",
+    "url": "https://cses.fi/problemset/task/1639",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Tabelnya sama, transisinya tiga: tambah, hapus, ganti.",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  },
+  {
+    "name": "Why Did the Cow Cross the Road II",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=718",
+    "judge": "USACO Gold",
+    "level": 2,
+    "note": "\"Sama\" diganti menjadi \"selisihnya paling banyak 4\".",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  },
+  {
+    "name": "Radio Contact",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=598",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "Dua orang berjalan di rutenya masing-masing. Tiap detik salah satu atau keduanya maju.",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  },
+  {
+    "name": "Cow Checklist",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=670",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "Dua daftar disisipkan menjadi satu urutan. Keadaannya perlu tahu siapa yang terakhir.",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  },
+  {
+    "name": "Pair Programming",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1234",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Menghitung hasil sisipan yang berbeda, tanpa menghitung yang sama dua kali.",
+    "via": {
+      "label": "USACO Guide: Paths on Grids",
+      "url": "https://usaco.guide/gold/paths-grids"
+    }
+  },
+  {
+    "name": "Missing Separators",
+    "url": "https://codeforces.com/contest/2045/problem/H",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Tabel awalan bersama untuk semua pasangan akhiran menjadi bahan bagi DP keduanya.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2200
+  }
+]
