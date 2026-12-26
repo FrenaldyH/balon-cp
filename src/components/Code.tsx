@@ -34,7 +34,7 @@ export function Code({ code, line }: { code: string; line?: string }) {
       await navigator.clipboard.writeText(lines.map((l) => l.text).join('\n') + '\n')
       setCopied('Tersalin')
     } catch {
-      setCopied('Browser menolak menyalin. Pilih kodenya lalu tekan Ctrl+C.')
+      setCopied('Gagal menyalin. Pilih kode, lalu tekan Ctrl+C.')
     }
     setTimeout(() => setCopied(''), 4000)
   }

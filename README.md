@@ -1,10 +1,10 @@
 # Balon
 
-Situs belajar algoritma competitive programming dalam bahasa Indonesia. Setiap topik punya panggung yang bisa diputar, dimundurkan, dan diberi input sendiri, lalu tabel soal latihan dari "pertama kali coba" sampai ICPC World Finals.
+Situs belajar algoritma competitive programming dalam bahasa Indonesia. Setiap topik dilengkapi visualisasi langkah demi langkah dengan input kustom, implementasi C++, dan soal latihan dari tingkat pengenalan hingga ICPC World Finals.
 
 Namanya dari tradisi ICPC: satu soal selesai, satu balon.
 
-Kurikulumnya 133 topik. Jalankan `pnpm status` untuk melihat mana yang sudah dibuat dan apa yang berikutnya.
+Kurikulumnya terdiri dari 133 topik. Jalankan `pnpm status` untuk melihat kelengkapan setiap topik.
 
 Dibuat dengan React, TypeScript, dan Vite. Tidak ada backend: hasil build hanya file statis.
 
@@ -32,7 +32,7 @@ src/
   engine/              tipe data, pemutar langkah, pembaca input
   stage/               panggung: array, graf, tree, grid, bidang, teks, tabel
   topics/<id>/         satu folder per topik
-  pages/               daftar materi, topik, Soal (`#/gym`), Kenali, Sumber
+  pages/               daftar materi, topik, Soal (`#/gym`), Strategi (`#/kenali`), Sumber
   components/          logo, kode, tabel soal, sidebar, pemanasan, pencarian
   progress.ts          tanda AC di localStorage, ekspor dan impor
   index.css            warna dan semua gaya
@@ -48,7 +48,7 @@ Algoritma ditulis sebagai generator yang menghasilkan langkah. Setiap langkah me
 Pilih topik dari `pnpm status`. Id-nya sudah ada di `src/curriculum.ts`. Contoh paling pendek untuk ditiru: `src/topics/monotonic-stack/`.
 
 1. **`src/topics/<id>/code.cpp`**: kode C++ yang tampil di halaman. Beri penanda `// @nama` di akhir baris yang akan menyala. Penanda dibuang sebelum kode ditampilkan atau disalin.
-2. **`src/topics/<id>/steps.ts`**: generator langkahnya. `line` diisi nama penanda tadi. `ask` (boleh kosong) adalah pertanyaan Tebak tentang apa yang terjadi berikutnya.
+2. **`src/topics/<id>/steps.ts`**: generator langkahnya. `line` diisi nama penanda tadi. `ask` (boleh kosong) adalah pertanyaan Prediksi tentang apa yang terjadi berikutnya.
 3. **`src/topics/<id>/index.ts`**: teks, sumber, contoh input, dan batas input.
 4. **`src/topics/<id>/problems.json`**: soal latihan per tingkat.
 5. **`tests/cpp/<id>.cpp`**: membandingkan `code.cpp` dengan brute force.
@@ -64,9 +64,9 @@ Folder baru terbaca otomatis. Setelah itu jalankan `pnpm lint`, `pnpm test`, `pn
 
 ### Aturan soal
 
-- `level` 1 sampai 6: pertama kali, variasi, gabungan, sulit, ICPC Regional, ICPC World Finals. Tingkatnya relatif terhadap topik, bukan rating.
+- `level` 1 sampai 6: pengenalan, variasi, gabungan, sulit, ICPC Regional, ICPC World Finals. Tingkatnya relatif terhadap topik, bukan rating.
 - `via` adalah halaman yang menyatakan soal itu memakai topik tersebut. Tanpa halaman seperti itu, soalnya tidak dimasukkan.
-- Tingkat yang tidak punya soal terbukti dibiarkan kosong. Halaman akan menulis "belum ada".
+- Tingkat yang tidak punya soal terbukti dibiarkan kosong. Halaman akan menampilkan "Belum ada soal terverifikasi untuk tingkat ini."
 
 ## Menerbitkan
 
@@ -74,7 +74,7 @@ Setiap push ke `main` menjalankan lint, tes, dan build, lalu menerbitkan `dist/`
 
 ## Melaporkan bug
 
-Klik **Laporkan bug** di bagian bawah situs, atau buka [Issues](https://github.com/FrenaldyH/balon-cp/issues). Sebutkan halamannya, dan kalau soal visual, input serta nomor langkahnya.
+Klik **Laporkan masalah** di bagian bawah situs, atau buka [Issues](https://github.com/FrenaldyH/balon-cp/issues). Sebutkan halamannya, serta input dan nomor langkahnya jika terkait visualisasi.
 
 ## Sumber dan lisensi
 

@@ -1,6 +1,6 @@
 /** Topic search. Opens with "/" and uses the browser's own dialog, which traps focus and closes on Esc. */
 import { useEffect, useRef, useState, type SyntheticEvent } from 'react'
-import { CURRICULUM, LEVELS, levelOf } from '../curriculum.ts'
+import { CURRICULUM, LEVEL_RANKS, LEVELS, levelOf } from '../curriculum.ts'
 import { built } from '../topics.ts'
 
 export function Search() {
@@ -21,17 +21,16 @@ export function Search() {
     return () => removeEventListener('keydown', onKey)
   }, [])
 
-  // Every word must appear somewhere in the names. Built topics come first.
+  // Every word must appear somewhere in the names.
   const words = query.toLowerCase().split(/\s+/).filter(Boolean)
-  const found = CURRICULUM.filter((e) => {
+  const shown = CURRICULUM.filter((e) => {
     const text = `${e.title} ${e.alias} ${e.chapter}`.toLowerCase()
-    return words.every((w) => text.includes(w))
-  }).sort((a, b) => Number(built.has(b.id)) - Number(built.has(a.id)))
-  const shown = words.length ? found.slice(0, 12) : found.filter((e) => built.has(e.id)).slice(0, 12)
+    return built.has(e.id) && words.every((w) => text.includes(w))
+  }).slice(0, 12)
 
   const goFirst = (e: SyntheticEvent) => {
     e.preventDefault()
-    const first = shown.find((t) => built.has(t.id))
+    const first = shown[0]
     if (!first) return
     dialog.current?.close()
     location.hash = `#/t/${first.id}`
@@ -52,19 +51,13 @@ export function Search() {
         <ul>
           {shown.map((e) => (
             <li key={e.id}>
-              {built.has(e.id) ? (
-                <a href={`#/t/${e.id}`} onClick={() => dialog.current?.close()}>
-                  {e.title} <span>{LEVELS[levelOf(e.id)]}</span>
-                </a>
-              ) : (
-                <p>
-                  {e.title} <span>menyusul</span>
-                </p>
-              )}
+              <a href={`#/t/${e.id}`} onClick={() => dialog.current?.close()}>
+                {e.title} <span data-rank={LEVEL_RANKS[levelOf(e.id)]}>{LEVELS[levelOf(e.id)]}</span>
+              </a>
             </li>
           ))}
         </ul>
-        <p role="status">{words.length && !found.length ? `Tidak ada topik untuk "${query.trim()}". Coba nama Inggrisnya.` : ''}</p>
+        <p role="status">{shown.length ? '' : `Tidak ada hasil untuk "${query.trim()}". Coba gunakan istilah bahasa Inggris.`}</p>
       </dialog>
     </>
   )

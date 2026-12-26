@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Out, ProblemTable } from '../components/Ladder.tsx'
 import { Sidebar } from '../components/Sidebar.tsx'
 import { Warmup } from '../components/Warmup.tsx'
-import { CURRICULUM, entry, LEVELS, levelOf, nextOf, PRACTICE_LEVELS, type Entry } from '../curriculum.ts'
+import { CURRICULUM, entry, LEVEL_RANKS, LEVELS, levelOf, nextOf, PRACTICE_LEVELS, type Entry } from '../curriculum.ts'
 import type { Raw, Topic } from '../engine/types.ts'
 import { save } from '../progress.ts'
 import { usePageReady } from '../router.ts'
@@ -36,9 +36,9 @@ export function TopicPage({ id }: { id: string }) {
         {/* A full reload also helps after a new version went online, when the old file names are gone. */}
         {failed && (
           <p>
-            Topik ini gagal dimuat. Periksa koneksi, lalu{' '}
+            Topik gagal dimuat. Periksa koneksi internet, lalu coba lagi.{' '}
             <button type="button" onClick={() => location.reload()}>
-              muat ulang
+              Muat ulang
             </button>
           </p>
         )}
@@ -82,7 +82,7 @@ function Body({ id, topic }: { id: string; topic: Topic }) {
       <dl className="facts">
         <div>
           <dt>Tingkat</dt>
-          <dd>{LEVELS[levelOf(id)]}</dd>
+          <dd data-rank={LEVEL_RANKS[levelOf(id)]}>{LEVELS[levelOf(id)]}</dd>
         </div>
         <div>
           <dt>Waktu</dt>
@@ -121,7 +121,7 @@ function Body({ id, topic }: { id: string; topic: Topic }) {
       </section>
 
       <section>
-        <h2>Kapan dipakai</h2>
+        <h2>Kapan digunakan</h2>
         <ul>
           {topic.when.map((w) => (
             <li key={w}>{w}</li>
@@ -141,27 +141,27 @@ function Body({ id, topic }: { id: string; topic: Topic }) {
       </section>
 
       <section>
-        <h2>Pemanasan</h2>
+        <h2>Latihan singkat</h2>
         <Warmup topic={topic} onShow={show} />
       </section>
 
       <section>
         <h2>Soal latihan</h2>
-        <p className="soft">Tingkatnya relatif terhadap topik ini. Klik status untuk menandai AC.</p>
+        <p className="soft">Tingkat kesulitan bersifat relatif terhadap topik ini. Klik kolom status untuk menandai soal yang sudah AC.</p>
         {problems && <ProblemTable groups={PRACTICE_LEVELS.map((title, i) => ({ title, list: problems.filter((p) => p.level === i + 1) }))} />}
       </section>
 
       {next.length > 0 && (
         <section>
-          <h2>Lanjutan</h2>
+          <h2>Topik lanjutan</h2>
           <p>
-            Topik yang memakai ini: <Related list={next} />.
+            Topik yang menggunakan materi ini: <Related list={next} />.
           </p>
         </section>
       )}
 
       <section>
-        <h2>Rujukan</h2>
+        <h2>Referensi</h2>
         <ul>
           {topic.sources.map((s) => (
             <li key={s.url}>

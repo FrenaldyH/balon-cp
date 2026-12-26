@@ -302,10 +302,6 @@ footer a {
 }
 .list .level {
   width: 6.2rem;
-  color: var(--soft);
-}
-.list th.level {
-  color: inherit;
 }
 .list .solved {
   width: 3.6rem;
@@ -333,6 +329,7 @@ footer a {
   border-bottom: 3px solid transparent;
   border-radius: 0;
   background: none;
+  font-weight: 400;
 }
 .tabs button[aria-pressed='true'] {
   border-bottom-color: var(--done-edge);
@@ -414,7 +411,8 @@ footer a {
 .problems .none {
   color: var(--soft);
 }
-.rating span {
+/* Codeforces rank colours, for ratings and for topic levels. The text always says the same. */
+[data-rank] {
   font-weight: 650;
 }
 [data-rank='gray'] {

@@ -7,8 +7,10 @@
  * A topic is "built" when src/topics/<id>/index.ts exists.
  */
 export const LEVELS = ['Dasar', 'Menengah', 'Mahir', 'Lanjut'] as const
+/** Colour of each level: the Codeforces rank colours, which already read as easy to hard. */
+export const LEVEL_RANKS = ['green', 'blue', 'violet', 'red'] as const
 /** Practice levels, numbered from 1 in problems.json. They are relative to the topic. */
-export const PRACTICE_LEVELS = ['Pertama kali', 'Variasi', 'Gabungan', 'Sulit', 'ICPC Regional', 'ICPC World Finals'] as const
+export const PRACTICE_LEVELS = ['Pengenalan', 'Variasi', 'Gabungan', 'Sulit', 'ICPC Regional', 'ICPC World Finals'] as const
 export type Level = 0 | 1 | 2 | 3
 
 /** USACO Guide division to level. */

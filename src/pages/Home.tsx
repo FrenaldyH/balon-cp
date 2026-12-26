@@ -1,13 +1,13 @@
 /** Home: the list of topics, one table per chapter. */
 import { useState } from 'react'
-import { CHAPTER_NAMES, CURRICULUM, entry, LEVELS, levelOf } from '../curriculum.ts'
+import { CHAPTER_NAMES, CURRICULUM, entry, LEVEL_RANKS, LEVELS, levelOf } from '../curriculum.ts'
 import { useProgress } from '../progress.ts'
 import { usePageReady } from '../router.ts'
 import { built } from '../topics.ts'
 import { useProblems } from './hooks.ts'
 
 export function Home() {
-  usePageReady('Balon: algoritma competitive programming, langkah demi langkah')
+  usePageReady('Balon: visualisasi algoritma competitive programming')
   const { lastTopic, ac } = useProgress()
   const problems = useProblems()
   /** Chosen level, or -1 for all. */
@@ -19,21 +19,16 @@ export function Home() {
     <div className="page home">
       <h1 tabIndex={-1}>Materi competitive programming</h1>
       <p>
-        Tiap topik punya visual yang bisa diputar langkah demi langkah, kode C++, dan soal latihan sampai ICPC World Finals.{' '}
-        {last ? (
-          <>
-            Terakhir dibuka: <a href={`#/t/${last.id}`}>{last.title}</a>.
-          </>
-        ) : (
-          <>
-            Baru mulai? Buka <a href="#/t/complexity">Kompleksitas waktu</a>, lalu urut ke bawah.
-          </>
-        )}
+        {ready.length} topik algoritma dan struktur data, dilengkapi visualisasi interaktif, implementasi C++, dan soal latihan hingga tingkat ICPC World Finals.
+      </p>
+      <p>
+        {last ? 'Lanjutkan belajar: ' : 'Disarankan mulai dari '}
+        <a href={`#/t/${last?.id ?? 'complexity'}`}>{last?.title ?? 'Kompleksitas waktu'}</a>.
       </p>
 
       <div className="tabs" role="group" aria-label="Tingkat">
         {['Semua', ...LEVELS].map((name, i) => (
-          <button key={name} type="button" aria-pressed={level === i - 1} onClick={() => setLevel(i - 1)}>
+          <button key={name} type="button" aria-pressed={level === i - 1} data-rank={LEVEL_RANKS[i - 1]} onClick={() => setLevel(i - 1)}>
             {name} <small>{i ? ready.filter((e) => levelOf(e.id) === i - 1).length : ready.length}</small>
           </button>
         ))}
@@ -65,7 +60,9 @@ export function Home() {
                         <td>
                           <a href={`#/t/${e.id}`}>{e.title}</a>
                         </td>
-                        <td className="level">{LEVELS[levelOf(e.id)]}</td>
+                        <td className="level" data-rank={LEVEL_RANKS[levelOf(e.id)]}>
+                          {LEVELS[levelOf(e.id)]}
+                        </td>
                         <td className="solved" data-some={done > 0 || undefined}>
                           {total ? `${done}/${total}` : ''}
                         </td>
@@ -78,9 +75,6 @@ export function Home() {
           )
         })}
       </div>
-      <p className="soft">
-        {ready.length < CURRICULUM.length ? `${ready.length} dari ${CURRICULUM.length} topik sudah tersedia. Sisanya menyusul.` : `${CURRICULUM.length} topik.`}
-      </p>
     </div>
   )
 }

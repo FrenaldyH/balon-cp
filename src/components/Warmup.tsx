@@ -38,16 +38,16 @@ export function Warmup({ topic, onShow }: { topic: Topic; onShow: (raw: Raw) => 
       </form>
       <p role="status" className="verdict" data-mark={verdict === 'right' ? 'right' : verdict === 'wrong' ? 'wrong' : undefined}>
         {verdict === 'right' && 'Benar.'}
-        {verdict === 'wrong' && 'Belum tepat. Coba lagi, atau lihat langkahnya di panggung.'}
-        {verdict === 'empty' && 'Tulis jawabanmu dulu.'}
-        {verdict === 'open' && `Jawabannya: ${result}`}
+        {verdict === 'wrong' && 'Jawaban belum tepat. Coba lagi atau lihat langkah penyelesaiannya.'}
+        {verdict === 'empty' && 'Isi jawaban terlebih dahulu.'}
+        {verdict === 'open' && `Jawaban: ${result}`}
       </p>
       <div className="row">
         <button type="button" onClick={() => onShow(raw)}>
-          Lihat langkahnya
+          Lihat langkah
         </button>
         <button type="button" onClick={() => setVerdict('open')}>
-          Buka jawaban
+          Tampilkan jawaban
         </button>
         <button
           type="button"
@@ -56,7 +56,7 @@ export function Warmup({ topic, onShow }: { topic: Topic; onShow: (raw: Raw) => 
             setVerdict(undefined)
           }}
         >
-          Soal lain
+          Soal baru
         </button>
       </div>
     </div>

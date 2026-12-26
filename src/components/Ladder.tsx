@@ -55,7 +55,7 @@ export function ProblemTable<P extends Problem>({ groups, topics }: Props<P>) {
           {!list.length && (
             <tr>
               <td colSpan={columns} className="none">
-                Belum ada soal yang terbukti memakai topik ini.
+                Belum ada soal terverifikasi untuk tingkat ini.
               </td>
             </tr>
           )}
@@ -64,7 +64,7 @@ export function ProblemTable<P extends Problem>({ groups, topics }: Props<P>) {
             return (
               <tr key={p.url} data-ac={done || undefined}>
                 <td className="status">
-                  <button type="button" aria-pressed={done} aria-label={`${p.name}: sudah AC`} title={done ? 'Batalkan tanda AC' : 'Tandai sudah AC'} onClick={() => toggleAc(p.url)}>
+                  <button type="button" aria-pressed={done} aria-label={`${p.name}: sudah AC`} title={done ? 'Hapus status AC' : 'Tandai sebagai AC'} onClick={() => toggleAc(p.url)}>
                     {done ? 'AC' : '-'}
                   </button>
                 </td>

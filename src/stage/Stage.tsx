@@ -58,18 +58,18 @@ export function Stage({ topic, raw, onRaw }: Props) {
   }, [at, go, toggle])
 
   return (
-    <section className="stage" aria-label="Visual">
+    <section className="stage" aria-label="Visualisasi">
       <div className="toolbar">
         <button type="button" onClick={() => onRaw(topic.random())}>
-          Acak
+          Input acak
         </button>
         <button type="button" aria-expanded={editing} onClick={() => setEditing(!editing)}>
-          Input sendiri
+          Input kustom
         </button>
         <span className="gap" />
         <label>
           <input type="checkbox" checked={guess} onChange={(e) => save({ guess: e.target.checked })} />
-          Tebak
+          Prediksi
         </label>
         <label>
           <input type="checkbox" checked={code} onChange={(e) => save({ code: e.target.checked })} />
@@ -121,10 +121,10 @@ export function Stage({ topic, raw, onRaw }: Props) {
 
       <div className="stage-foot">
         <ul className="legend" aria-label="Arti warna">
-          <li data-tone="active">diproses</li>
-          <li data-tone="candidate">kandidat</li>
-          <li data-tone="done">pasti</li>
-          <li data-tone="discard">dibuang</li>
+          <li data-tone="active">Diproses</li>
+          <li data-tone="candidate">Kandidat</li>
+          <li data-tone="done">Pasti</li>
+          <li data-tone="discard">Dibuang</li>
         </ul>
         <p className="keys">
           <kbd>←</kbd> <kbd>→</kbd> langkah, <kbd>spasi</kbd> putar
@@ -147,7 +147,7 @@ function Ask({ q, chosen, onPick, onNext }: AskProps) {
   return (
     <div className="ask">
       <p>
-        <strong>Tebak:</strong> {q.prompt}
+        <strong>Prediksi:</strong> {q.prompt}
       </p>
       <div className="options">
         {q.options.map((o, i) => (
@@ -165,9 +165,9 @@ function Ask({ q, chosen, onPick, onNext }: AskProps) {
       <div aria-live="polite">
         {done && (
           <p className="why">
-            <strong>{chosen === q.answer ? 'Benar.' : `Belum tepat, jawabannya: ${q.options[q.answer]}.`}</strong> {q.why}{' '}
+            <strong>{chosen === q.answer ? 'Benar.' : `Belum tepat. Jawaban: ${q.options[q.answer]}.`}</strong> {q.why}{' '}
             <button type="button" onClick={onNext}>
-              Lanjut putar
+              Lanjutkan
             </button>
           </p>
         )}

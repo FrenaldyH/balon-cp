@@ -15,16 +15,16 @@ import { built } from './topics.ts'
 const NAV = [
   { to: '', name: 'Materi' },
   { to: 'gym', name: 'Soal' },
-  { to: 'kenali', name: 'Kenali' },
+  { to: 'kenali', name: 'Strategi' },
 ]
 
 function NotFound() {
-  usePageReady('Halaman tidak ada | Balon')
+  usePageReady('Halaman tidak ditemukan | Balon')
   return (
     <div className="page">
-      <h1 tabIndex={-1}>Halaman ini tidak ada</h1>
+      <h1 tabIndex={-1}>Halaman tidak ditemukan</h1>
       <p>
-        Mungkin topiknya belum dibuat. <a href="#/">Lihat daftar materi</a>.
+        Alamat yang dibuka tidak tersedia. Kembali ke <a href="#/">daftar materi</a>.
       </p>
     </div>
   )
@@ -51,8 +51,8 @@ const REPO = 'https://github.com/FrenaldyH/balon-cp'
 
 /** Address of a new GitHub issue that already names the page. The reader still edits and sends it. */
 function reportUrl(route: string) {
-  const body = `Halaman: #/${route}\n\nApa yang salah:\n\n\nSeharusnya:\n\n\nKalau soal visual, tulis input dan nomor langkahnya:\n`
-  return `${REPO}/issues/new?${new URLSearchParams({ title: `Bug di #/${route}: `, body })}`
+  const body = `Halaman: #/${route}\n\nDeskripsi masalah:\n\n\nHasil yang diharapkan:\n\n\nInput dan nomor langkah (jika terkait visualisasi):\n`
+  return `${REPO}/issues/new?${new URLSearchParams({ title: `[Bug] #/${route}: `, body })}`
 }
 
 const DARK = matchMedia('(prefers-color-scheme: dark)')
@@ -72,7 +72,7 @@ function ThemeButton() {
     if (theme) document.documentElement.dataset.theme = theme
     else delete document.documentElement.dataset.theme
   }, [theme])
-  const label = dark ? 'Pakai tema terang' : 'Pakai tema gelap'
+  const label = dark ? 'Gunakan tema terang' : 'Gunakan tema gelap'
   // Choosing what the device already uses goes back to following it.
   const toggle = () => save({ theme: dark === device ? (dark ? 'light' : 'dark') : undefined })
   return (
@@ -92,13 +92,13 @@ function ThemeButton() {
 function Footer({ route }: { route: string }) {
   return (
     <footer>
-      <span>Dibuat oleh Frenaldy</span>
+      <span>Dikembangkan oleh Frenaldy</span>
       {SOCIALS.map(({ name, url }) => (
         <Out key={name} href={url}>
           {name}
         </Out>
       ))}
-      <Out href={reportUrl(route)}>Laporkan bug</Out>
+      <Out href={reportUrl(route)}>Laporkan masalah</Out>
       <a href="#/sumber">Sumber dan lisensi</a>
     </footer>
   )

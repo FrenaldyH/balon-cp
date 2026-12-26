@@ -80,7 +80,7 @@ export function toggleAc(url: string) {
 export function exportFile() {
   const a = document.createElement('a')
   a.href = URL.createObjectURL(new Blob([JSON.stringify({ ac: state.ac }, null, 2)], { type: 'application/json' }))
-  a.download = 'balon-kemajuan.json'
+  a.download = 'balon-progres.json'
   a.click()
   URL.revokeObjectURL(a.href)
 }
@@ -91,11 +91,11 @@ export async function importFile(file: File): Promise<number> {
   try {
     data = JSON.parse(await file.text())
   } catch {
-    throw new Error('File ini bukan JSON. Pilih file hasil tombol Ekspor.')
+    throw new Error('File tidak valid. Pilih file JSON hasil ekspor dari Balon.')
   }
   const { ac } = clean(data)
   const added = Object.keys(ac).filter((k) => !state.ac[k]).length
-  if (!Object.keys(ac).length) throw new Error('Tidak ada tanda AC di file ini. Pilih file hasil tombol Ekspor.')
+  if (!Object.keys(ac).length) throw new Error('File ini tidak memuat status AC. Pilih file JSON hasil ekspor dari Balon.')
   save({ ac: { ...ac, ...state.ac } })
   return added
 }

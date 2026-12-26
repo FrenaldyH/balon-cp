@@ -4,7 +4,7 @@
  */
 import { useMemo, useRef, useState } from 'react'
 import { ProblemTable } from '../components/Ladder.tsx'
-import { entry, PRACTICE_LEVELS } from '../curriculum.ts'
+import { entry, levelOf, PRACTICE_LEVELS } from '../curriculum.ts'
 import type { Problem } from '../engine/types.ts'
 import { exportFile, importFile, useProgress } from '../progress.ts'
 import { usePageReady } from '../router.ts'
@@ -19,7 +19,7 @@ const JUDGES = ['CSES', 'Codeforces', 'USACO', 'AtCoder', 'ICPC', 'World Finals'
 const judgeOf = (p: Problem) => JUDGES.find((j) => p.judge.startsWith(j)) ?? 'Lainnya'
 
 export function Gym() {
-  usePageReady('Soal | Balon')
+  usePageReady('Latihan soal | Balon')
   const all = useProblems()
   const { ac } = useProgress()
   const [level, setLevel] = useState(0)
@@ -40,7 +40,9 @@ export function Gym() {
         else found.set(p.url, { ...p, topics: [topic] })
       }
     }
-    return [...found.values()].sort((a, b) => a.level - b.level || (a.rating ?? 0) - (b.rating ?? 0) || a.name.localeCompare(b.name))
+    // Levels are relative to a topic, so easier topics come first within each level.
+    const topicLevel = (p: Pooled) => Math.min(...p.topics.map(levelOf))
+    return [...found.values()].sort((a, b) => a.level - b.level || topicLevel(a) - topicLevel(b) || (a.rating ?? 0) - (b.rating ?? 0) || a.name.localeCompare(b.name))
   }, [all])
 
   const matching = pool.filter((p) => (!level || p.level === level) && (!judge || judgeOf(p) === judge) && (!status || (status === 'ac') === Boolean(ac[p.url])))
@@ -62,7 +64,7 @@ export function Gym() {
   const onImport = async (f?: File) => {
     if (!f) return
     try {
-      setMessage(`${await importFile(f)} tanda AC baru ditambahkan.`)
+      setMessage(`Impor berhasil: ${await importFile(f)} status AC baru ditambahkan.`)
     } catch (e) {
       setMessage((e as Error).message)
     }
@@ -70,7 +72,7 @@ export function Gym() {
 
   return (
     <div className="page">
-      <h1 tabIndex={-1}>Soal</h1>
+      <h1 tabIndex={-1}>Latihan soal</h1>
       <div className="filters">
         <label>
           Tingkat
@@ -105,7 +107,7 @@ export function Gym() {
           Tampilkan topik
         </label>
         <button type="button" onClick={draw} disabled={!matching.length}>
-          {picked ? 'Acak lagi' : 'Ambil satu acak'}
+          {picked ? 'Pilih acak lagi' : 'Pilih acak'}
         </button>
         {picked && (
           <button type="button" onClick={() => setPicked('')}>
@@ -114,7 +116,7 @@ export function Gym() {
         )}
       </div>
       <p className="soft" role="status">
-        {all && (picked ? 'Satu soal acak. Coba kenali topiknya sebelum membuka petunjuk.' : `${matching.length} soal.`)}
+        {all && (picked ? 'Tentukan topik soal ini sebelum membuka petunjuk.' : `${matching.length} soal`)}
       </p>
       {groups.length > 0 && (
         <ProblemTable
@@ -134,9 +136,9 @@ export function Gym() {
       )}
 
       <section>
-        <h2>Kemajuan</h2>
+        <h2>Progres</h2>
         <p>
-          {Object.keys(ac).length} soal AC. Tandanya hanya tersimpan di browser ini. Ekspor dulu sebelum pindah perangkat atau membersihkan data browser.
+          {Object.keys(ac).length} soal berstatus AC. Progres hanya tersimpan di browser ini. Ekspor data sebelum berganti perangkat atau menghapus data browser.
         </p>
         <div className="row">
           <button type="button" onClick={exportFile} disabled={!Object.keys(ac).length}>
