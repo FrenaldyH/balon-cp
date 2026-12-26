@@ -39,6 +39,14 @@ function Page({ route }: { route: string }) {
   return id && built.has(id) ? <TopicPage id={id} /> : <NotFound />
 }
 
+/** Links to the developer, shown in the footer in this order. */
+const SOCIALS = [
+  { name: 'Codeforces', url: 'https://codeforces.com/profile/FrenH' },
+  { name: 'GitHub', url: 'https://github.com/FrenaldyH' },
+  { name: 'LinkedIn', url: 'https://www.linkedin.com/in/frenaldyh/' },
+  { name: 'YouTube', url: 'https://www.youtube.com/@Frenaldyh' },
+]
+
 const REPO = 'https://github.com/FrenaldyH/balon-cp'
 
 /** Address of a new GitHub issue that already names the page. The reader still edits and sends it. */
@@ -57,8 +65,11 @@ function Footer({ route }: { route: string }) {
   return (
     <footer>
       <span>Dibuat oleh Frenaldy</span>
-      <Out href="https://github.com/FrenaldyH">GitHub</Out>
-      <Out href="https://linkedin.com/in/frenaldyh">LinkedIn</Out>
+      {SOCIALS.map(({ name, url }) => (
+        <Out key={name} href={url}>
+          {name}
+        </Out>
+      ))}
       <Out href={reportUrl(route)}>Laporkan bug</Out>
       <a href="#/sumber">Sumber dan lisensi</a>
       <label>
