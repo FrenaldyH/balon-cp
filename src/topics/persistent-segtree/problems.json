@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Range Queries and Copies",
+    "url": "https://cses.fi/problemset/task/1737",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis kode di halaman ini, ditambah salinan yang hanya menyimpan akar.",
+    "via": {
+      "label": "USACO Guide: Persistent Data Structures",
+      "url": "https://usaco.guide/adv/persistent"
+    }
+  },
+  {
+    "name": "【模板】可持久化线段树 2",
+    "url": "https://www.luogu.com.cn/problem/P3834",
+    "judge": "Luogu P3834",
+    "level": 1,
+    "note": "Angka terkecil ke-k di rentang. Kompres nilainya, lalu pakai kth.",
+    "via": {
+      "label": "Luogu: naskah soal",
+      "url": "https://www.luogu.com.cn/problem/P3834"
+    }
+  },
+  {
+    "name": "K-th Number",
+    "url": "https://www.spoj.com/problems/MKTHNUM",
+    "judge": "SPOJ",
+    "level": 1,
+    "note": "Soal yang sama di juri lain.",
+    "via": {
+      "label": "USACO Guide: Persistent Data Structures",
+      "url": "https://usaco.guide/adv/persistent"
+    }
+  },
+  {
+    "name": "Count on a tree",
+    "url": "https://www.spoj.com/problems/COT",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Angka terkecil ke-k di jalur tree. Versi tiap simpul dibuat dari versi induknya.",
+    "via": {
+      "label": "USACO Guide: Persistent Data Structures",
+      "url": "https://usaco.guide/adv/persistent"
+    }
+  },
+  {
+    "name": "Closest Equals",
+    "url": "https://codeforces.com/contest/522/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Dua angka kembar terdekat di rentang. Sapu ujung kanan, dan jadikan tiap ujung satu versi.",
+    "via": {
+      "label": "USACO Guide: Persistent Data Structures",
+      "url": "https://usaco.guide/adv/persistent"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "The Potion of Great Power",
+    "url": "https://codeforces.com/contest/1403/problem/A",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Teman seseorang pada hari tertentu, yang terus berubah. Interaktif.",
+    "via": {
+      "label": "USACO Guide: Persistent Data Structures",
+      "url": "https://usaco.guide/adv/persistent"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "2015 - Teams",
+    "url": "https://oj.uz/problem/view/IOI15_teams",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Membagi murid ke tim dengan batas ukuran. Bagian tree yang habis dipakai dihapus lewat versi.",
+    "via": {
+      "label": "USACO Guide: Persistent Data Structures",
+      "url": "https://usaco.guide/adv/persistent"
+    }
+  },
+  {
+    "name": "K-th Shortest Walk",
+    "url": "https://judge.yosupo.jp/problem/k_shortest_walk",
+    "judge": "Library Checker",
+    "level": 4,
+    "note": "Jalan terpendek ke-k. Yang persistent di sini heap, bukan segment tree.",
+    "via": {
+      "label": "USACO Guide: Persistent Data Structures",
+      "url": "https://usaco.guide/adv/persistent"
+    }
+  },
+  {
+    "name": "Tree Quiz",
+    "url": "https://codeforces.com/contest/1938/problem/K",
+    "judge": "ICPC Asia Pacific Championship 2024",
+    "level": 5,
+    "note": "Urutan ke-m dari semua tuple (x, LCA(x, y), y). Dua macam persistent segment tree, satu versi untuk tiap simpul.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2024",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2024-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2400
+  }
+]

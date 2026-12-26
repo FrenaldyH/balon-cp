@@ -1,0 +1,105 @@
+[
+  {
+    "name": "2019 - Feast",
+    "url": "https://oj.uz/problem/view/NOI19_feast",
+    "judge": "NOI.sg",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Lagrangian Relaxation",
+      "url": "https://usaco.guide/adv/lagrange"
+    }
+  },
+  {
+    "name": "种树",
+    "url": "https://www.luogu.com.cn/problem/P1484",
+    "judge": "Luogu P1484",
+    "level": 1,
+    "note": "Paling banyak k pohon, dan dua yang bersebelahan tidak boleh. DP-nya dua keadaan.",
+    "via": {
+      "label": "OI Wiki: WQS binary search",
+      "url": "https://oi-wiki.org/dp/opt/wqs-binary-search/"
+    }
+  },
+  {
+    "name": "Building a Tall Barn",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=697",
+    "judge": "USACO Platinum",
+    "level": 2,
+    "note": "Pajaknya adalah manfaat sapi terakhir. Cari dengan binary search, tanpa DP.",
+    "via": {
+      "label": "USACO Guide: Lagrangian Relaxation",
+      "url": "https://usaco.guide/adv/lagrange"
+    }
+  },
+  {
+    "name": "[国家集训队] Tree I",
+    "url": "https://www.luogu.com.cn/problem/P2619",
+    "judge": "Luogu P2619",
+    "level": 2,
+    "note": "Minimum spanning tree dengan tepat sekian sisi putih. Pajaki sisi putih, lalu Kruskal.",
+    "via": {
+      "label": "OI Wiki: WQS binary search",
+      "url": "https://oi-wiki.org/dp/opt/wqs-binary-search/"
+    }
+  },
+  {
+    "name": "New Year and Handle Change",
+    "url": "https://codeforces.com/contest/1279/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Ubah huruf besar-kecil dengan paling banyak k potongan sepanjang l.",
+    "via": {
+      "label": "USACO Guide: Lagrangian Relaxation",
+      "url": "https://usaco.guide/adv/lagrange"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "Teleporters",
+    "url": "https://codeforces.com/contest/1661/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Dibalik: ongkosnya dibatasi, yang dicari banyak teleporter paling sedikit.",
+    "via": {
+      "label": "USACO Guide: Lagrangian Relaxation",
+      "url": "https://usaco.guide/adv/lagrange"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "MST Company",
+    "url": "https://codeforces.com/contest/125/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Spanning tree dengan tepat k sisi di simpul 1. Bagian sulitnya mencetak pohonnya saat seri.",
+    "via": {
+      "label": "OI Wiki: WQS binary search",
+      "url": "https://oi-wiki.org/dp/opt/wqs-binary-search/"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "2016 - Aliens",
+    "url": "https://oj.uz/problem/view/IOI16_aliens",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Soal yang memberi nama teknik ini. DP-nya sendiri butuh convex hull trick.",
+    "via": {
+      "label": "USACO Guide: Lagrangian Relaxation",
+      "url": "https://usaco.guide/adv/lagrange"
+    }
+  },
+  {
+    "name": "Gosha is hunting",
+    "url": "https://codeforces.com/contest/739/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Dua batas sekaligus, untuk dua macam bola. Pajaki salah satu atau keduanya.",
+    "via": {
+      "label": "OI Wiki: WQS binary search",
+      "url": "https://oi-wiki.org/dp/opt/wqs-binary-search/"
+    },
+    "rating": 3000
+  }
+]

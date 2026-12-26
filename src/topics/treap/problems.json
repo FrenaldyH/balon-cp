@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Cut and Paste",
+    "url": "https://cses.fi/problemset/task/2072",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Treaps",
+      "url": "https://usaco.guide/adv/treaps"
+    }
+  },
+  {
+    "name": "Substring Reversals",
+    "url": "https://cses.fi/problemset/task/2073",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Balik satu rentang, berkali-kali. Tanda balik yang ditunda.",
+    "via": {
+      "label": "USACO Guide: Treaps",
+      "url": "https://usaco.guide/adv/treaps"
+    }
+  },
+  {
+    "name": "【模板】普通平衡树",
+    "url": "https://www.luogu.com.cn/problem/P3369",
+    "judge": "Luogu P3369",
+    "level": 1,
+    "note": "Sisip, hapus, urutan ke-k, sebelum dan sesudah. Belah menurut nilai, bukan ukuran.",
+    "via": {
+      "label": "Luogu: naskah soal",
+      "url": "https://www.luogu.com.cn/problem/P3369"
+    }
+  },
+  {
+    "name": "Reversals and Sums",
+    "url": "https://cses.fi/problemset/task/2074",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Balik rentang, dan tanya jumlah rentang.",
+    "via": {
+      "label": "USACO Guide: Treaps",
+      "url": "https://usaco.guide/adv/treaps"
+    }
+  },
+  {
+    "name": "[ZJOI2006] 书架",
+    "url": "https://www.luogu.com.cn/problem/P2596",
+    "judge": "Luogu P2596",
+    "level": 2,
+    "note": "Rak buku: pindahkan buku ke atas, ke bawah, atau tukar. Butuh pointer ke induk.",
+    "via": {
+      "label": "OI Wiki: Treap",
+      "url": "https://oi-wiki.org/ds/treap/"
+    }
+  },
+  {
+    "name": "Dynamic Sequence Range Affine Range Sum",
+    "url": "https://judge.yosupo.jp/problem/dynamic_sequence_range_affine_range_sum",
+    "judge": "Library Checker",
+    "level": 3,
+    "note": "Sisip, hapus, balik, kali dan tambah di rentang, serta jumlah. Semuanya sekaligus.",
+    "via": {
+      "label": "USACO Guide: Treaps",
+      "url": "https://usaco.guide/adv/treaps"
+    }
+  },
+  {
+    "name": "[NOI2005] 维护数列",
+    "url": "https://www.luogu.com.cn/problem/P2042",
+    "judge": "Luogu P2042",
+    "level": 3,
+    "note": "Menyisipkan banyak angka sekaligus, dan subarray terbesar. Pakai ulang simpul yang dihapus.",
+    "via": {
+      "label": "OI Wiki: Treap",
+      "url": "https://oi-wiki.org/ds/treap/"
+    }
+  },
+  {
+    "name": "T-Shirts",
+    "url": "https://codeforces.com/contest/702/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Banyak pembeli membeli kaus yang sama. Uang sebagai kunci, dan yang urutannya terganggu disisipkan ulang.",
+    "via": {
+      "label": "cp-algorithms: Treap",
+      "url": "https://cp-algorithms.com/data_structures/treap.html"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "2013 - Game",
+    "url": "https://oj.uz/problem/view/IOI13_game",
+    "judge": "IOI",
+    "level": 4,
+    "note": "FPB di persegi panjang yang sangat besar. Treap di dalam segment tree menghemat memori.",
+    "via": {
+      "label": "USACO Guide: Treaps",
+      "url": "https://usaco.guide/adv/treaps"
+    }
+  }
+]

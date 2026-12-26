@@ -1,0 +1,140 @@
+[
+  {
+    "name": "Dynamic Connectivity",
+    "url": "https://cses.fi/problemset/task/2133",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, ditambah sisi awal.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2133"
+    }
+  },
+  {
+    "name": "Connect and Disconnect",
+    "url": "https://codeforces.com/gym/100551/problem/A",
+    "judge": "Codeforces Gym",
+    "level": 1,
+    "note": "Soal dasarnya: berapa komponen, sambil sisi datang dan pergi.",
+    "via": {
+      "label": "cp-algorithms: Deleting in O(T(n) log n)",
+      "url": "https://cp-algorithms.com/data_structures/deleting_in_log_n.html"
+    }
+  },
+  {
+    "name": "Vertex Add Component Sum",
+    "url": "https://judge.yosupo.jp/problem/dynamic_graph_vertex_add_component_sum",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Jumlah nilai satu komponen. Nilainya juga berubah.",
+    "via": {
+      "label": "USACO Guide: Offline Deletion",
+      "url": "https://usaco.guide/adv/offline-del"
+    }
+  },
+  {
+    "name": "Persistent Union Find",
+    "url": "https://judge.yosupo.jp/problem/persistent_unionfind",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Tidak ada waktu, tapi pohon versi. DFS di sana sambil memasang dan membatalkan.",
+    "via": {
+      "label": "USACO Guide: Offline Deletion",
+      "url": "https://usaco.guide/adv/offline-del"
+    }
+  },
+  {
+    "name": "【模板】线段树分治 / 二分图",
+    "url": "https://www.luogu.com.cn/problem/P5787",
+    "judge": "Luogu P5787",
+    "level": 2,
+    "note": "Kapan saja graf-nya bipartite? DSU yang juga menyimpan warna, dengan rollback.",
+    "via": {
+      "label": "OI Wiki: Offline segment tree",
+      "url": "https://oi-wiki.org/topic/segment-tree-offline/"
+    }
+  },
+  {
+    "name": "Addition on Segments",
+    "url": "https://codeforces.com/contest/981/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Bukan graf: yang ditambahkan adalah barang knapsack, disimpan dalam bitset.",
+    "via": {
+      "label": "cp-algorithms: Deleting in O(T(n) log n)",
+      "url": "https://cp-algorithms.com/data_structures/deleting_in_log_n.html"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "Envy",
+    "url": "https://codeforces.com/contest/891/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Apakah sekumpulan sisi bisa berada di satu minimum spanning tree? Kerjakan per bobot, lalu batalkan.",
+    "via": {
+      "label": "USACO Guide: Offline Deletion",
+      "url": "https://usaco.guide/adv/offline-del"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "Extending Set of Points",
+    "url": "https://codeforces.com/contest/1140/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Titik yang melengkapi persegi panjang. Baris dan kolom menjadi simpul DSU.",
+    "via": {
+      "label": "USACO Guide: Offline Deletion",
+      "url": "https://usaco.guide/adv/offline-del"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "A Museum Robbery",
+    "url": "https://codeforces.com/contest/601/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Knapsack dengan barang yang datang dan pergi.",
+    "via": {
+      "label": "USACO Guide: Offline Deletion",
+      "url": "https://usaco.guide/adv/offline-del"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "Forced Online Queries Problem",
+    "url": "https://codeforces.com/contest/1217/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Sisinya bergantung pada jawaban sebelumnya, tapi kemungkinannya hanya dua.",
+    "via": {
+      "label": "USACO Guide: Offline Deletion",
+      "url": "https://usaco.guide/adv/offline-del"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Joker",
+    "url": "https://codeforces.com/contest/1386/problem/C",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Adakah putaran ganjil setelah satu rentang sisi dibuang?",
+    "via": {
+      "label": "USACO Guide: Offline Deletion",
+      "url": "https://usaco.guide/adv/offline-del"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "G. Lava Moat",
+    "url": "https://github.com/icpcarchive/icpcarchive.github.io/blob/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-problems.pdf#G",
+    "judge": "World Finals 2025 (naskah soal, PDF)",
+    "level": 6,
+    "note": "Sapu ketinggian dari bawah ke atas. Tiap sisi hidup di satu rentang ketinggian, dan DSU menyimpan panjang komponennya.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-ICPC-Solutions.pdf"
+    }
+  }
+]

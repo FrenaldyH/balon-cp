@@ -1,0 +1,136 @@
+[
+  {
+    "name": "【模板】动态树（LCT）",
+    "url": "https://www.luogu.com.cn/problem/P3690",
+    "judge": "Luogu P3690",
+    "level": 1,
+    "note": "Pasang, potong, ubah nilai, dan XOR di jalur.",
+    "via": {
+      "label": "Luogu: naskah soal",
+      "url": "https://www.luogu.com.cn/problem/P3690"
+    }
+  },
+  {
+    "name": "Vertex Add Path Sum",
+    "url": "https://judge.yosupo.jp/problem/dynamic_tree_vertex_add_path_sum",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Persis kode di halaman ini.",
+    "via": {
+      "label": "USACO Guide: Link Cut Tree",
+      "url": "https://usaco.guide/adv/link-cut-tree"
+    }
+  },
+  {
+    "name": "[SDOI2008] 洞穴勘测",
+    "url": "https://www.luogu.com.cn/problem/P2147",
+    "judge": "Luogu P2147",
+    "level": 1,
+    "note": "Hanya bertanya apakah dua gua terhubung. findRoot sudah cukup.",
+    "via": {
+      "label": "OI Wiki: Link cut tree",
+      "url": "https://oi-wiki.org/ds/lct/"
+    }
+  },
+  {
+    "name": "Dynamic LCA",
+    "url": "https://www.spoj.com/problems/DYNALCA",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "LCA di forest yang berubah. Lihat di mana access kedua berhenti.",
+    "via": {
+      "label": "USACO Guide: Link Cut Tree",
+      "url": "https://usaco.guide/adv/link-cut-tree"
+    }
+  },
+  {
+    "name": "[HNOI2010] 弹飞绵羊",
+    "url": "https://www.luogu.com.cn/problem/P3203",
+    "judge": "Luogu P3203",
+    "level": 2,
+    "note": "Domba memantul di pegas yang kekuatannya berubah. Jalur ke luar adalah jalur ke akar.",
+    "via": {
+      "label": "OI Wiki: Link cut tree",
+      "url": "https://oi-wiki.org/ds/lct/"
+    }
+  },
+  {
+    "name": "Vertex Add Path Composite",
+    "url": "https://judge.yosupo.jp/problem/dynamic_tree_vertex_set_path_composite",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Nilainya fungsi, jadi urutan jalur penting dan harus ikut dibalik.",
+    "via": {
+      "label": "USACO Guide: Link Cut Tree",
+      "url": "https://usaco.guide/adv/link-cut-tree"
+    }
+  },
+  {
+    "name": "最小差值生成树",
+    "url": "https://www.luogu.com.cn/problem/P4234",
+    "judge": "Luogu P4234",
+    "level": 3,
+    "note": "Spanning tree dengan selisih sisi terbesar dan terkecil sekecil mungkin. Sisi menjadi simpul.",
+    "via": {
+      "label": "OI Wiki: Link cut tree",
+      "url": "https://oi-wiki.org/ds/lct/"
+    }
+  },
+  {
+    "name": "[WC2006] 水管局长",
+    "url": "https://www.luogu.com.cn/problem/P4172",
+    "judge": "Luogu P4172",
+    "level": 3,
+    "note": "Pipa rusak satu per satu. Baca dari belakang supaya rusak menjadi dipasang.",
+    "via": {
+      "label": "OI Wiki: Link cut tree",
+      "url": "https://oi-wiki.org/ds/lct/"
+    }
+  },
+  {
+    "name": "Vertex Add Subtree Sum",
+    "url": "https://judge.yosupo.jp/problem/dynamic_tree_vertex_add_subtree_sum",
+    "judge": "Library Checker",
+    "level": 3,
+    "note": "Jumlah satu subtree. Simpan juga anak yang tidak dipilih.",
+    "via": {
+      "label": "USACO Guide: Link Cut Tree",
+      "url": "https://usaco.guide/adv/link-cut-tree"
+    }
+  },
+  {
+    "name": "2011 - Dancing Elephants",
+    "url": "https://oj.uz/problem/view/IOI11_elephants",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Kamera untuk gajah yang bergerak. Sering diselesaikan dengan sqrt decomposition, dan bisa juga dengan ini.",
+    "via": {
+      "label": "USACO Guide: Link Cut Tree",
+      "url": "https://usaco.guide/adv/link-cut-tree"
+    }
+  },
+  {
+    "name": "Train Tracks",
+    "url": "https://codeforces.com/contest/1344/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Kereta mengubah wesel di jalurnya. Pergantian sisi pilihan di access persis itu.",
+    "via": {
+      "label": "USACO Guide: Link Cut Tree",
+      "url": "https://usaco.guide/adv/link-cut-tree"
+    },
+    "rating": 3100
+  },
+  {
+    "name": "Nauuo and ODT",
+    "url": "https://codeforces.com/contest/1172/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Banyak warna di semua jalur, dan warna simpul berubah. Satu forest untuk tiap warna.",
+    "via": {
+      "label": "USACO Guide: Link Cut Tree",
+      "url": "https://usaco.guide/adv/link-cut-tree"
+    },
+    "rating": 3300
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "name": "SUM and REPLACE",
+    "url": "https://codeforces.com/contest/920/problem/F",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Ganti angka dengan banyak pembaginya. Berhenti turun kalau semuanya sudah 1 atau 2.",
+    "via": {
+      "label": "cp-algorithms: Segment Tree",
+      "url": "https://cp-algorithms.com/data_structures/segment_tree.html"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "The Child and Sequence",
+    "url": "https://codeforces.com/contest/438/problem/D",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Sisa bagi di rentang. Turun hanya kalau yang terbesar masih ≥ x.",
+    "via": {
+      "label": "USACO Guide: Segment Tree Beats",
+      "url": "https://usaco.guide/adv/segtree-beats"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "Gorgeous Sequence",
+    "url": "https://vjudge.net/problem/HDU-5306",
+    "judge": "HDU",
+    "level": 2,
+    "note": "Persis kode di halaman ini, ditambah pertanyaan nilai terbesar.",
+    "via": {
+      "label": "USACO Guide: Segment Tree Beats",
+      "url": "https://usaco.guide/adv/segtree-beats"
+    }
+  },
+  {
+    "name": "Range Chmin Chmax Add Range Sum",
+    "url": "https://judge.yosupo.jp/problem/range_chmin_chmax_add_range_sum",
+    "judge": "Library Checker",
+    "level": 3,
+    "note": "Batas atas, batas bawah, dan tambah sekaligus.",
+    "via": {
+      "label": "USACO Guide: Segment Tree Beats",
+      "url": "https://usaco.guide/adv/segtree-beats"
+    }
+  },
+  {
+    "name": "And or Max",
+    "url": "https://csacademy.com/contest/round-70/task/and-or-max",
+    "judge": "CS Academy",
+    "level": 3,
+    "note": "AND dan OR di rentang. Turun hanya kalau efeknya berbeda antar anggota.",
+    "via": {
+      "label": "USACO Guide: Segment Tree Beats",
+      "url": "https://usaco.guide/adv/segtree-beats"
+    }
+  },
+  {
+    "name": "CPU 监控",
+    "url": "https://www.luogu.com.cn/problem/P4314",
+    "judge": "Luogu P4314",
+    "level": 3,
+    "note": "Nilai terbesar sepanjang sejarah, dengan tambah dan ganti di rentang.",
+    "via": {
+      "label": "OI Wiki: Segment tree beats",
+      "url": "https://oi-wiki.org/ds/seg-beats/"
+    }
+  },
+  {
+    "name": "Julia the snail",
+    "url": "https://codeforces.com/contest/793/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Siput memanjat tali yang menutupi rentang. Baca offline, lalu \"naikkan ke r kalau sudah ≥ l\".",
+    "via": {
+      "label": "USACO Guide: Segment Tree Beats",
+      "url": "https://usaco.guide/adv/segtree-beats"
+    },
+    "rating": 3000
+  },
+  {
+    "name": "Nagini",
+    "url": "https://codeforces.com/contest/855/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Batas untuk angka positif dan negatif dicatat terpisah.",
+    "via": {
+      "label": "USACO Guide: Segment Tree Beats",
+      "url": "https://usaco.guide/adv/segtree-beats"
+    },
+    "rating": 3100
+  },
+  {
+    "name": "Bear and Bad Powers of 42",
+    "url": "https://codeforces.com/contest/679/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Tambah x di rentang, dan ulangi selama masih ada yang menjadi pangkat 42.",
+    "via": {
+      "label": "USACO Guide: Segment Tree Beats",
+      "url": "https://usaco.guide/adv/segtree-beats"
+    },
+    "rating": 3100
+  },
+  {
+    "name": "Stations",
+    "url": "https://codeforces.com/contest/1572/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Stasiun radio dengan jangkauan yang saling memotong. Beats ditambah struktur kedua.",
+    "via": {
+      "label": "USACO Guide: Segment Tree Beats",
+      "url": "https://usaco.guide/adv/segtree-beats"
+    },
+    "rating": 3400
+  }
+]

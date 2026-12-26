@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Range K-th Smallest",
+    "url": "https://judge.yosupo.jp/problem/range_kth_smallest",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Persis kode di halaman ini, setelah nilainya dikompres.",
+    "via": {
+      "label": "USACO Guide: Wavelet Tree",
+      "url": "https://usaco.guide/adv/wavelet"
+    }
+  },
+  {
+    "name": "【模板】可持久化线段树 2",
+    "url": "https://www.luogu.com.cn/problem/P3834",
+    "judge": "Luogu P3834",
+    "level": 1,
+    "note": "Soal yang sama. Bandingkan memorinya dengan persistent segment tree.",
+    "via": {
+      "label": "Luogu: naskah soal",
+      "url": "https://www.luogu.com.cn/problem/P3834"
+    }
+  },
+  {
+    "name": "K-query",
+    "url": "https://www.spoj.com/problems/KQUERY",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Banyak angka yang lebih besar dari k di rentang: pakai below.",
+    "via": {
+      "label": "USACO Guide: Wavelet Tree",
+      "url": "https://usaco.guide/adv/wavelet"
+    }
+  },
+  {
+    "name": "Smaller Sum",
+    "url": "https://atcoder.jp/contests/abc339/tasks/abc339_g",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Jumlah angka yang tidak lebih dari x. Simpan juga prefix sum nilai di tiap baris, dan jawab langsung.",
+    "via": {
+      "label": "USACO Guide: Wavelet Tree",
+      "url": "https://usaco.guide/adv/wavelet"
+    }
+  },
+  {
+    "name": "Rectangle Sum",
+    "url": "https://judge.yosupo.jp/problem/rectangle_sum",
+    "judge": "Library Checker",
+    "level": 3,
+    "note": "Jumlah bobot titik di persegi panjang. x menjadi posisi, y menjadi nilai.",
+    "via": {
+      "label": "USACO Guide: Wavelet Tree",
+      "url": "https://usaco.guide/adv/wavelet"
+    }
+  },
+  {
+    "name": "2021 - Index",
+    "url": "https://qoj.ac/problem/13424",
+    "judge": "COCI",
+    "level": 3,
+    "note": "h-index di sebuah rentang. Cari batasnya sambil turun, bukan dengan binary search dari luar.",
+    "via": {
+      "label": "USACO Guide: Wavelet Tree",
+      "url": "https://usaco.guide/adv/wavelet"
+    }
+  }
+]

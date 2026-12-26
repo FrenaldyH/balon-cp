@@ -1,0 +1,115 @@
+[
+  {
+    "name": "Increasing Array II",
+    "url": "https://cses.fi/problemset/task/2132",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Slope Trick",
+      "url": "https://usaco.guide/adv/slope-trick"
+    }
+  },
+  {
+    "name": "序列 sequence",
+    "url": "https://www.luogu.com.cn/problem/P4597",
+    "judge": "Luogu P4597",
+    "level": 1,
+    "note": "Soal yang sama dengan n sampai 500.000.",
+    "via": {
+      "label": "OI Wiki: Slope trick",
+      "url": "https://oi-wiki.org/dp/opt/slope-trick/"
+    }
+  },
+  {
+    "name": "Sonya and Problem Wihtout a Legend",
+    "url": "https://codeforces.com/contest/713/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Harus naik ketat. Kurangi a[i] dengan i, lalu soalnya kembali sama.",
+    "via": {
+      "label": "OI Wiki: Slope trick",
+      "url": "https://oi-wiki.org/dp/opt/slope-trick/"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "Buy Low Sell High",
+    "url": "https://codeforces.com/contest/865/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Beli murah, jual mahal. Priority queue yang sama, dibaca sebagai jual-beli yang bisa dibatalkan.",
+    "via": {
+      "label": "OI Wiki: Slope trick",
+      "url": "https://oi-wiki.org/dp/opt/slope-trick/"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Inc, Dec - Decomposition",
+    "url": "https://atcoder.jp/contests/arc123/tasks/arc123_d",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Pecah menjadi barisan naik dan barisan turun dengan nilai mutlak sekecil mungkin.",
+    "via": {
+      "label": "OI Wiki: Slope trick",
+      "url": "https://oi-wiki.org/dp/opt/slope-trick/"
+    }
+  },
+  {
+    "name": "NarrowRectangles",
+    "url": "https://atcoder.jp/contests/arc070/tasks/arc070_c",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Geser persegi panjang sampai semuanya bersinggungan. Kedua sisi kurva bergeser, jadi pakai dua priority queue.",
+    "via": {
+      "label": "OI Wiki: Slope trick",
+      "url": "https://oi-wiki.org/dp/opt/slope-trick/"
+    }
+  },
+  {
+    "name": "2019 - Potatoes & Fertilizers",
+    "url": "https://oj.uz/problem/view/LMIO19_bulves",
+    "judge": "LMiO",
+    "level": 3,
+    "note": "Memindahkan kentang dan pupuk. Ongkosnya nilai mutlak dari prefix sum.",
+    "via": {
+      "label": "USACO Guide: Slope Trick",
+      "url": "https://usaco.guide/adv/slope-trick"
+    }
+  },
+  {
+    "name": "Landscaping",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=650",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Tanah dibeli, dibuang, atau diangkut antar petak.",
+    "via": {
+      "label": "USACO Guide: Slope Trick",
+      "url": "https://usaco.guide/adv/slope-trick"
+    }
+  },
+  {
+    "name": "2016 - Fireworks",
+    "url": "https://oj.uz/problem/view/APIO16_fireworks",
+    "judge": "APIO",
+    "level": 4,
+    "note": "Kurvanya digabung dari anak ke induk di tree. Butuh heap yang bisa disatukan.",
+    "via": {
+      "label": "USACO Guide: Slope Trick",
+      "url": "https://usaco.guide/adv/slope-trick"
+    }
+  },
+  {
+    "name": "A New Beginning",
+    "url": "https://codeforces.com/contest/1534/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Memanen dari jalur yang hanya boleh ke kanan dan ke atas. Baca koordinatnya menurut diagonal.",
+    "via": {
+      "label": "OI Wiki: Slope trick",
+      "url": "https://oi-wiki.org/dp/opt/slope-trick/"
+    },
+    "rating": 3300
+  }
+]
