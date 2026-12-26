@@ -61,3 +61,18 @@ export function parseGrid(text: string | undefined, { name, allowed, once = '', 
   }
   return rows
 }
+
+/** One word of the letters a to z. Capitals are accepted. */
+export function parseWord(text: string | undefined, name: string, max: number, min = 1): string {
+  const word = (text ?? '').trim().toLowerCase()
+  if (!/^[a-z]+$/.test(word)) throw new Error(`${name}: "${word || 'kosong'}" seharusnya hanya huruf a sampai z, tanpa spasi.`)
+  if (word.length < min || word.length > max) throw new Error(`${name}: "${word}" panjangnya ${word.length}, seharusnya ${min} sampai ${max}.`)
+  return word
+}
+
+/** Words separated by spaces or new lines. */
+export function parseWords(text: string | undefined, name: string, max: number, maxCount: number): string[] {
+  const words = (text ?? '').split(/\s+/).filter(Boolean)
+  if (words.length < 1 || words.length > maxCount) throw new Error(`${name}: ada ${words.length} kata, seharusnya 1 sampai ${maxCount}.`)
+  return words.map((w, i) => parseWord(w, `${name}, kata ke-${i + 1}`, max))
+}

@@ -122,7 +122,7 @@ export function TreeStage({ panel }: { panel: TreePanel }) {
           return (
             <g key={`${j.from}-${j.to}`}>
               <Line d={`M${a.x + 16} ${a.y - 16} Q${mx} ${my} ${b.x + 18} ${b.y + 14}`} tone="active" dashed />
-              <text x={(mx + (a.x + b.x) / 2) / 2 + 14} y={my} className="edge-label" data-tone="active">
+              <text x={Math.min((mx + (a.x + b.x) / 2) / 2 + 14, slots * 62 - 14)} y={my} className="edge-label" data-tone="active">
                 {j.text}
               </text>
             </g>
@@ -135,7 +135,7 @@ export function TreeStage({ panel }: { panel: TreePanel }) {
 
 /** Coordinate plane, x from 0 to 20 and y upwards from 0 to `top`. Both axes use one scale, so angles are true. */
 export function PlaneStage({ panel }: { panel: PlanePanel }) {
-  const { top = 20 } = panel
+  const { top = 20, circle } = panel
   const x = (v: number) => 32 + v * 18
   const y = (v: number) => 24 + (top - v) * 18
   return (
@@ -157,6 +157,7 @@ export function PlaneStage({ panel }: { panel: PlanePanel }) {
         {panel.lines.map((l) => (
           <Line key={l.id} d={`M${x(l.from[0])} ${y(l.from[1])} L${x(l.to[0])} ${y(l.to[1])}`} tone={l.tone} />
         ))}
+        {circle && <circle className="edge" data-tone={circle.tone} style={{ cx: `${x(circle.x)}px`, cy: `${y(circle.y)}px`, r: `${circle.r * 18}px` } as object} />}
         {panel.points.map((p) => (
           <g key={p.id} className="cell" data-tone={p.tone} style={at(x(p.x), y(p.y))}>
             <circle r={9} />

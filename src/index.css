@@ -846,6 +846,9 @@ summary {
   stroke-linejoin: round;
   transition:
     d var(--move),
+    cx var(--move),
+    cy var(--move),
+    r var(--move),
     stroke var(--move);
 }
 .edge[data-tone='active'] {

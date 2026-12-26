@@ -73,3 +73,6 @@ export function shorten(cells: Cell[], max: number): Cell[] {
 
 /** Random integer in [lo, hi]. */
 export const rand = (lo: number, hi: number) => lo + Math.floor(Math.random() * (hi - lo + 1))
+
+/** Random word. A small alphabet gives many repeats, which is where string algorithms get interesting. */
+export const word = (n: number, letters = 'ab') => Array.from({ length: n }, () => letters[rand(0, letters.length - 1)]).join('')

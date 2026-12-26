@@ -62,6 +62,7 @@ export interface PlanePanel {
   top?: number
   points: { id: string; x: number; y: number; text?: string; tone?: Tone }[]
   lines: { id: string; from: [number, number]; to: [number, number]; tone?: Tone }[]
+  circle?: { x: number; y: number; r: number; tone?: Tone }
 }
 
 /** Rows of characters. `shift` slides a whole row by that many cells. */
