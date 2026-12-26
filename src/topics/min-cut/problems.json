@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Police Chase",
+    "url": "https://cses.fi/problemset/task/1695",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, dengan jalan dua arah berkapasitas 1.",
+    "via": {
+      "label": "USACO Guide: Minimum Cut",
+      "url": "https://usaco.guide/adv/min-cut"
+    }
+  },
+  {
+    "name": "Coin Grid",
+    "url": "https://cses.fi/problemset/task/1709",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Hapus baris atau kolom sampai semua koin hilang. Baris di sisi s, kolom di sisi t.",
+    "via": {
+      "label": "USACO Guide: Minimum Cut",
+      "url": "https://usaco.guide/adv/min-cut"
+    }
+  },
+  {
+    "name": "Cow Steeplechase",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=93",
+    "judge": "USACO Old Gold",
+    "level": 2,
+    "note": "Tongkat mendatar dan tegak tidak boleh bersilangan. Buang sesedikit mungkin.",
+    "via": {
+      "label": "USACO Guide: Minimum Cut",
+      "url": "https://usaco.guide/adv/min-cut"
+    }
+  },
+  {
+    "name": "ARC E - MUL",
+    "url": "https://atcoder.jp/contests/arc085/tasks/arc085_c",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Memecahkan permata yang merugikan, tapi kelipatannya ikut pecah.",
+    "via": {
+      "label": "USACO Guide: Minimum Cut",
+      "url": "https://usaco.guide/adv/min-cut"
+    }
+  },
+  {
+    "name": "Card Game",
+    "url": "https://codeforces.com/contest/808/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Binary search level, lalu buang kartu yang jumlahnya bilangan prima.",
+    "via": {
+      "label": "USACO Guide: Minimum Cut",
+      "url": "https://usaco.guide/adv/min-cut"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Bricks",
+    "url": "https://codeforces.com/contest/1404/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Menutup sel hitam dengan balok sesedikit mungkin. Pilih sambungan yang tidak bertabrakan.",
+    "via": {
+      "label": "USACO Guide: Minimum Cut",
+      "url": "https://usaco.guide/adv/min-cut"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "Goods transportation",
+    "url": "https://codeforces.com/contest/724/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Jaringannya terlalu besar untuk max flow, tapi potongannya bisa dihitung dengan DP.",
+    "via": {
+      "label": "USACO Guide: Minimum Cut",
+      "url": "https://usaco.guide/adv/min-cut"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "C. Energy Generation",
+    "url": "https://qoj.ac/contest/989#C",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Arah tiap menara dipecah menjadi dua pilihan yang terpisah, lalu masing-masing menjadi min cut.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  }
+]

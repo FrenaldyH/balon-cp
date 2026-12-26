@@ -1,0 +1,104 @@
+[
+  {
+    "name": "无源汇上下界可行流 (Feasible Circulation with Bounds)",
+    "url": "https://www.luogu.com.cn/problem/P14578",
+    "judge": "Luogu P14578",
+    "level": 1,
+    "note": "Soal dasarnya, tanpa s dan t: jadi tanpa sisi bantu.",
+    "via": {
+      "label": "OI Wiki: Flow with bounds",
+      "url": "https://oi-wiki.org/graph/flow/bound/"
+    }
+  },
+  {
+    "name": "Hungry Squirrels",
+    "url": "https://dmoj.ca/problem/wac4p6",
+    "judge": "Wesley's Anger Contest",
+    "level": 2,
+    "note": "Contoh pembuka di USACO Guide untuk topik ini.",
+    "via": {
+      "label": "USACO Guide: Flow with Lower Bounds",
+      "url": "https://usaco.guide/adv/flow-lb"
+    }
+  },
+  {
+    "name": "Multi-Path Story",
+    "url": "https://atcoder.jp/contests/jag2013summer-day4/tasks/icpc2013summer_day4_i",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Selesaikan semua cabang cerita game dengan waktu terpendek. Tiap cabang dilewati paling sedikit sekali.",
+    "via": {
+      "label": "USACO Guide: Flow with Lower Bounds",
+      "url": "https://usaco.guide/adv/flow-lb"
+    }
+  },
+  {
+    "name": "支线剧情 (Branching Plots)",
+    "url": "https://www.luogu.com.cn/problem/P4043",
+    "judge": "Luogu P4043 (AHOI 2014)",
+    "level": 3,
+    "note": "Tiap adegan ditonton paling sedikit sekali, dan sekarang ada biayanya.",
+    "via": {
+      "label": "OI Wiki: Flow with bounds",
+      "url": "https://oi-wiki.org/graph/flow/bound/"
+    }
+  },
+  {
+    "name": "Diverse Singing",
+    "url": "https://codeforces.com/gym/102156/problem/C",
+    "judge": "CF",
+    "level": 3,
+    "note": "Membagi lagu ke penyanyi, dengan batas untuk keduanya.",
+    "via": {
+      "label": "USACO Guide: Flow with Lower Bounds",
+      "url": "https://usaco.guide/adv/flow-lb"
+    }
+  },
+  {
+    "name": "Captain America",
+    "url": "https://codeforces.com/contest/704/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Mewarnai titik dengan dua harga. Selisih warna di tiap baris dan kolom dibatasi.",
+    "via": {
+      "label": "USACO Guide: Flow with Lower Bounds",
+      "url": "https://usaco.guide/adv/flow-lb"
+    },
+    "rating": 3100
+  },
+  {
+    "name": "Incorrect Flow",
+    "url": "https://codeforces.com/contest/708/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Aliran yang diberikan salah. Perbaiki dengan biaya sekecil mungkin.",
+    "via": {
+      "label": "USACO Guide: Flow with Lower Bounds",
+      "url": "https://usaco.guide/adv/flow-lb"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "Showing Off",
+    "url": "https://codeforces.com/contest/1416/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Sel dipasangkan berdua, dan sebagian sel wajib mendapat pasangan.",
+    "via": {
+      "label": "USACO Guide: Flow with Lower Bounds",
+      "url": "https://usaco.guide/adv/flow-lb"
+    },
+    "rating": 3300
+  },
+  {
+    "name": "D. Chips Challenge",
+    "url": "https://codeforces.com/gym/101175#D",
+    "judge": "World Finals 2011 (Codeforces Gym)",
+    "level": 6,
+    "note": "Beberapa chip wajib dipakai. Sketsa juri menawarkan batas bawah atau harga negatif yang besar.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2011",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2011-ICPC-World-Finals/finals2011solutions.pdf"
+    }
+  }
+]

@@ -1,0 +1,129 @@
+[
+  {
+    "name": "Bipartite Matching",
+    "url": "https://judge.yosupo.jp/problem/bipartitematching",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Persis kode di halaman ini, tapi datanya besar. Coba juga Hopcroft-Karp.",
+    "via": {
+      "label": "USACO Guide: Maximum Flow",
+      "url": "https://usaco.guide/adv/max-flow"
+    }
+  },
+  {
+    "name": "School Dance",
+    "url": "https://cses.fi/problemset/task/1696",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Memasangkan penari, dan cetak pasangannya.",
+    "via": {
+      "label": "USACO Guide: Maximum Flow",
+      "url": "https://usaco.guide/adv/max-flow"
+    }
+  },
+  {
+    "name": "Coin Grid",
+    "url": "https://cses.fi/problemset/task/1709",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Baris dan kolom sebagai dua kelompok, koin sebagai sisi. Jawabannya memakai teorema Kőnig.",
+    "via": {
+      "label": "USACO Guide: Minimum Cut",
+      "url": "https://usaco.guide/adv/min-cut"
+    }
+  },
+  {
+    "name": "骑士共存问题 (Coexisting Knights)",
+    "url": "https://www.luogu.com.cn/problem/P3355",
+    "judge": "Luogu P3355",
+    "level": 2,
+    "note": "Kuda sebanyak mungkin tanpa saling serang. Kuda selalu pindah warna petak.",
+    "via": {
+      "label": "OI Wiki: Bipartite matching",
+      "url": "https://oi-wiki.org/graph/graph-matching/bigraph-match/"
+    }
+  },
+  {
+    "name": "Array and Operations",
+    "url": "https://codeforces.com/contest/498/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Tiap faktor prima bisa dikerjakan terpisah.",
+    "via": {
+      "label": "cp-algorithms: Ford-Fulkerson and Edmonds-Karp",
+      "url": "https://cp-algorithms.com/graph/edmonds_karp.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Maximize Mex",
+    "url": "https://codeforces.com/contest/1139/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Orang keluar satu per satu. Kerjakan dari hari terakhir supaya sisinya hanya bertambah.",
+    "via": {
+      "label": "OI Wiki: Bipartite matching",
+      "url": "https://oi-wiki.org/graph/graph-matching/bigraph-match/"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Bricks",
+    "url": "https://codeforces.com/contest/1404/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Menutup sel hitam dengan balok: cari himpunan sambungan terbesar yang tidak bertabrakan.",
+    "via": {
+      "label": "OI Wiki: Bipartite matching",
+      "url": "https://oi-wiki.org/graph/graph-matching/bigraph-match/"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "Dominoes",
+    "url": "https://codeforces.com/contest/1773/problem/D",
+    "judge": "ICPC Northern Eurasia 2022",
+    "level": 5,
+    "note": "Papan yang sudah bisa ditutup domino. Pasangan sel mana yang kalau dibuang membuatnya gagal?",
+    "via": {
+      "label": "OI Wiki: Bipartite matching",
+      "url": "https://oi-wiki.org/graph/graph-matching/bigraph-match/"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Access Levels",
+    "url": "https://codeforces.com/contest/1765/problem/A",
+    "judge": "ICPC Southern and Volga Russia 2022",
+    "level": 5,
+    "note": "Menutup semua dokumen dengan rantai sesedikit mungkin.",
+    "via": {
+      "label": "OI Wiki: Bipartite matching",
+      "url": "https://oi-wiki.org/graph/graph-matching/bigraph-match/"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Contingency Plan 2",
+    "url": "https://codeforces.com/contest/1906/problem/I",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Tambah panah supaya urutannya tunggal. Pembahasan resminya memakai matching untuk membagi graf menjadi rantai.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "C. Mission Improbable",
+    "url": "https://codeforces.com/gym/101471#C",
+    "judge": "World Finals 2017 (Codeforces Gym)",
+    "level": 6,
+    "note": "Tumpukan peti mana yang bisa mewakili satu baris dan satu kolom sekaligus?",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2017",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2017-ICPC-World-Finals/finals2017solutions.pdf"
+    }
+  }
+]

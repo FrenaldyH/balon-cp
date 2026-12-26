@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Task Assignment",
+    "url": "https://cses.fi/problemset/task/2129",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, dengan 200 orang.",
+    "via": {
+      "label": "USACO Guide: Minimum Cost Flow",
+      "url": "https://usaco.guide/adv/min-cost-flow"
+    }
+  },
+  {
+    "name": "Assignment Problem",
+    "url": "https://judge.yosupo.jp/problem/assignment",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Soal yang sama, dan harganya boleh negatif.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/assignment"
+    }
+  },
+  {
+    "name": "Crime Wave - The Sequel",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1687",
+    "judge": "UVa 10746",
+    "level": 2,
+    "note": "Mobil polisi lebih banyak dari bank, jadi tabelnya tidak persegi.",
+    "via": {
+      "label": "cp-algorithms: Hungarian algorithm",
+      "url": "https://cp-algorithms.com/graph/hungarian-algorithm.html"
+    }
+  },
+  {
+    "name": "Beloved Sons",
+    "url": "https://codeforces.com/problemsets/acmsguru/problem/99999/210",
+    "judge": "SGU 210",
+    "level": 2,
+    "note": "Harganya hanya bergantung pada orangnya. Ternyata cukup urutkan, lalu matching biasa.",
+    "via": {
+      "label": "cp-algorithms: Hungarian algorithm",
+      "url": "https://cp-algorithms.com/graph/hungarian-algorithm.html"
+    }
+  },
+  {
+    "name": "Warehouse",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1829",
+    "judge": "UVa 10888",
+    "level": 3,
+    "note": "Harga tiap pasangan harus dihitung dulu dengan BFS di peta.",
+    "via": {
+      "label": "cp-algorithms: Hungarian algorithm",
+      "url": "https://cp-algorithms.com/graph/hungarian-algorithm.html"
+    }
+  },
+  {
+    "name": "Vasya and Endless Credits",
+    "url": "https://codeforces.com/contest/1107/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Urutan mengambil pinjaman juga menentukan harga. Pasangkan pinjaman dengan urutannya.",
+    "via": {
+      "label": "USACO Guide: Minimum Cost Flow",
+      "url": "https://usaco.guide/adv/min-cost-flow"
+    },
+    "rating": 2600
+  }
+]
