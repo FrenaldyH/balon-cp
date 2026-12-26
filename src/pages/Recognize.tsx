@@ -49,6 +49,13 @@ const SIGNS = [
   { text: '"Ada berapa potongan berbeda dari string sepanjang 10⁵?"', topic: 'suffix-array', why: 'Akhiran yang terurut menaruh potongan kembar bersebelahan.' },
   { text: '"Pilih beberapa angka supaya XOR-nya sebesar mungkin"', topic: 'xor-basis', why: 'Boleh memilih bebas, jadi paling banyak 60 angka yang penting.' },
   { text: '"Dua pemain bergantian, dan keduanya bermain sempurna"', topic: 'game-theory', why: 'Posisi kalah adalah yang semua langkahnya menuju posisi menang.' },
+  { text: '"Angka terkecil ke-k di antara posisi l dan r", 200.000 pertanyaan', topic: 'wavelet', why: 'Mengurutkan ulang tiap rentang terlalu mahal. Putuskan jawabannya bit demi bit.' },
+  { text: '"Potong bagian tengah teks, lalu tempel di belakang, 200.000 kali"', topic: 'treap', why: 'Menggeser array terlalu mahal. Simpan urutannya sebagai tree.' },
+  { text: '"Kabel dipasang dan dicabut. Ada berapa jaringan terpisah setelah tiap perubahan?"', topic: 'offline-connectivity', why: 'Semua perubahan boleh dibaca dulu, jadi mencabut bisa diganti dengan membatalkan.' },
+  { text: '"Pilih tepat k", dan tanpa syarat itu soalnya mudah', topic: 'aliens', why: 'Ganti syaratnya dengan pajak, lalu cari pajak yang pas.' },
+  { text: '"Untuk tiap total, ada berapa pasangan yang jumlahnya segitu?"', topic: 'fft', why: 'Banyaknya pasangan i + j = k adalah koefisien hasil kali dua polinom.' },
+  { text: '"Faktorkan bilangan sampai 10¹⁸"', topic: 'pollard', why: 'Mencoba pembagi sampai √n berarti semilyar langkah.' },
+  { text: '"Ada berapa pasangan yang FPB-nya tepat 1?"', topic: 'mobius', why: 'Menghitung kelipatan itu mudah. Tinggal digabung dengan tanda yang benar.' },
   { text: '"Pagar terpendek yang mengelilingi semua pohon"', topic: 'convex-hull', why: 'Bentuk cembung terkecil yang memuat semua titik.' },
 ]
 

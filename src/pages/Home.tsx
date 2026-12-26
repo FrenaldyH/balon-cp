@@ -79,7 +79,7 @@ export function Home() {
         })}
       </div>
       <p className="soft">
-        {ready.length} dari {CURRICULUM.length} topik sudah tersedia. Sisanya menyusul.
+        {ready.length < CURRICULUM.length ? `${ready.length} dari ${CURRICULUM.length} topik sudah tersedia. Sisanya menyusul.` : `${CURRICULUM.length} topik.`}
       </p>
     </div>
   )
