@@ -7,11 +7,18 @@
 import { execFile } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { setPriority } from 'node:os'
 import { promisify } from 'node:util'
 
-/** Each compiler needs up to about 1 GB, so only a few run together. */
-const PARALLEL = 4
+/** Each compiler needs up to about 1 GB, so only two run together. */
+const PARALLEL = 2
 const FLAGS = ['-std=c++17', '-O1', '-g', '-Wall', '-Wextra', '-Wshadow', '-Werror', '-fsanitize=address,undefined', '-fno-sanitize-recover=all']
+
+/** Memory limits for each test program. Without them, one endless push_back can fill the RAM and take the editor down. */
+const LIMITS = { ...process.env, ASAN_OPTIONS: 'hard_rss_limit_mb=700:max_allocation_size_mb=512' }
+
+/** Compilers and tests inherit this low CPU priority, so other programs stay responsive. */
+setPriority(10)
 
 const run = promisify(execFile)
 const root = new URL('..', import.meta.url).pathname
@@ -29,7 +36,7 @@ async function test(id: string) {
   const stamp = `${cache}${id}.ok`
   if (existsSync(stamp) && readFileSync(stamp, 'utf8') === hash) return 'unchanged'
   await run('g++', [...FLAGS, test, '-o', `${cache}${id}`])
-  const { stdout } = await run(`${cache}${id}`, { timeout: 60_000 })
+  const { stdout } = await run(`${cache}${id}`, { timeout: 60_000, env: LIMITS })
   writeFileSync(stamp, hash)
   return stdout.trim()
 }
