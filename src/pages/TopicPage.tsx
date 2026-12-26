@@ -42,6 +42,10 @@ export function TopicPage({ id }: { id: string }) {
           </p>
         )}
         {topic && <Body key={id} id={id} topic={topic} />}
+        <nav className="pager" aria-label="Topik lain">
+          {before && <a href={`#/t/${before.id}`}>← {before.title}</a>}
+          {after && <a href={`#/t/${after.id}`}>{after.title} →</a>}
+        </nav>
       </article>
     </div>
   )

@@ -17,15 +17,17 @@ export function Code({ code, line }: { code: string; line?: string }) {
   const box = useRef<HTMLPreElement>(null)
   const [copied, setCopied] = useState('')
 
-  // Keeps the running line visible by scrolling the box only.
+  // Keeps the running line visible by scrolling the box only. Runs after every step, because the
+  // height of the box can change while the line stays the same.
   useEffect(() => {
     const el = box.current
     const now = el?.querySelector<HTMLElement>('[data-now]')
     if (!el || !now || el.scrollHeight <= el.clientHeight) return
-    if (now.offsetTop < el.scrollTop + 20 || now.offsetTop > el.scrollTop + el.clientHeight - 40) {
-      el.scrollTo({ top: now.offsetTop - el.clientHeight / 2 })
+    const [top, height] = [now.offsetTop, now.offsetHeight]
+    if (top < el.scrollTop + 20 || top + height > el.scrollTop + el.clientHeight - 20) {
+      el.scrollTo({ top: top - (el.clientHeight - height) / 2 })
     }
-  }, [line])
+  })
 
   const onCopy = async () => {
     try {
@@ -47,12 +49,21 @@ export function Code({ code, line }: { code: string; line?: string }) {
       </p>
       <pre ref={box} tabIndex={0} aria-label="Kode C++">
         <code>
-          {lines.map((l, i) => (
-            <span key={i} className="line" data-now={(l.mark !== undefined && l.mark === line) || undefined}>
-              <Line text={l.text} />
-              {'\n'}
-            </span>
-          ))}
+          {lines.map((l, i) => {
+            // A long line wraps, and its rest starts four characters deeper than the line itself.
+            const deep = `${l.text.search(/\S|$/) + 4}ch`
+            return (
+              <span
+                key={i}
+                className="line"
+                style={{ paddingLeft: `calc(0.7rem + ${deep})`, textIndent: `-${deep}` }}
+                data-now={(l.mark !== undefined && l.mark === line) || undefined}
+              >
+                <Line text={l.text} />
+                {'\n'}
+              </span>
+            )
+          })}
         </code>
       </pre>
     </div>

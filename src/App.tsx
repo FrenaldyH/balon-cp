@@ -1,11 +1,14 @@
 /** Page frame and routes. */
+import { useEffect } from 'react'
 import { Balloon } from './components/Balloon.tsx'
+import { Out } from './components/Ladder.tsx'
 import { Search } from './components/Search.tsx'
 import { Gym } from './pages/Gym.tsx'
 import { Home } from './pages/Home.tsx'
 import { Recognize } from './pages/Recognize.tsx'
 import { Sources } from './pages/Sources.tsx'
 import { TopicPage } from './pages/TopicPage.tsx'
+import { save, useProgress, type Saved } from './progress.ts'
 import { usePageReady, useRoute } from './router.ts'
 import { built } from './topics.ts'
 
@@ -36,6 +39,40 @@ function Page({ route }: { route: string }) {
   return id && built.has(id) ? <TopicPage id={id} /> : <NotFound />
 }
 
+const REPO = 'https://github.com/FrenaldyH/balon-cp'
+
+/** Address of a new GitHub issue that already names the page. The reader still edits and sends it. */
+function reportUrl(route: string) {
+  const body = `Halaman: #/${route}\n\nApa yang salah:\n\n\nSeharusnya:\n\n\nKalau soal visual, tulis input dan nomor langkahnya:\n`
+  return `${REPO}/issues/new?${new URLSearchParams({ title: `Bug di #/${route}: `, body })}`
+}
+
+/** Who made this, where to report a mistake, and the colour scheme. */
+function Footer({ route }: { route: string }) {
+  const { theme } = useProgress()
+  // Every colour in the stylesheet follows this one property.
+  useEffect(() => {
+    document.documentElement.style.colorScheme = theme ?? ''
+  }, [theme])
+  return (
+    <footer>
+      <span>Dibuat oleh Frenaldy</span>
+      <Out href="https://github.com/FrenaldyH">GitHub</Out>
+      <Out href="https://linkedin.com/in/frenaldyh">LinkedIn</Out>
+      <Out href={reportUrl(route)}>Laporkan bug</Out>
+      <a href="#/sumber">Sumber dan lisensi</a>
+      <label>
+        Tampilan
+        <select value={theme ?? ''} onChange={(e) => save({ theme: (e.target.value || undefined) as Saved['theme'] })}>
+          <option value="">Ikut perangkat</option>
+          <option value="light">Terang</option>
+          <option value="dark">Gelap</option>
+        </select>
+      </label>
+    </footer>
+  )
+}
+
 export function App() {
   const route = useRoute()
   return (
@@ -56,9 +93,7 @@ export function App() {
       <main>
         <Page route={route} />
       </main>
-      <footer>
-        <a href="#/sumber">Sumber dan lisensi</a>
-      </footer>
+      <Footer route={route} />
     </>
   )
 }

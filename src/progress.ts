@@ -15,6 +15,8 @@ export interface Saved {
   guess: boolean
   /** Whether the code stands beside the drawing. */
   code: boolean
+  /** Unset means: the same as the device. */
+  theme?: 'light' | 'dark'
 }
 
 const EMPTY: Saved = { ac: {}, guess: true, code: true }
@@ -28,6 +30,7 @@ function clean(data: unknown): Saved {
     lastTopic: typeof d.lastTopic === 'string' ? d.lastTopic : undefined,
     guess: d.guess !== false,
     code: d.code !== false,
+    theme: d.theme === 'light' || d.theme === 'dark' ? d.theme : undefined,
   }
 }
 
