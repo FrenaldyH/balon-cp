@@ -1,10 +1,7 @@
 /** Convex hull with Andrew's monotone chain. */
+import { cross, type Point } from '../../engine/geometry.ts'
 import { ask } from '../../engine/run.ts'
 import type { Step, Tone } from '../../engine/types.ts'
-
-export type Point = [x: number, y: number]
-
-const cross = (o: Point, a: Point, b: Point) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])
 
 /** Returns the corners counter-clockwise from the leftmost point. */
 export function* convexHull(input: Point[]): Generator<Step, Point[]> {

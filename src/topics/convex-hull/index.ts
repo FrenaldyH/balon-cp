@@ -1,8 +1,9 @@
+import type { Point } from '../../engine/geometry.ts'
 import { parseRows } from '../../engine/input.ts'
 import { rand, toPlay } from '../../engine/run.ts'
 import type { Topic } from '../../engine/types.ts'
 import code from './code.cpp?raw'
-import { convexHull, type Point } from './steps.ts'
+import { convexHull } from './steps.ts'
 
 const topic: Topic = {
   hook: 'Karet gelang yang melingkari semua titik.',

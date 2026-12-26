@@ -3,13 +3,14 @@
  * in the steps that follow. The second part matters: a wrong answer key teaches the wrong thing.
  */
 import { describe, expect, test } from 'vitest'
+import type { Point } from '../src/engine/geometry.ts'
 import { randomRing, type WeightedEdge } from '../src/engine/graph.ts'
 import { collect, rand } from '../src/engine/run.ts'
 import { list, panel, quizzes, ROUNDS, toned } from './helpers.ts'
 import type { ArrayPanel, GraphPanel, GridPanel, PlanePanel, Step, TablePanel, TreePanel } from '../src/engine/types.ts'
 import { gridBfs } from '../src/topics/bfs/steps.ts'
 import { lowerBound } from '../src/topics/binary-search/steps.ts'
-import { convexHull, type Point } from '../src/topics/convex-hull/steps.ts'
+import { convexHull } from '../src/topics/convex-hull/steps.ts'
 import { dijkstra } from '../src/topics/dijkstra/steps.ts'
 import { unionFind } from '../src/topics/dsu/steps.ts'
 import { kmp } from '../src/topics/kmp/steps.ts'

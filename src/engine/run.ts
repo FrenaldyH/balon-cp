@@ -15,16 +15,18 @@ export function collect<R>(gen: Generator<Step, R>): { steps: Step[]; value: R }
   return { steps, value: next.value }
 }
 
-/** Gives every tree panel the height of the deepest tree in the whole run. */
+/** Gives each tree panel the height of its deepest tree in the whole run. */
 function fitTrees(steps: Step[]) {
-  const trees = steps.flatMap((s) => s.panels.filter((p): p is TreePanel => p.kind === 'tree'))
   const depth = ({ nodes }: TreePanel) => {
     const parent = new Map(nodes.map((n) => [n.id, n.parent]))
     const up = (id: number | null | undefined): number => (id === null || id === undefined ? 0 : 1 + up(parent.get(id)))
     return Math.max(...nodes.map((n) => up(n.id)))
   }
-  const levels = Math.max(0, ...trees.map(depth))
-  for (const t of trees) t.levels = levels
+  steps[0].panels.forEach((_, i) => {
+    const trees = steps.map((s) => s.panels[i]).filter((p): p is TreePanel => p.kind === 'tree')
+    const levels = Math.max(0, ...trees.map(depth))
+    for (const t of trees) t.levels = levels
+  })
 }
 
 /** Decides once per run whether a row needs room for small text, so its height never changes. */
