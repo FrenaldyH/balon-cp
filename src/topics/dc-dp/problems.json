@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Subarray Squares",
+    "url": "https://cses.fi/problemset/task/2086",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2086"
+    }
+  },
+  {
+    "name": "Knuth Division",
+    "url": "https://cses.fi/problemset/task/2088",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Memotong rentang, biayanya jumlah isinya. Namanya saja sudah petunjuk.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2088"
+    }
+  },
+  {
+    "name": "Bicolored Horses",
+    "url": "https://acm.timus.ru/problem.aspx?space=1&num=1167",
+    "judge": "Timus 1167",
+    "level": 2,
+    "note": "Biaya kandang = kuda hitam × kuda putih.",
+    "via": {
+      "label": "cp-algorithms: Divide and Conquer DP",
+      "url": "https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html"
+    }
+  },
+  {
+    "name": "Ciel and Gondolas",
+    "url": "https://codeforces.com/contest/321/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Orang antre naik gondola. Biaya kelompok diambil dari prefix sum 2D.",
+    "via": {
+      "label": "USACO Guide: Divide & Conquer - DP",
+      "url": "https://usaco.guide/plat/DC-DP"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Circular Barn",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=626",
+    "judge": "USACO Platinum",
+    "level": 2,
+    "note": "Gudangnya melingkar, jadi coba juga titik awalnya.",
+    "via": {
+      "label": "USACO Guide: Divide & Conquer - DP",
+      "url": "https://usaco.guide/plat/DC-DP"
+    }
+  },
+  {
+    "name": "Yet Another Minimization Problem",
+    "url": "https://codeforces.com/contest/868/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Biaya kelompok tidak bisa O(1): geser dua penunjuk seperti Mo.",
+    "via": {
+      "label": "USACO Guide: Divide & Conquer - DP",
+      "url": "https://usaco.guide/plat/DC-DP"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "2015 - Nafta",
+    "url": "https://oj.uz/problem/view/COI15_nafta",
+    "judge": "COI",
+    "level": 3,
+    "note": "Biaya antar sumur minyak dihitung dulu dari bentuk ladangnya.",
+    "via": {
+      "label": "USACO Guide: Divide & Conquer - DP",
+      "url": "https://usaco.guide/plat/DC-DP"
+    }
+  },
+  {
+    "name": "2014 - Holiday",
+    "url": "https://oj.uz/problem/view/IOI14_holiday",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Pembagiannya sama, tapi nilainya butuh jumlah k terbesar di sebuah rentang.",
+    "via": {
+      "label": "USACO Guide: Divide & Conquer - DP",
+      "url": "https://usaco.guide/plat/DC-DP"
+    }
+  },
+  {
+    "name": "Mowing Mischief",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=926",
+    "judge": "USACO Platinum",
+    "level": 4,
+    "note": "Bunga dikelompokkan per tingkat LIS, lalu tiap tingkat dihitung dari tingkat sebelumnya.",
+    "via": {
+      "label": "USACO Guide: Divide & Conquer - DP",
+      "url": "https://usaco.guide/plat/DC-DP"
+    }
+  },
+  {
+    "name": "D. Money for Nothing",
+    "url": "https://codeforces.com/gym/101471#D",
+    "judge": "World Finals 2017 (Codeforces Gym)",
+    "level": 6,
+    "note": "Persegi panjang terbesar antara penjual dan pembeli. Sketsa juri memakai batas terbaik yang tidak pernah mundur.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2017",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2017-ICPC-World-Finals/finals2017solutions.pdf"
+    }
+  }
+]

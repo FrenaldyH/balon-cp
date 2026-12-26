@@ -1,0 +1,90 @@
+[
+  {
+    "name": "三维偏序 (Three-Dimensional Partial Order)",
+    "url": "https://www.luogu.com.cn/problem/P3810",
+    "judge": "Luogu P3810",
+    "level": 1,
+    "note": "Soal dasarnya: tiga syarat ≤. Titik yang sama harus digabung dulu.",
+    "via": {
+      "label": "OI Wiki: CDQ divide and conquer",
+      "url": "https://oi-wiki.org/misc/cdq-divide/"
+    }
+  },
+  {
+    "name": "动态逆序对 (Dynamic Inversions)",
+    "url": "https://www.luogu.com.cn/problem/P3157",
+    "judge": "Luogu P3157 (CQOI 2011)",
+    "level": 2,
+    "note": "Elemen dihapus satu per satu. Waktu penghapusan menjadi syarat ketiga.",
+    "via": {
+      "label": "OI Wiki: CDQ divide and conquer",
+      "url": "https://oi-wiki.org/misc/cdq-divide/"
+    }
+  },
+  {
+    "name": "Soriya's Programming Project",
+    "url": "https://dmoj.ca/problem/dmopc19c7p5",
+    "judge": "DMOPC",
+    "level": 2,
+    "note": "Penambahan dan pertanyaan bercampur di bidang. Menurut USACO Guide, CDQ dengan satu Fenwick tree yang tercepat.",
+    "via": {
+      "label": "USACO Guide: 2D Range Queries",
+      "url": "https://usaco.guide/plat/2DRQ"
+    }
+  },
+  {
+    "name": "2007 - Pairs",
+    "url": "https://oj.uz/problem/view/IOI07_pairs",
+    "judge": "IOI",
+    "level": 3,
+    "note": "Hitung pasangan yang berjarak paling jauh D, di papan 1, 2, dan 3 dimensi.",
+    "via": {
+      "label": "USACO Guide: 2D Range Queries",
+      "url": "https://usaco.guide/plat/2DRQ"
+    }
+  },
+  {
+    "name": "2019 - Street Lamps",
+    "url": "https://oj.uz/problem/view/APIO19_street_lamps",
+    "judge": "APIO",
+    "level": 3,
+    "note": "Perubahan dan pertanyaan bercampur, dan waktunya boleh dibelah.",
+    "via": {
+      "label": "USACO Guide: 2D Range Queries",
+      "url": "https://usaco.guide/plat/2DRQ"
+    }
+  },
+  {
+    "name": "拦截导弹 (Missile Interception)",
+    "url": "https://www.luogu.com.cn/problem/P2487",
+    "judge": "Luogu P2487 (SDOI 2011)",
+    "level": 4,
+    "note": "LIS dengan dua ukuran, dan sekaligus menghitung banyak cara.",
+    "via": {
+      "label": "OI Wiki: CDQ divide and conquer",
+      "url": "https://oi-wiki.org/misc/cdq-divide/"
+    }
+  },
+  {
+    "name": "镜中的昆虫 (Insects in the Mirror)",
+    "url": "https://www.luogu.com.cn/problem/P4690",
+    "judge": "Luogu P4690 (Ynoi 2016)",
+    "level": 4,
+    "note": "Warna per rentang berubah. Yang dihitung titik (posisi, kemunculan sebelumnya).",
+    "via": {
+      "label": "OI Wiki: CDQ divide and conquer",
+      "url": "https://oi-wiki.org/misc/cdq-divide/"
+    }
+  },
+  {
+    "name": "G. The Only Mode",
+    "url": "https://qoj.ac/contest/1109#G",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Ubah menjadi titik dengan tiga syarat, lalu hilangkan satu dengan urutan proses.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  }
+]

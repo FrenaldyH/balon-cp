@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Line Add Get Min",
+    "url": "https://judge.yosupo.jp/problem/line_add_get_min",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Persis kode Li Chao di halaman ini: tambah garis, tanya minimum.",
+    "via": {
+      "label": "USACO Guide: LineContainer",
+      "url": "https://usaco.guide/adv/line-container"
+    }
+  },
+  {
+    "name": "Houses and Schools",
+    "url": "https://cses.fi/problemset/task/2087",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Anak berjalan ke sekolah terdekat. Uraikan biayanya menjadi garis.",
+    "via": {
+      "label": "USACO Guide: Convex Hull Trick",
+      "url": "https://usaco.guide/plat/convex-hull-trick"
+    }
+  },
+  {
+    "name": "2010 - Commando",
+    "url": "https://dmoj.ca/problem/apio10p1",
+    "judge": "APIO",
+    "level": 2,
+    "note": "Kelompok tentara dengan nilai kuadrat: uraikan (p[i] − p[j])².",
+    "via": {
+      "label": "USACO Guide: Convex Hull Trick",
+      "url": "https://usaco.guide/plat/convex-hull-trick"
+    }
+  },
+  {
+    "name": "The Fair Nut and Rectangles",
+    "url": "https://codeforces.com/contest/1083/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Persegi panjang bersarang, diurutkan menurut x.",
+    "via": {
+      "label": "USACO Guide: Convex Hull Trick",
+      "url": "https://usaco.guide/plat/convex-hull-trick"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Kalila and Dimna in the Logging Industry",
+    "url": "https://codeforces.com/contest/319/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Biaya menebang pohon: garisnya datang sudah terurut.",
+    "via": {
+      "label": "cp-algorithms: Convex hull trick and Li Chao tree",
+      "url": "https://cp-algorithms.com/geometry/convex_hull_trick.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "2014 - Split the Sequence",
+    "url": "https://oj.uz/problem/view/APIO14_sequence",
+    "judge": "APIO",
+    "level": 3,
+    "note": "Potong barisan k kali, dan cetak juga tempat potongnya.",
+    "via": {
+      "label": "USACO Guide: Convex Hull Trick",
+      "url": "https://usaco.guide/plat/convex-hull-trick"
+    }
+  },
+  {
+    "name": "2017 - Building Bridges",
+    "url": "https://oj.uz/problem/view/CEOI17_building",
+    "judge": "CEOI",
+    "level": 3,
+    "note": "Tinggi tiang tidak terurut, jadi cocok untuk Li Chao.",
+    "via": {
+      "label": "USACO Guide: LineContainer",
+      "url": "https://usaco.guide/adv/line-container"
+    }
+  },
+  {
+    "name": "Escape Through Leaf",
+    "url": "https://codeforces.com/contest/932/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Tiap simpul menggabung garis dari anaknya, kecil ke besar.",
+    "via": {
+      "label": "cp-algorithms: Convex hull trick and Li Chao tree",
+      "url": "https://cp-algorithms.com/geometry/convex_hull_trick.html"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "2009 - Harbingers",
+    "url": "https://oj.uz/problem/view/CEOI09_harbingers",
+    "judge": "CEOI",
+    "level": 4,
+    "note": "DP di tree: struktur garisnya harus bisa dibatalkan saat DFS kembali.",
+    "via": {
+      "label": "USACO Guide: Convex Hull Trick",
+      "url": "https://usaco.guide/plat/convex-hull-trick"
+    }
+  },
+  {
+    "name": "Mana Collection",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1285",
+    "judge": "USACO Platinum",
+    "level": 4,
+    "note": "Bitmask DP dulu, lalu tiap simpul punya kumpulan garis sendiri.",
+    "via": {
+      "label": "USACO Guide: Convex Hull Trick",
+      "url": "https://usaco.guide/plat/convex-hull-trick"
+    }
+  },
+  {
+    "name": "D. City Hall",
+    "url": "https://qoj.ac/contest/1109#D",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Selisih tinggi dikuadratkan, jadi pilihan tetangga terbaik adalah sebuah garis.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "Hold the Star",
+    "url": "https://codeforces.com/contest/2073/problem/F",
+    "judge": "ICPC Asia Pacific Championship 2025",
+    "level": 5,
+    "note": "Biaya tiap calon karakter linear terhadap level awal.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2025-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 3500
+  }
+]

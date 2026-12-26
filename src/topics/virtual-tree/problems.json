@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Leaf Color",
+    "url": "https://atcoder.jp/contests/abc340/tasks/abc340_g",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Hitung bagian tree yang semua daunnya sewarna. Satu virtual tree per warna.",
+    "via": {
+      "label": "USACO Guide: Virtual Tree",
+      "url": "https://usaco.guide/plat/VT"
+    }
+  },
+  {
+    "name": "消耗战 (War of Attrition)",
+    "url": "https://www.luogu.com.cn/problem/P2495",
+    "judge": "Luogu P2495 (SDOI 2011)",
+    "level": 1,
+    "note": "Contoh utama di OI Wiki: potong sisi semurah mungkin supaya simpul kunci terpisah dari akar.",
+    "via": {
+      "label": "OI Wiki: Virtual tree",
+      "url": "https://oi-wiki.org/graph/virtual-tree/"
+    }
+  },
+  {
+    "name": "Count Paths",
+    "url": "https://codeforces.com/contest/1923/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Jalur yang kedua ujungnya sewarna, tanpa warna itu di tengahnya.",
+    "via": {
+      "label": "USACO Guide: Virtual Tree",
+      "url": "https://usaco.guide/plat/VT"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "2017 - Railway",
+    "url": "https://oj.uz/problem/view/BOI17_railway",
+    "judge": "Baltic OI",
+    "level": 2,
+    "note": "Sisi mana yang dipakai oleh paling sedikit k menteri?",
+    "via": {
+      "label": "USACO Guide: Virtual Tree",
+      "url": "https://usaco.guide/plat/VT"
+    }
+  },
+  {
+    "name": "Color the Tree",
+    "url": "https://codeforces.com/gym/104128/problem/E",
+    "judge": "Gym",
+    "level": 3,
+    "note": "Mewarnai per kedalaman, dan tiap kedalaman punya virtual tree sendiri.",
+    "via": {
+      "label": "USACO Guide: Virtual Tree",
+      "url": "https://usaco.guide/plat/VT"
+    }
+  },
+  {
+    "name": "Kingdom and its Cities",
+    "url": "https://codeforces.com/contest/613/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Duduki simpul biasa sesedikit mungkin supaya semua kota penting terpisah.",
+    "via": {
+      "label": "USACO Guide: Virtual Tree",
+      "url": "https://usaco.guide/plat/VT"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "Chaotic V.",
+    "url": "https://codeforces.com/contest/1292/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Tree-nya sangat besar dan tidak pernah dibangun: simpulnya faktorial.",
+    "via": {
+      "label": "USACO Guide: Virtual Tree",
+      "url": "https://usaco.guide/plat/VT"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "Bridges: The Final Battle",
+    "url": "https://codeforces.com/problemset/gymProblem/100551/D",
+    "judge": "Gym",
+    "level": 4,
+    "note": "Banyak jembatan setelah tiap perubahan, dengan memecah waktu dan mengecilkan graf.",
+    "via": {
+      "label": "USACO Guide: Virtual Tree",
+      "url": "https://usaco.guide/plat/VT"
+    }
+  }
+]
