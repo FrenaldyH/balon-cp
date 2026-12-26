@@ -1,0 +1,81 @@
+[
+  {
+    "name": "Restaurant Customers",
+    "url": "https://cses.fi/problemset/task/1619",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "Covered Points Count",
+    "url": "https://codeforces.com/contest/1000/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Ditanya untuk setiap k: berapa titik yang tertutup tepat k selang.",
+    "via": {
+      "label": "USACO Guide: Custom Comparators and Coordinate Compression",
+      "url": "https://usaco.guide/silver/sorting-custom"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Lifeguards",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=786",
+    "judge": "USACO Silver",
+    "level": 2,
+    "note": "Satu penjaga dipecat. Cari yang waktu jaganya paling sedikit saat sendirian.",
+    "via": {
+      "label": "USACO Guide: Custom Comparators and Coordinate Compression",
+      "url": "https://usaco.guide/silver/sorting-custom"
+    }
+  },
+  {
+    "name": "Cow Steeplechase II",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=943",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Simpan ruas yang aktif di set; perpotongan pasti muncul di antara tetangga.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "Hill Walk",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=266",
+    "judge": "USACO Old Gold",
+    "level": 4,
+    "note": "Bukit yang aktif disimpan di set menurut tinggi, untuk mencari tempat mendarat.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "Squares on Grid Lines",
+    "url": "https://codeforces.com/contest/2073/problem/I",
+    "judge": "ICPC Asia Pacific Championship 2025",
+    "level": 5,
+    "note": "Luas yang mungkin membentuk selang. Sapu selang dan pertanyaan bersama-sama.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2025-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 3100
+  },
+  {
+    "name": "J. Miniature Golf",
+    "url": "https://codeforces.com/gym/102511#J",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Dua kali sapu: untuk mencari selang kemenangan tiap pasangan, lalu tumpukan terbanyaknya.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]

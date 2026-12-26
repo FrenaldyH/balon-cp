@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Forest Queries",
+    "url": "https://cses.fi/problemset/task/1652",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung, dengan pohon sebagai angka 1.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    }
+  },
+  {
+    "name": "Counting Rectangles",
+    "url": "https://codeforces.com/contest/1722/problem/E",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Letakkan luas tiap persegi panjang di sel (tinggi, lebar), lalu jumlahkan satu daerah.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Painting the Barn",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=919",
+    "judge": "USACO Silver",
+    "level": 2,
+    "note": "Kebalikannya: tambah nilai di empat pojok, lalu prefix sum sekali.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    }
+  },
+  {
+    "name": "Rectangular Pasture",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1063",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Kompres koordinat dulu, lalu hitung sapi di atas dan di bawah tiap pasangan.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    }
+  },
+  {
+    "name": "The Lazy Cow",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=416",
+    "judge": "USACO Old Silver",
+    "level": 3,
+    "note": "Daerahnya belah ketupat. Putar grid 45 derajat, atau pakai prefix sum miring.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    }
+  },
+  {
+    "name": "Nuske vs Phantom Thnook",
+    "url": "https://atcoder.jp/contests/agc015/tasks/agc015_c",
+    "judge": "AtCoder",
+    "level": 4,
+    "note": "Di hutan, banyak komponen = simpul dikurangi sisi. Hitung keduanya dengan prefix sum terpisah.",
+    "via": {
+      "label": "USACO Guide: More on Prefix Sums",
+      "url": "https://usaco.guide/silver/more-prefix-sums"
+    }
+  },
+  {
+    "name": "E. Coffee Central",
+    "url": "https://codeforces.com/gym/101175#E",
+    "judge": "World Finals 2011 (Codeforces Gym)",
+    "level": 6,
+    "note": "Jangkauan jalan kaki berbentuk belah ketupat; setelah kota diputar, tiap pertanyaan menjadi jumlah persegi.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2011",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2011-ICPC-World-Finals/finals2011solutions.pdf"
+    }
+  }
+]

@@ -1,0 +1,108 @@
+[
+  {
+    "name": "Dividing the numbers",
+    "url": "https://codeforces.com/contest/899/problem/C",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Persis soal di panggung, tapi yang ganjil juga harus dijawab: buat selisihnya 1.",
+    "via": {
+      "label": "Codeforces, tag \"constructive algorithms\"",
+      "url": "https://codeforces.com/problemset?tags=constructive+algorithms"
+    },
+    "rating": 1300
+  },
+  {
+    "name": "Same Parity Summands",
+    "url": "https://codeforces.com/contest/1352/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Isi semua kecuali satu dengan angka terkecil, lalu periksa sisanya.",
+    "via": {
+      "label": "Codeforces, tag \"constructive algorithms\"",
+      "url": "https://codeforces.com/problemset?tags=constructive+algorithms"
+    },
+    "rating": 1200
+  },
+  {
+    "name": "Phoenix and Beauty",
+    "url": "https://codeforces.com/contest/1348/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Semua jendela sepanjang k berjumlah sama. Itu memaksa susunannya berulang tiap k.",
+    "via": {
+      "label": "Codeforces, tag \"constructive algorithms\"",
+      "url": "https://codeforces.com/problemset?tags=constructive+algorithms"
+    },
+    "rating": 1400
+  },
+  {
+    "name": "Special Permutation",
+    "url": "https://codeforces.com/contest/1352/problem/G",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Pisahkan genap dan ganjil; yang perlu dipikirkan hanya sambungannya.",
+    "via": {
+      "label": "Codeforces, tag \"constructive algorithms\"",
+      "url": "https://codeforces.com/problemset?tags=constructive+algorithms"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Dreamoon Likes Coloring",
+    "url": "https://codeforces.com/contest/1329/problem/A",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Cari dulu dua syarat perlunya, lalu geser potongan secukupnya supaya semuanya tertutup.",
+    "via": {
+      "label": "Codeforces, tag \"constructive algorithms\"",
+      "url": "https://codeforces.com/problemset?tags=constructive+algorithms"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Ski Accidents",
+    "url": "https://codeforces.com/contest/1368/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Kelompokkan simpul menjadi tiga lapis, lalu buang lapis yang paling kecil.",
+    "via": {
+      "label": "Codeforces, tag \"constructive algorithms\"",
+      "url": "https://codeforces.com/problemset?tags=constructive+algorithms"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "I. Contingency Plan",
+    "url": "https://qoj.ac/contest/1109#I",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Satu bentuk tree mustahil. Untuk yang lain, resepnya bergantung pada pemilihan akar.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "Buggy DFS",
+    "url": "https://codeforces.com/contest/2045/problem/L",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Rangkai graf besar dari potongan kecil yang nilainya diketahui, selalu ambil potongan terbesar yang muat.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 3000
+  },
+  {
+    "name": "C. Binary Grid",
+    "url": "https://qoj.ac/contest/2755#C",
+    "judge": "ICPC Jakarta 2025 (QOJ)",
+    "level": 5,
+    "note": "Lebar genap langsung selesai dengan pola catur. Semua kesulitannya ada di lebar ganjil.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2025",
+      "url": "https://competition.binus.ac.id/icpc2025/icpc_analysis.pdf"
+    }
+  }
+]

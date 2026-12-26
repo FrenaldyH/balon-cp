@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Building Teams",
+    "url": "https://cses.fi/problemset/task/1668",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung; cetak kelompok tiap murid.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    }
+  },
+  {
+    "name": "Mahmoud and Ehab and the bipartiteness",
+    "url": "https://codeforces.com/contest/862/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Tree selalu bipartit. Sisi terbanyak = A × B, dikurangi yang sudah ada.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    },
+    "rating": 1300
+  },
+  {
+    "name": "Cover it!",
+    "url": "https://codeforces.com/contest/1176/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Pilih kelompok yang lebih kecil.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Beautiful Graph",
+    "url": "https://codeforces.com/contest/1093/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Satu kelompok bernilai 2, lainnya 1 atau 3. Kalikan hasil tiap komponen.",
+    "via": {
+      "label": "cp-algorithms: Check whether a graph is bipartite",
+      "url": "https://cp-algorithms.com/graph/bipartite-check.html"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Graph Without Long Directed Paths",
+    "url": "https://codeforces.com/contest/1144/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Tidak ada jalur sepanjang dua: tiap simpul hanya boleh punya panah keluar saja atau masuk saja.",
+    "via": {
+      "label": "cp-algorithms: Check whether a graph is bipartite",
+      "url": "https://cp-algorithms.com/graph/bipartite-check.html"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "The Great Revegetation",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=920",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Sisinya dua jenis: harus sama dan harus berbeda.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    }
+  },
+  {
+    "name": "Clock Tree",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1016",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Jumlah jam di dua kelompok tree harus hampir sama.",
+    "via": {
+      "label": "USACO Guide: Introduction to Tree Algorithms",
+      "url": "https://usaco.guide/silver/intro-tree"
+    }
+  },
+  {
+    "name": "Coloring Game",
+    "url": "https://codeforces.com/contest/1991/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Soal interaktif: peran mana yang dipilih bergantung pada bipartit atau tidak.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "G. Turning Red",
+    "url": "https://codeforces.com/gym/105255#G",
+    "judge": "World Finals 2023 (Codeforces Gym)",
+    "level": 6,
+    "note": "Versi tiga nilai: satu tombol menentukan seluruh komponennya. Coba tiga kemungkinan awal.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2023",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2023-ICPC-World-Finals/finals2023solutions.pdf"
+    }
+  }
+]

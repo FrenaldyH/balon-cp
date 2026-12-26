@@ -1,0 +1,116 @@
+[
+  {
+    "name": "Building Roads",
+    "url": "https://cses.fi/problemset/task/1666",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Hitung komponen, lalu sambungkan wakilnya berurutan.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    }
+  },
+  {
+    "name": "Fence Planning",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=944",
+    "judge": "USACO Silver",
+    "level": 1,
+    "note": "Untuk tiap kelompok sapi, cari kotak yang memuat semuanya.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    }
+  },
+  {
+    "name": "Kefa and Park",
+    "url": "https://codeforces.com/contest/580/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Bawa banyak kucing berturut-turut sebagai parameter rekursi.",
+    "via": {
+      "label": "cp-algorithms: Depth first search",
+      "url": "https://cp-algorithms.com/graph/depth-first-search.html"
+    },
+    "rating": 1500
+  },
+  {
+    "name": "Moocast",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=668",
+    "judge": "USACO Silver",
+    "level": 2,
+    "note": "Sisinya berarah, jadi jalankan DFS dari tiap sapi.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    }
+  },
+  {
+    "name": "Connecting Two Barns",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1159",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Tandai tiga jenis komponen, lalu cari pasangan ladang terdekat.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    }
+  },
+  {
+    "name": "Wormhole Sort",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=992",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Tebak lebar lubang cacing terkecil, lalu cek komponennya.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    }
+  },
+  {
+    "name": "Connected Components?",
+    "url": "https://codeforces.com/contest/920/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Grafnya komplemen: simpan simpul yang belum dikunjungi, bukan sisinya.",
+    "via": {
+      "label": "USACO Guide: Graph Traversal",
+      "url": "https://usaco.guide/silver/graph-traversal"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Mirror Maze",
+    "url": "https://codeforces.com/contest/2045/problem/M",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Telusuri cahaya di graf sisi sel, sambil mencatat cermin yang terkena.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Upside Down Dijkstra",
+    "url": "https://codeforces.com/contest/2206/problem/C",
+    "judge": "ICPC Asia Pacific Championship 2026",
+    "level": 5,
+    "note": "Dijkstra yang salah itu ternyata berjalan seperti DFS. Cek urutannya dengan tumpukan.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2026",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2026-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "B. Comma Sprinkler",
+    "url": "https://codeforces.com/gym/102482#B",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Koma menyebar di dalam satu komponen graf kata.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]

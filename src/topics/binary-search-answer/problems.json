@@ -1,0 +1,115 @@
+[
+  {
+    "name": "Array Division",
+    "url": "https://cses.fi/problemset/task/1085",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Binary Search",
+      "url": "https://usaco.guide/silver/binary-search"
+    }
+  },
+  {
+    "name": "Factory Machines",
+    "url": "https://cses.fi/problemset/task/1620",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Tebak waktunya: dalam t detik, berapa barang yang jadi?",
+    "via": {
+      "label": "USACO Guide: Binary Search",
+      "url": "https://usaco.guide/silver/binary-search"
+    }
+  },
+  {
+    "name": "Convention",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=858",
+    "judge": "USACO Silver",
+    "level": 2,
+    "note": "Tebak waktu tunggu terlama, lalu isi bus dengan greedy.",
+    "via": {
+      "label": "USACO Guide: Binary Search",
+      "url": "https://usaco.guide/silver/binary-search"
+    }
+  },
+  {
+    "name": "Maximum Median",
+    "url": "https://codeforces.com/contest/1201/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Tebak median akhirnya, lalu hitung biaya untuk mencapainya.",
+    "via": {
+      "label": "USACO Guide: Binary Search",
+      "url": "https://usaco.guide/silver/binary-search"
+    },
+    "rating": 1400
+  },
+  {
+    "name": "Social Distancing",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1038",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Sekarang yang dimaksimalkan jarak terkecil, jadi arah binary search-nya terbalik.",
+    "via": {
+      "label": "USACO Guide: Binary Search",
+      "url": "https://usaco.guide/silver/binary-search"
+    }
+  },
+  {
+    "name": "Max Median",
+    "url": "https://codeforces.com/contest/1486/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Tebak median, ubah elemen menjadi +1 atau −1, lalu pakai prefix minimum.",
+    "via": {
+      "label": "USACO Guide: Binary Search",
+      "url": "https://usaco.guide/silver/binary-search"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Bakery",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1302",
+    "judge": "USACO Silver",
+    "level": 4,
+    "note": "Tebak total peningkatan oven. Setelah itu tiap teman hanya memberi batas atas dan bawah.",
+    "via": {
+      "label": "USACO Guide: Binary Search",
+      "url": "https://usaco.guide/silver/binary-search"
+    }
+  },
+  {
+    "name": "E. Concerto de Pandemic",
+    "url": "https://qoj.ac/contest/989#E",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Cari waktu tempuh terkecil; mengeceknya adalah soal menutup selang di lingkaran.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "Subtree Removal Game",
+    "url": "https://codeforces.com/contest/2206/problem/B",
+    "judge": "ICPC Asia Pacific Championship 2026",
+    "level": 5,
+    "note": "Cari nilai permainan: untuk tebakan v, siapa yang menang?",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2026",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2026-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "F. Low Power",
+    "url": "https://codeforces.com/gym/101208#F",
+    "judge": "World Finals 2013 (Codeforces Gym)",
+    "level": 6,
+    "note": "Tebak selisih daya terbesar, lalu cek dengan greedy setelah diurutkan.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2013",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2013-ICPC-World-Finals/finals2013solutions.pdf"
+    }
+  }
+]

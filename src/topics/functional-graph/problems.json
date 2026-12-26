@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Badge",
+    "url": "https://codeforces.com/contest/1020/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Mulai dari tiap murid, berhenti di yang pertama terulang.",
+    "via": {
+      "label": "USACO Guide: Introduction to Functional Graphs",
+      "url": "https://usaco.guide/silver/func-graphs"
+    },
+    "rating": 1000
+  },
+  {
+    "name": "The Bovine Shuffle",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=764",
+    "judge": "USACO Silver",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Introduction to Functional Graphs",
+      "url": "https://usaco.guide/silver/func-graphs"
+    }
+  },
+  {
+    "name": "Planets Cycles",
+    "url": "https://cses.fi/problemset/task/1751",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Untuk tiap simpul: panjang ekornya ditambah panjang siklusnya.",
+    "via": {
+      "label": "USACO Guide: Introduction to Functional Graphs",
+      "url": "https://usaco.guide/silver/func-graphs"
+    }
+  },
+  {
+    "name": "Luxury River Cruise",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=284",
+    "judge": "USACO Old Silver",
+    "level": 2,
+    "note": "Langkahnya terlalu banyak: temukan siklusnya, lalu pakai sisa bagi.",
+    "via": {
+      "label": "USACO Guide: Introduction to Functional Graphs",
+      "url": "https://usaco.guide/silver/func-graphs"
+    }
+  },
+  {
+    "name": "Visits",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1230",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Di tiap siklus, tepat satu kunjungan harus dikorbankan. Pilih yang termurah.",
+    "via": {
+      "label": "USACO Guide: Introduction to Functional Graphs",
+      "url": "https://usaco.guide/silver/func-graphs"
+    }
+  },
+  {
+    "name": "Medium Demon Problem (hard version)",
+    "url": "https://codeforces.com/contest/2044/problem/G2",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Hitung berapa hadiah yang menumpuk saat ekor mengalir ke siklus.",
+    "via": {
+      "label": "USACO Guide: Additional Practice for USACO Silver",
+      "url": "https://usaco.guide/silver/silver-conclusion"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Planets Queries II",
+    "url": "https://cses.fi/problemset/task/1160",
+    "judge": "CSES",
+    "level": 4,
+    "note": "Jarak dari a ke b, di ekor maupun di siklus, untuk banyak pertanyaan.",
+    "via": {
+      "label": "USACO Guide: Binary Jumping",
+      "url": "https://usaco.guide/plat/binary-jump"
+    }
+  },
+  {
+    "name": "Cooperative Game",
+    "url": "https://codeforces.com/contest/1137/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Soal interaktif: dua penunjuk dengan kecepatan berbeda menemukan siklusnya.",
+    "via": {
+      "label": "USACO Guide: Introduction to Functional Graphs",
+      "url": "https://usaco.guide/silver/func-graphs"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "H. Hobson's Trains",
+    "url": "https://codeforces.com/gym/102511#H",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Hitung penumpang di ekor dan di siklus secara terpisah; di siklus, tujuannya berupa busur.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]

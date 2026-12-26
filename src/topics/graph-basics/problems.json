@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Milk Factory",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=940",
+    "judge": "USACO Bronze",
+    "level": 1,
+    "note": "Cukup hitung panah keluar: berapa stasiun yang tidak punya?",
+    "via": {
+      "label": "USACO Guide: Introduction to Graphs",
+      "url": "https://usaco.guide/bronze/intro-graphs"
+    }
+  },
+  {
+    "name": "The Great Revegetation",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=916",
+    "judge": "USACO Bronze",
+    "level": 1,
+    "note": "Buat daftar tetangga, lalu pilih jenis rumput terkecil yang belum dipakai tetangga.",
+    "via": {
+      "label": "USACO Guide: Introduction to Graphs",
+      "url": "https://usaco.guide/bronze/intro-graphs"
+    }
+  },
+  {
+    "name": "Livestock Lineup",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=965",
+    "judge": "USACO Bronze",
+    "level": 2,
+    "note": "Tiap aturan adalah sisi. Bentuk grafnya selalu berupa rantai.",
+    "via": {
+      "label": "USACO Guide: Introduction to Graphs",
+      "url": "https://usaco.guide/bronze/intro-graphs"
+    }
+  },
+  {
+    "name": "Hoofball",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=808",
+    "judge": "USACO Bronze",
+    "level": 3,
+    "note": "Tiap anak mengoper ke yang terdekat: hitung panah masuknya.",
+    "via": {
+      "label": "USACO Guide: Introduction to Graphs",
+      "url": "https://usaco.guide/bronze/intro-graphs"
+    }
+  },
+  {
+    "name": "Family Tree",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=833",
+    "judge": "USACO Bronze",
+    "level": 4,
+    "note": "Naik dari dua sapi ke leluhur yang sama, lalu sebutkan hubungannya.",
+    "via": {
+      "label": "USACO Guide: Introduction to Graphs",
+      "url": "https://usaco.guide/bronze/intro-graphs"
+    }
+  },
+  {
+    "name": "Mirror Maze",
+    "url": "https://codeforces.com/contest/2045/problem/M",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Tiap sel menjadi empat simpul, satu per sisi. Cermin menentukan sisi mana yang terhubung.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "B. Comma Sprinkler",
+    "url": "https://codeforces.com/gym/102482#B",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Tiap kata menjadi dua simpul, awal dan akhirnya. Setelah grafnya benar, sisanya mudah.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  },
+  {
+    "name": "E. Dead-End Detector",
+    "url": "https://codeforces.com/gym/102511#E",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Simpan derajat tiap simpul, lalu buang daun berulang kali.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]

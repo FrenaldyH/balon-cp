@@ -1,0 +1,106 @@
+[
+  {
+    "name": "a-Good String",
+    "url": "https://codeforces.com/contest/1385/problem/D",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Satu separuh diisi satu huruf, separuh lainnya diselesaikan dengan huruf berikutnya. Coba dua pilihan.",
+    "via": {
+      "label": "Codeforces, tag \"divide and conquer\"",
+      "url": "https://codeforces.com/problemset?tags=divide+and+conquer"
+    },
+    "rating": 1500
+  },
+  {
+    "name": "Divide and Summarize",
+    "url": "https://codeforces.com/contest/1461/problem/D",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Potong menurut nilai tengah, dan catat jumlah tiap bagian yang muncul.",
+    "via": {
+      "label": "Codeforces, tag \"divide and conquer\"",
+      "url": "https://codeforces.com/problemset?tags=divide+and+conquer"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Equivalent Strings",
+    "url": "https://codeforces.com/contest/559/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Dua string setara jika separuhnya setara, lurus atau bersilang.",
+    "via": {
+      "label": "Codeforces, tag \"divide and conquer\"",
+      "url": "https://codeforces.com/problemset?tags=divide+and+conquer"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Painting Fence",
+    "url": "https://codeforces.com/contest/448/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Cat mendatar sampai papan terendah, lalu pecah di sana; bandingkan dengan mengecat tegak semuanya.",
+    "via": {
+      "label": "Codeforces, tag \"divide and conquer\"",
+      "url": "https://codeforces.com/problemset?tags=divide+and+conquer"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Static Range Minimum Queries",
+    "url": "https://cses.fi/problemset/task/1647",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Jawab pertanyaan yang menyeberangi tengah dari minimum yang dihitung dari tengah ke kedua arah.",
+    "via": {
+      "label": "USACO Guide: Divide & Conquer - SRQ",
+      "url": "https://usaco.guide/plat/DC-SRQ"
+    }
+  },
+  {
+    "name": "Non-Decreasing Subsequences",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=997",
+    "judge": "USACO Platinum",
+    "level": 4,
+    "note": "Hitung subsequence dari tengah ke kiri dan ke kanan, lalu gabungkan keduanya untuk tiap pertanyaan.",
+    "via": {
+      "label": "USACO Guide: Divide & Conquer - SRQ",
+      "url": "https://usaco.guide/plat/DC-SRQ"
+    }
+  },
+  {
+    "name": "I. Stable Planetary System",
+    "url": "https://qoj.ac/contest/989#I",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Planet dengan periode sama menjadi soal pasangan titik terdekat, yang diselesaikan dengan membelah dua.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "Deck-Building Game",
+    "url": "https://codeforces.com/contest/1906/problem/K",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Kalikan banyak polinom XOR secara berpasangan, bukan berurutan, supaya ukurannya kecil di lapis bawah.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "D. Money for Nothing",
+    "url": "https://codeforces.com/gym/101471#D",
+    "judge": "World Finals 2017 (Codeforces Gym)",
+    "level": 6,
+    "note": "Pasangan terbaik bergerak searah. Selesaikan titik tengah dulu, lalu dua sisinya punya calon lebih sedikit.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2017",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2017-ICPC-World-Finals/finals2017solutions.pdf"
+    }
+  }
+]
