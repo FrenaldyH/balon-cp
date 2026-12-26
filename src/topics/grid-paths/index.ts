@@ -18,7 +18,7 @@ const topic: Topic = {
     'Keadaannya dua angka, dan tiap angka hanya bertambah.',
   ],
   pitfalls: [
-    { title: 'Boleh bergerak ke empat arah', body: 'Kalau bisa kembali, sel saling membutuhkan dan tidak ada urutan pengisian. Itu soal graf: pakai BFS atau Dijkstra.' },
+    { title: 'Boleh bergerak ke empat arah', body: 'Jika bisa kembali, sel saling membutuhkan dan tidak ada urutan pengisian. Itu soal graf: gunakan BFS atau Dijkstra.' },
     { title: 'Lupa modulo', body: 'Banyaknya jalan tumbuh sangat cepat. Ambil sisa setiap kali menjumlahkan, bukan hanya di akhir.' },
     { title: 'Awal atau tujuan berupa dinding', body: 'Jawabannya 0. Pastikan pemeriksaan dinding didahulukan sebelum mengisi sel awal dengan 1.' },
   ],

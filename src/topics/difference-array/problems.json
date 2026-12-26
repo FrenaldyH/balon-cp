@@ -4,7 +4,7 @@
     "url": "https://codeforces.com/contest/816/problem/B",
     "judge": "Codeforces",
     "level": 1,
-    "note": "Persis algoritma di panggung, lalu prefix sum sekali lagi untuk menjawab.",
+    "note": "Penerapan langsung algoritma pada visualisasi, lalu prefix sum sekali lagi untuk menjawab.",
     "via": {
       "label": "USACO Guide: More on Prefix Sums",
       "url": "https://usaco.guide/silver/more-prefix-sums"

@@ -26,7 +26,7 @@ const topic: Topic = {
   idea: [
     'Kadang ada kewajiban: tiap penyanyi tampil 2 sampai 4 kali, atau tiap bus harus berangkat paling sedikit sekali. Aliran 0, yang biasanya selalu sah, sekarang melanggar aturan.',
     'Triknya: kirim dulu yang wajib, tanpa peduli seimbang atau tidak. Sebagian simpul jadi kelebihan, sebagian kekurangan. Seperti pembukuan setelah semua tagihan dibayar: ada yang surplus, ada yang minus.',
-    'Lalu perbaiki dengan max flow biasa. Hubungkan sumber baru S ke semua yang kelebihan dan semua yang kekurangan ke tujuan baru T, memakai sisa ruang di tiap pipa. Kalau semua kelebihan bisa disalurkan, batasnya bisa dipenuhi.',
+    'Lalu perbaiki dengan max flow biasa. Hubungkan sumber baru S ke semua yang kelebihan dan semua yang kekurangan ke tujuan baru T, memakai sisa ruang di tiap pipa. Jika semua kelebihan bisa disalurkan, batasnya bisa dipenuhi.',
   ],
   cost: { time: 'O(V² E)', space: 'O(V + E)', why: 'Dua kali max flow di graf yang hampir sama: tambah dua simpul, satu sisi bantu, dan paling banyak satu sisi per simpul.' },
   when: [
@@ -60,6 +60,6 @@ const topic: Topic = {
     })
     return toPlay(boundedFlow(n, edges), String)
   },
-  quiz: 'Berapa aliran terbesar dari s ke t yang memenuhi semua batas? Tulis -1 kalau mustahil.',
+  quiz: 'Berapa aliran terbesar dari s ke t yang memenuhi semua batas? Tulis -1 jika mustahil.',
 }
 export default topic

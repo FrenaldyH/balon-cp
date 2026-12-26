@@ -4,7 +4,7 @@
     "url": "https://judge.yosupo.jp/problem/bipartitematching",
     "judge": "Library Checker",
     "level": 1,
-    "note": "Persis kode di halaman ini, tapi datanya besar. Coba juga Hopcroft-Karp.",
+    "note": "Persis kode di halaman ini, tetapi datanya besar. Coba juga Hopcroft-Karp.",
     "via": {
       "label": "USACO Guide: Maximum Flow",
       "url": "https://usaco.guide/adv/max-flow"
@@ -84,7 +84,7 @@
     "url": "https://codeforces.com/contest/1773/problem/D",
     "judge": "ICPC Northern Eurasia 2022",
     "level": 5,
-    "note": "Papan yang sudah bisa ditutup domino. Pasangan sel mana yang kalau dibuang membuatnya gagal?",
+    "note": "Papan yang sudah bisa ditutup domino. Pasangan sel mana yang jika dibuang membuatnya gagal?",
     "via": {
       "label": "OI Wiki: Bipartite matching",
       "url": "https://oi-wiki.org/graph/graph-matching/bigraph-match/"

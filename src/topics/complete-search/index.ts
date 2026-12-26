@@ -5,20 +5,20 @@ import code from './code.cpp?raw'
 import { farthest } from './steps.ts'
 
 const topic: Topic = {
-  hook: 'Kalau kemungkinannya sedikit, periksa semuanya.',
+  hook: 'Jika kemungkinannya sedikit, periksa semuanya.',
   idea: [
-    'Lupa di saku mana kunci Anda? Periksa semua saku. Tidak elegan, tapi pasti ketemu, dan tidak ada yang perlu dibuktikan.',
+    'Lupa di saku mana kunci Anda? Periksa semua saku. Tidak elegan, tetapi pasti ditemukan, dan tidak ada yang perlu dibuktikan.',
     'Bagian yang sulit adalah memilih apa yang dicoba. Sering kali cukup mencoba satu bagian jawaban, lalu sisanya sudah pasti. Mencoba dua sudut sebuah persegi, misalnya, sudah menentukan dua sudut lainnya.',
   ],
   cost: { time: 'O(n²)', space: 'O(1)', why: 'Untuk pasangan ada n(n − 1)/2 kemungkinan. Untuk tiga elemen O(n³), untuk semua himpunan bagian O(2ⁿ), untuk semua urutan O(n!).' },
   when: [
     'Batasannya kecil: n ≤ 20 untuk himpunan bagian, n ≤ 10 untuk urutan, n ≤ 400 untuk tiga loop.',
     'Butuh jawaban yang pasti benar untuk dibandingkan dengan solusi cepat (stress test).',
-    'Kalau satu bagian jawaban sudah dipilih, sisanya bisa dihitung langsung.',
+    'Jika satu bagian jawaban sudah dipilih, sisanya bisa dihitung langsung.',
   ],
   pitfalls: [
-    { title: 'Memeriksa dua kali', body: 'Kalau urutan tidak penting, mulai j dari i + 1. Mulai dari 0 membuat tiap pasangan dihitung dua kali dan elemen dipasangkan dengan dirinya sendiri.' },
-    { title: 'Mencoba hal yang salah', body: 'Kalau nilainya sampai 10⁹ tapi hanya ada 100 elemen, coba elemennya, bukan semua nilai. Jawaban biasanya menempel pada salah satu elemen.' },
+    { title: 'Memeriksa dua kali', body: 'Jika urutan tidak penting, mulai j dari i + 1. Mulai dari 0 membuat tiap pasangan dihitung dua kali dan elemen dipasangkan dengan dirinya sendiri.' },
+    { title: 'Mencoba hal yang salah', body: 'Jika nilainya sampai 10⁹ tetapi hanya ada 100 elemen, coba elemennya, bukan semua nilai. Jawaban biasanya menempel pada salah satu elemen.' },
     { title: 'Menyerah terlalu cepat', body: 'Hitung dulu banyak kemungkinannya. Tiga loop dengan n = 300 hanya 27 juta putaran, jauh di bawah batas satu detik.' },
   ],
   sources: [

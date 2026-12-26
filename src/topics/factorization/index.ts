@@ -8,18 +8,18 @@ const topic: Topic = {
   hook: 'Pecah menjadi bilangan prima, dan banyak soal pembagi menjadi mudah.',
   idea: [
     'Coba bagi n dengan 2, 3, 4, dan seterusnya. Setiap ada yang membagi, keluarkan sebanyak mungkin. Yang ditemukan pasti prima, karena faktor yang lebih kecil sudah habis dikeluarkan.',
-    'Berhenti begitu p² melebihi sisanya. Kalau sisanya masih bisa dipecah, salah satu faktornya tidak lebih besar dari akarnya, dan itu pasti sudah ketemu. Jadi sisanya prima.',
+    'Berhenti begitu p² melebihi sisanya. Jika sisanya masih bisa dipecah, salah satu faktornya tidak lebih besar dari akarnya, dan itu pasti sudah ditemukan. Jadi sisanya prima.',
     'Faktor prima itu seperti resep: 360 = 2³ · 3² · 5. Membuat pembagi berarti memilih berapa banyak tiap bahan dipakai, jadi banyaknya (3+1)(2+1)(1+1) = 24.',
   ],
   cost: { time: 'O(√n)', space: 'O(log n)', why: 'Pembagi yang dicoba paling besar √n. Untuk banyak bilangan sampai 10⁷, siapkan faktor prima terkecil dengan sieve: O(log n) per bilangan.' },
   when: [
     'Banyak pembagi, jumlah pembagi, atau pembagi bersama.',
     'Hasil kali harus kuadrat sempurna, atau habis dibagi k: yang penting hanya pangkat tiap prima.',
-    'Banyak bilangan sekaligus dengan nilai sampai sekitar 10⁷: pakai tabel faktor prima terkecil.',
+    'Banyak bilangan sekaligus dengan nilai sampai sekitar 10⁷: gunakan tabel faktor prima terkecil.',
   ],
   pitfalls: [
     { title: 'Lupa sisa di akhir', body: 'Untuk 14, perulangannya berhenti dengan sisa 7. Tanpa pemeriksaan n > 1, faktor 7 hilang.' },
-    { title: 'p · p meluap', body: 'Dengan p bertipe int, p * p meluap mulai p = 46341. Pakai long long.' },
+    { title: 'p · p meluap', body: 'Dengan p bertipe int, p * p meluap mulai p = 46341. Gunakan long long.' },
     { title: 'n sampai 10¹⁸', body: '√n menjadi 10⁹, terlalu lambat. Butuh Pollard rho.' },
   ],
   sources: [

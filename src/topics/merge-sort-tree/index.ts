@@ -7,20 +7,20 @@ import { countBelow } from './steps.ts'
 const topic: Topic = {
   hook: 'Segment tree yang tiap simpulnya menyimpan daftar terurut.',
   idea: [
-    'Pertanyaannya: berapa angka di rentang ini yang lebih kecil dari x? Kalau rentangnya terurut, satu binary search cukup. Sayangnya rentangnya bisa mulai dan berakhir di mana saja.',
-    'Segment tree memecah rentang apa pun menjadi sekitar 2 log n blok yang sudah disiapkan. Kalau tiap blok disimpan dalam keadaan terurut, tinggal satu binary search per blok, lalu jumlahkan.',
+    'Pertanyaannya: berapa angka di rentang ini yang lebih kecil dari x? Jika rentangnya terurut, satu binary search cukup. Sayangnya rentangnya bisa mulai dan berakhir di mana saja.',
+    'Segment tree memecah rentang apa pun menjadi sekitar 2 log n blok yang sudah disiapkan. Jika tiap blok disimpan dalam keadaan terurut, tinggal satu binary search per blok, lalu jumlahkan.',
     'Menyiapkannya persis merge sort yang semua hasil antaranya disimpan, tidak dibuang. Dari situlah namanya.',
   ],
   cost: { time: 'O(n log n), lalu O(log² n)', space: 'O(n log n)', why: 'Tiap elemen tersimpan sekali di tiap tingkat. Satu pertanyaan memakai O(log n) blok, masing-masing satu binary search.' },
   when: [
     'Banyak angka di rentang yang lebih kecil, lebih besar, atau di antara dua nilai.',
-    'Pertanyaan harus dijawab saat itu juga (online). Kalau semua pertanyaan boleh dibaca dulu, urutkan pertanyaannya dan pakai Fenwick tree: lebih cepat dan lebih hemat memori.',
+    'Pertanyaan harus dijawab saat itu juga (online). Jika semua pertanyaan boleh dibaca dulu, urutkan pertanyaannya dan gunakan Fenwick tree: lebih cepat dan lebih hemat memori.',
     'Array tidak berubah.',
   ],
   pitfalls: [
-    { title: 'lower_bound atau upper_bound', body: 'lower_bound menghitung yang lebih kecil dari x. Untuk yang lebih kecil atau sama, pakai upper_bound.' },
+    { title: 'lower_bound atau upper_bound', body: 'lower_bound menghitung yang lebih kecil dari x. Untuk yang lebih kecil atau sama, gunakan upper_bound.' },
     { title: 'Ada pembaruan', body: 'Mengubah satu angka berarti memperbaiki daftar di setiap leluhurnya. Daftar biasa harus digeser, jadi butuh struktur lain.' },
-    { title: 'Mencari angka terkecil ke-k', body: 'Bisa dengan binary search jawaban di atas struktur ini, tapi log-nya menjadi tiga. Wavelet tree atau persistent segment tree lebih cepat.' },
+    { title: 'Mencari angka terkecil ke-k', body: 'Bisa dengan binary search jawaban di atas struktur ini, tetapi log-nya menjadi tiga. Wavelet tree atau persistent segment tree lebih cepat.' },
   ],
   sources: [{ label: 'cp-algorithms: Segment tree, bagian "Saving the entire subarrays in each vertex"', url: 'https://cp-algorithms.com/data_structures/segment_tree.html' }],
   code,

@@ -39,7 +39,7 @@ export function* stones(piles: number[], moves: number[]): Generator<Step, boole
   const all = piles.reduce((s, p) => s ^ g[p], 0)
   yield {
     ...show('xor', `Beberapa tumpukan digabung dengan XOR angka Grundy-nya: ${piles.map((p) => g[p]).join(' ⊕ ')}.`, (y) => (piles.includes(y) ? 'candidate' : undefined), [], () => 'candidate'),
-    ask: ask('Siapa yang menang kalau keduanya bermain sempurna?', all ? 'Pemain pertama' : 'Pemain kedua', ['Pemain pertama', 'Pemain kedua'], `XOR-nya ${all}. ${all ? 'Bukan 0, jadi pemain pertama bisa membuatnya 0.' : 'Sudah 0, jadi langkah apa pun merusaknya, dan pemain kedua selalu bisa mengembalikannya ke 0.'}`),
+    ask: ask('Siapa yang menang jika keduanya bermain sempurna?', all ? 'Pemain pertama' : 'Pemain kedua', ['Pemain pertama', 'Pemain kedua'], `XOR-nya ${all}. ${all ? 'Bukan 0, jadi pemain pertama bisa membuatnya 0.' : 'Sudah 0, jadi langkah apa pun merusaknya, dan pemain kedua selalu bisa mengembalikannya ke 0.'}`),
   }
   // From a XOR above 0 there is always a move that makes it 0.
   const good = piles.flatMap((p, i) => moves.filter((m) => m <= p && (all ^ g[p] ^ g[p - m]) === 0).map((m) => [i, m]))[0]

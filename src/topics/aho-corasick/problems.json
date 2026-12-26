@@ -95,7 +95,7 @@
     "url": "https://codeforces.com/gym/102511#G",
     "judge": "World Finals 2019 (Codeforces Gym)",
     "level": 6,
-    "note": "Tiap nama adalah huruf ditambah nama ibunya. Balik semuanya, lalu taruh pertanyaannya di trie.",
+    "note": "Tiap nama adalah huruf ditambah nama ibunya. Balik semuanya, lalu letakkan pertanyaannya di trie.",
     "via": {
       "label": "Sketsa solusi juri World Finals 2019",
       "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"

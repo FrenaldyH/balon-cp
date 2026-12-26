@@ -31,7 +31,7 @@ export function* crt(rules: Rule[]): Generator<Step, number> {
     const [r, n] = rules[i]
     const g = gcd(m, n)
     if ((r - x) % g) {
-      yield show('clash', `Syarat ini bentrok: ${m} dan ${n} sama-sama habis dibagi ${g}, tapi ${x} dan ${r} bersisa berbeda modulo ${g}.`, i, [x])
+      yield show('clash', `Syarat ini bentrok: ${m} dan ${n} sama-sama habis dibagi ${g}, tetapi ${x} dan ${r} bersisa berbeda modulo ${g}.`, i, [x])
       return -1
     }
     const tried = [x]

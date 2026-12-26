@@ -7,7 +7,7 @@ import { discreteLog } from './steps.ts'
 const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a)
 
 const topic: Topic = {
-  hook: 'Mencari pangkatnya, kalau hasilnya sudah diketahui.',
+  hook: 'Mencari pangkatnya, jika hasilnya sudah diketahui.',
   idea: [
     'Menghitung aˣ mod m mudah. Kebalikannya, mencari x dari hasilnya, sulit karena nilainya melompat-lompat tanpa pola. Mencoba semua x berarti sampai m percobaan.',
     'Tulis x = k·i − j dengan k sekitar √m. Persamaannya menjadi a^(k·i) = b · a^j. Ruas kiri hanya bergantung pada i, ruas kanan hanya pada j, dan masing-masing hanya sekitar √m kemungkinan.',
@@ -21,8 +21,8 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'a dan m punya faktor bersama', body: 'Membagi dengan aʲ tidak sah. Keluarkan dulu faktor bersamanya, lalu selesaikan sisanya.' },
-    { title: 'Bukan x terkecil', body: 'Kalau nilai yang sama muncul beberapa kali di langkah kecil, simpan j yang terbesar supaya x-nya terkecil.' },
-    { title: 'x = 0', body: 'Kalau b = 1, jawabannya 0. Rumus k·i − j tidak pernah memberi 0, jadi periksa sendiri.' },
+    { title: 'Bukan x terkecil', body: 'Jika nilai yang sama muncul beberapa kali di langkah kecil, simpan j yang terbesar supaya x-nya terkecil.' },
+    { title: 'x = 0', body: 'Jika b = 1, jawabannya 0. Rumus k·i − j tidak pernah memberi 0, jadi periksa sendiri.' },
   ],
   sources: [{ label: 'cp-algorithms: Discrete logarithm', url: 'https://cp-algorithms.com/algebra/discrete-log.html' }],
   code,
@@ -46,6 +46,6 @@ const topic: Topic = {
     if (gcd(a, m) > 1) throw new Error(`Bilangan pokok: ${a} dan ${m} sama-sama habis dibagi ${gcd(a, m)}. Pilih yang tidak punya faktor bersama.`)
     return toPlay(discreteLog(a, parseInt1(raw.b, { name: 'Hasil', min: 1, max: m - 1 }), m), String)
   },
-  quiz: 'Berapa x terkecil, mulai dari 0, sehingga a pangkat x bersisa b? Tulis -1 kalau tidak ada.',
+  quiz: 'Berapa x terkecil, mulai dari 0, sehingga a pangkat x bersisa b? Tulis -1 jika tidak ada.',
 }
 export default topic

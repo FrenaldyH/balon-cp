@@ -4,7 +4,7 @@
     "url": "https://atcoder.jp/contests/dp/tasks/dp_d",
     "judge": "AtCoder",
     "level": 1,
-    "note": "Persis algoritma di panggung.",
+    "note": "Penerapan langsung algoritma pada visualisasi.",
     "via": {
       "label": "cp-algorithms: Knapsack",
       "url": "https://cp-algorithms.com/dynamic_programming/knapsack.html"
@@ -26,7 +26,7 @@
     "url": "https://cses.fi/problemset/task/1745",
     "judge": "CSES",
     "level": 2,
-    "note": "Bukan nilai terbaik, tapi jumlah mana saja yang bisa dibentuk.",
+    "note": "Bukan nilai terbaik, tetapi jumlah mana saja yang bisa dibentuk.",
     "via": {
       "label": "USACO Guide: Knapsack DP",
       "url": "https://usaco.guide/gold/knapsack"

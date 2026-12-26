@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2195",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis algoritma di panggung, tapi titik di tepi juga dicetak. Baca syaratnya.",
+    "note": "Penerapan langsung algoritma pada visualisasi, tetapi titik di tepi juga dicetak. Baca syaratnya.",
     "via": {
       "label": "CSES: Convex Hull",
       "url": "https://cses.fi/problemset/task/2195"
@@ -15,7 +15,7 @@
     "url": "https://usaco.org/index.php?page=viewproblem2&cpid=382",
     "judge": "USACO",
     "level": 2,
-    "note": "Buat selubung satu tim, lalu cek titik tim lain di dalamnya.",
+    "note": "Buat selubung satu tim, lalu periksa titik tim lain di dalamnya.",
     "via": {
       "label": "USACO Guide: Convex Hull",
       "url": "https://usaco.guide/plat/convex-hull"

@@ -8,9 +8,9 @@ import { coloursBelow } from './steps.ts'
 const topic: Topic = {
   hook: 'Menggabungkan banyak kumpulan dengan murah: selalu tuang yang kecil ke yang besar.',
   idea: [
-    'Untuk tahu ada berapa warna di tiap subtree, kumpulan warna anak-anak harus digabung ke induknya. Kalau tiap kali disalin utuh, tree berbentuk rantai membuat kita menyalin 1 + 2 + 3 + … elemen.',
+    'Untuk tahu ada berapa warna di tiap subtree, kumpulan warna anak-anak harus digabung ke induknya. Jika tiap kali disalin utuh, tree berbentuk rantai membuat kita menyalin 1 + 2 + 3 + … elemen.',
     'Saat menyatukan dua kotak mainan, orang yang malas akan menuang kotak yang hampir kosong ke kotak yang penuh. Itu saja triknya.',
-    'Kenapa cukup? Setiap kali sebuah elemen dituang, kumpulan tempatnya tinggal menjadi paling sedikit dua kali lebih besar dari sebelumnya, kalau elemen kembar ikut dihitung. Menggandakan dari 1 sampai n hanya bisa log₂ n kali.',
+    'Kenapa cukup? Setiap kali sebuah elemen dituang, kumpulan tempatnya tinggal menjadi paling sedikit dua kali lebih besar dari sebelumnya, jika elemen kembar ikut dihitung. Menggandakan dari 1 sampai n hanya bisa log₂ n kali.',
   ],
   cost: { time: 'O(n log² n)', space: 'O(n)', why: 'Tiap elemen dituang paling banyak log₂ n kali, dan tiap penuangan ke std::set butuh O(log n).' },
   when: [
@@ -19,9 +19,9 @@ const topic: Topic = {
     'Mencari pasangan di jalur lewat simpul u: cocokkan isi kumpulan kecil dengan isi kumpulan besar.',
   ],
   pitfalls: [
-    { title: 'Menyalin set', body: 'swap pada std::set hanya menukar pointer. Menulis big = small malah menyalin semuanya, dan keunggulannya hilang.' },
+    { title: 'Menyalin set', body: 'swap pada std::set hanya menukar pointer. Menulis big = small justru menyalin semuanya, dan keunggulannya hilang.' },
     { title: 'Mengambil jawaban terlambat', body: 'Setelah kumpulan milik v dipindah ke induknya, isinya bukan milik v lagi. Catat jawaban v sebelum digabung.' },
-    { title: 'Nilai yang bergeser', body: 'Kalau semua isi kumpulan harus bertambah saat naik (misalnya jarak), jangan ubah satu per satu. Simpan satu angka geseran untuk seluruh kumpulan.' },
+    { title: 'Nilai yang bergeser', body: 'Jika semua isi kumpulan harus bertambah saat naik (misalnya jarak), jangan ubah satu per satu. Simpan satu angka geseran untuk seluruh kumpulan.' },
   ],
   sources: [
     { label: 'USACO Guide: Small-To-Large Merging', url: 'https://usaco.guide/plat/merging' },

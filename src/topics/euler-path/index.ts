@@ -23,13 +23,13 @@ function randomWalk(n: number, length: number) {
 const topic: Topic = {
   hook: 'Lewati semua jalan tepat sekali, tanpa mengangkat pensil.',
   idea: [
-    'Permainan menggambar tanpa mengangkat pensil adalah soal Euler path: pakai semua sisi, masing-masing sekali. Simpul boleh dikunjungi berkali-kali.',
+    'Permainan menggambar tanpa mengangkat pensil adalah soal Euler path: gunakan semua sisi, masing-masing sekali. Simpul boleh dikunjungi berkali-kali.',
     'Tiap kali melewati simpul, satu sisi habis untuk masuk dan satu untuk keluar. Jadi simpul dengan sisi berjumlah ganjil hanya bisa menjadi awal atau akhir, dan paling banyak ada dua.',
-    'Hierholzer berjalan sebebasnya sampai buntu. Simpul yang buntu pasti ujung belakang rute, jadi ditulis, lalu mundur satu langkah. Kalau di jalan mundur ada sisi yang belum dipakai, jalan memutar itu otomatis terselip di tempat yang tepat.',
+    'Hierholzer berjalan sebebasnya sampai buntu. Simpul yang buntu pasti ujung belakang rute, jadi ditulis, lalu mundur satu langkah. Jika di jalan mundur ada sisi yang belum dipakai, jalan memutar itu otomatis terselip di tempat yang tepat.',
   ],
   cost: { time: 'O(n + m)', space: 'O(n + m)', why: 'Tiap sisi dilewati sekali dan ditulis sekali. Penunjuk next[u] memastikan sisi yang sudah dipakai tidak dilihat berulang-ulang.' },
   when: [
-    'Tiap jalan, kartu domino, atau pasangan harus dipakai tepat sekali. Kalau yang harus sekali adalah simpulnya, itu Hamiltonian path, dan itu jauh lebih sulit.',
+    'Tiap jalan, kartu domino, atau pasangan harus dipakai tepat sekali. Jika yang harus sekali adalah simpulnya, itu Hamiltonian path, dan itu jauh lebih sulit.',
     'Menyusun potongan yang saling tumpang tindih menjadi satu teks: tiap potongan adalah sisi dari awalannya ke akhirannya.',
     'Memberi arah pada sisi supaya masuk dan keluar tiap simpul hampir sama banyak.',
   ],
@@ -57,6 +57,6 @@ const topic: Topic = {
     const n = parseInt1(raw.n, { name: 'Banyak simpul', min: 2, max: 8 })
     return toPlay(eulerPath(n, parsePairs(raw.edges, n, 9)), (path) => path.join(' ') || '0')
   },
-  quiz: 'Mulai dari simpul ganjil terkecil (atau simpul terkecil kalau tidak ada yang ganjil), dan pilih tetangga terkecil lebih dulu. Tulis rute akhirnya, atau 0 kalau mustahil.',
+  quiz: 'Mulai dari simpul ganjil terkecil (atau simpul terkecil jika tidak ada yang ganjil), dan pilih tetangga terkecil lebih dulu. Tulis rute akhirnya, atau 0 jika mustahil.',
 }
 export default topic

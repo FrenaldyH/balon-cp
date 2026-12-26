@@ -8,8 +8,8 @@ import { scc } from './steps.ts'
 const topic: Topic = {
   hook: 'Kelompok simpul yang semuanya bisa saling mencapai.',
   idea: [
-    'Di kota dengan banyak jalan satu arah, ada kawasan tempat kamu selalu bisa pulang pergi antara dua titik mana pun. Itulah satu strongly connected component (SCC). Begitu keluar dari kawasan, tidak ada jalan kembali.',
-    'Kalau tiap SCC diciutkan menjadi satu simpul, hasilnya tidak punya siklus. Graf rumit menjadi DAG, dan di sana topological sort dan DP bisa dipakai.',
+    'Di kota dengan banyak jalan satu arah, ada kawasan tempat Anda selalu bisa pulang pergi antara dua titik mana pun. Itulah satu strongly connected component (SCC). Begitu keluar dari kawasan, tidak ada jalan kembali.',
+    'Jika tiap SCC diciutkan menjadi satu simpul, hasilnya tidak punya siklus. Graf rumit menjadi DAG, dan di sana topological sort dan DP bisa dipakai.',
     'Kosaraju memakai dua kali DFS. Yang pertama mencatat urutan selesai: simpul yang selesai terakhir pasti berada di kelompok yang tidak dimasuki kelompok lain. Setelah panah dibalik, DFS dari simpul itu tidak bisa keluar dari kelompoknya sendiri.',
   ],
   cost: { time: 'O(n + m)', space: 'O(n + m)', why: 'Dua kali DFS, ditambah satu salinan graf dengan panah terbalik. Tarjan cukup satu kali DFS, dengan kompleksitas yang sama.' },
@@ -19,7 +19,7 @@ const topic: Topic = {
     'Langkah pertama untuk 2-SAT.',
   ],
   pitfalls: [
-    { title: 'Graf tak berarah', body: 'SCC hanya untuk graf berarah. Untuk yang tak berarah, komponen biasa cukup dengan DFS, dan versi "tidak putus kalau satu sisi hilang" adalah topik bridge.' },
+    { title: 'Graf tak berarah', body: 'SCC hanya untuk graf berarah. Untuk yang tak berarah, komponen biasa cukup dengan DFS, dan versi "tidak putus jika satu sisi hilang" adalah topik bridge.' },
     { title: 'Sisi ganda setelah diciutkan', body: 'Dua kelompok bisa dihubungkan banyak sisi. Buang yang kembar sebelum menghitung derajat masuk atau banyak jalur.' },
     { title: 'Arah penomoran', body: 'Kosaraju memberi nomor sesuai urutan topologis, sedangkan Tarjan sebaliknya. Tertukar di sini berarti DP-nya membaca kelompok yang belum dihitung.' },
   ],

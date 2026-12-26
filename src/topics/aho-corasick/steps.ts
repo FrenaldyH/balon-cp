@@ -36,10 +36,10 @@ export function* ahoCorasick(patterns: string[], t: string): Generator<Step, num
     ],
   })
 
-  yield show('add', `Semua pola masuk ke satu trie. Sekarang tiap simpul butuh jawaban: kalau gagal di sini, lanjut dari mana?`)
+  yield show('add', `Semua pola masuk ke satu trie. Sekarang tiap simpul butuh jawaban: jika gagal di sini, lanjut dari mana?`)
   const order = names.filter(Boolean).sort((a, b) => a.length - b.length || id.get(a)! - id.get(b)!)
   for (const w of order.filter((x) => x.length === 1)) link.set(w, '')
-  yield show('first', 'Simpul satu huruf: kalau hurufnya dibuang, tidak ada yang tersisa. Link-nya ke akar.')
+  yield show('first', 'Simpul satu huruf: jika hurufnya dibuang, tidak ada yang tersisa. Link-nya ke akar.')
   for (const w of order.filter((x) => x.length > 1)) {
     const to = suffix(w, true)
     const others = Array.from({ length: w.length - 1 }, (_, k) => w.slice(k + 1))

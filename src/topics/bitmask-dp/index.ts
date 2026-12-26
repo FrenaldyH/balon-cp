@@ -19,7 +19,7 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Prioritas operator', body: 'mask & 1 << j == 0 dibaca C++ sebagai mask & ((1 << j) == 0). Beri kurung, atau tulis mask >> j & 1.' },
-    { title: 'Memori', body: '2²⁰ × 20 bilangan long long sudah 160 MB. Pakai int kalau cukup, atau buang dimensi yang bisa dihitung dari mask.' },
+    { title: 'Memori', body: '2²⁰ × 20 bilangan long long sudah 160 MB. Gunakan int jika cukup, atau buang dimensi yang bisa dihitung dari mask.' },
     { title: 'Semua subset dari semua subset', body: 'Loop s = (s − 1) & mask totalnya O(3ⁿ), bukan O(4ⁿ). Ini masih wajar untuk n sekitar 16.' },
   ],
   sources: [

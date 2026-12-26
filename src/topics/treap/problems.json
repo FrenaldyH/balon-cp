@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2072",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: Treaps",
       "url": "https://usaco.guide/adv/treaps"
@@ -70,7 +70,7 @@
     "url": "https://www.luogu.com.cn/problem/P2042",
     "judge": "Luogu P2042",
     "level": 3,
-    "note": "Menyisipkan banyak angka sekaligus, dan subarray terbesar. Pakai ulang simpul yang dihapus.",
+    "note": "Menyisipkan banyak angka sekaligus, dan subarray terbesar. Gunakan ulang simpul yang dihapus.",
     "via": {
       "label": "OI Wiki: Treap",
       "url": "https://oi-wiki.org/ds/treap/"

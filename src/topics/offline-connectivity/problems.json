@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2133",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung, ditambah sisi awal.",
+    "note": "Sama dengan soal pada visualisasi, ditambah sisi awal.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/2133"
@@ -37,7 +37,7 @@
     "url": "https://judge.yosupo.jp/problem/persistent_unionfind",
     "judge": "Library Checker",
     "level": 2,
-    "note": "Tidak ada waktu, tapi pohon versi. DFS di sana sambil memasang dan membatalkan.",
+    "note": "Tidak ada waktu, tetapi pohon versi. DFS di sana sambil memasang dan membatalkan.",
     "via": {
       "label": "USACO Guide: Offline Deletion",
       "url": "https://usaco.guide/adv/offline-del"
@@ -107,7 +107,7 @@
     "url": "https://codeforces.com/contest/1217/problem/F",
     "judge": "Codeforces",
     "level": 4,
-    "note": "Sisinya bergantung pada jawaban sebelumnya, tapi kemungkinannya hanya dua.",
+    "note": "Sisinya bergantung pada jawaban sebelumnya, tetapi kemungkinannya hanya dua.",
     "via": {
       "label": "USACO Guide: Offline Deletion",
       "url": "https://usaco.guide/adv/offline-del"

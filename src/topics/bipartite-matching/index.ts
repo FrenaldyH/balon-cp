@@ -8,9 +8,9 @@ import { matching } from './steps.ts'
 const topic: Topic = {
   hook: 'Memasangkan sebanyak mungkin, dan boleh meminta orang lain bergeser.',
   idea: [
-    'Tiap orang punya daftar tugas yang bisa ia kerjakan, dan tiap tugas hanya untuk satu orang. Kalau tugas dibagikan asal cepat, orang terakhir bisa tidak kebagian padahal sebenarnya cukup.',
-    'Kuhn mengizinkan bergeser. Orang baru mau tugas yang sudah dipegang? Tanya pemegangnya: "bisa pindah ke tugas lain?" Kalau tugas itu juga dipegang orang, pertanyaannya diteruskan. Kalau rantainya berakhir di tugas kosong, semua bergeser dan pasangan bertambah satu.',
-    'Rantai itu disebut augmenting path. Kalau tidak ada satu pun yang tersisa, banyaknya pasangan sudah maksimum.',
+    'Tiap orang punya daftar tugas yang bisa ia kerjakan, dan tiap tugas hanya untuk satu orang. Jika tugas dibagikan asal cepat, orang terakhir bisa tidak kebagian padahal sebenarnya cukup.',
+    'Kuhn mengizinkan bergeser. Orang baru mau tugas yang sudah dipegang? Tanya pemegangnya: "bisa pindah ke tugas lain?" Jika tugas itu juga dipegang orang, pertanyaannya diteruskan. Jika rantainya berakhir di tugas kosong, semua bergeser dan pasangan bertambah satu.',
+    'Rantai itu disebut augmenting path. Jika tidak ada satu pun yang tersisa, banyaknya pasangan sudah maksimum.',
   ],
   cost: { time: 'O(V · E)', space: 'O(V + E)', why: 'Tiap orang memulai satu pencarian yang melihat tiap sisi paling banyak sekali. Hopcroft-Karp atau Dinic mencari banyak rantai sekaligus: O(E √V).' },
   when: [
@@ -20,8 +20,8 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Penanda tidak dikosongkan', body: 'Tugas yang sudah ditanya hanya ditandai selama satu giliran. Di sini cukup menyimpan nomor gilirannya, jadi tidak perlu mengosongkan array.' },
-    { title: 'Greedy saja', body: 'Mengambil tugas kosong pertama bisa berhenti di separuh dari maksimum. Greedy bagus sebagai langkah awal supaya cepat, tapi tetap lanjutkan dengan Kuhn.' },
-    { title: 'Grafnya tidak bipartit', body: 'Kalau siapa saja boleh berpasangan dengan siapa saja, algoritma ini salah. Itu matching umum, dan butuh algoritma Blossom.' },
+    { title: 'Greedy saja', body: 'Mengambil tugas kosong pertama bisa berhenti di separuh dari maksimum. Greedy bagus sebagai langkah awal supaya cepat, tetapi tetap lanjutkan dengan Kuhn.' },
+    { title: 'Grafnya tidak bipartit', body: 'Jika siapa saja boleh berpasangan dengan siapa saja, algoritma ini salah. Itu matching umum, dan butuh algoritma Blossom.' },
   ],
   sources: [
     { label: "cp-algorithms: Kuhn's algorithm", url: 'https://cp-algorithms.com/graph/kuhn_maximum_bipartite_matching.html' },

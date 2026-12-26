@@ -19,8 +19,8 @@ const topic: Topic = {
     'Menentukan benda mana yang tepat di bawah atau di atas setiap titik.',
   ],
   pitfalls: [
-    { title: 'Urutan kejadian di x yang sama', body: 'Proses yang masuk sebelum yang keluar. Kalau terbalik, dua ruas yang hanya bersentuhan di ujung tidak pernah aktif bersamaan.' },
-    { title: 'Pembanding di set', body: 'Urutannya bergantung pada letak garis sapu dan hanya sah selama belum ada yang bersentuhan. Berhenti begitu ketemu satu, jangan lanjut.' },
+    { title: 'Urutan kejadian di x yang sama', body: 'Proses yang masuk sebelum yang keluar. Jika terbalik, dua ruas yang hanya bersentuhan di ujung tidak pernah aktif bersamaan.' },
+    { title: 'Pembanding di set', body: 'Urutannya bergantung pada letak garis sapu dan hanya sah selama belum ada yang bersentuhan. Berhenti begitu ditemukan satu, jangan lanjut.' },
     { title: 'Pembagian pecahan', body: 'Menghitung y di garis sapu dengan double bisa salah urut. Kode ini membandingkan dengan cross product, jadi tetap bilangan bulat.' },
   ],
   sources: [

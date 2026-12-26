@@ -47,7 +47,7 @@ export function* minCircle(p: Point[]): Generator<Step, Circle> {
     const fits = inside(o, p[i])
     yield {
       ...show('check', `Tambah titik ${i + 1}. Apakah ia sudah ada di dalam lingkaran?`, i, [], i),
-      ask: ask(`Titik ${i + 1} masuk. Apa yang terjadi dengan lingkaran?`, fits ? 'Tetap' : `Berubah, dan titik ${i + 1} pasti di tepinya`, ['Tetap', `Berubah, dan titik ${i + 1} pasti di tepinya`, `Berubah, tapi titik ${i + 1} bisa di dalam`], fits ? 'Titiknya sudah tertutup, jadi lingkaran terkecil tidak berubah.' : `Kalau titik ${i + 1} tidak di tepi lingkaran baru, lingkaran itu bisa dikecilkan sampai menjadi yang lama, padahal yang lama tidak memuatnya.`),
+      ask: ask(`Titik ${i + 1} masuk. Apa yang terjadi dengan lingkaran?`, fits ? 'Tetap' : `Berubah, dan titik ${i + 1} pasti di tepinya`, ['Tetap', `Berubah, dan titik ${i + 1} pasti di tepinya`, `Berubah, tetapi titik ${i + 1} bisa di dalam`], fits ? 'Titiknya sudah tertutup, jadi lingkaran terkecil tidak berubah.' : `Jika titik ${i + 1} tidak di tepi lingkaran baru, lingkaran itu bisa dikecilkan sampai menjadi yang lama, padahal yang lama tidak memuatnya.`),
     }
     if (fits) {
       yield show('check', `Di dalam. Lingkaran tetap.`, i + 1)

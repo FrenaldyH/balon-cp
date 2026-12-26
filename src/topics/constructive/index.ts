@@ -7,13 +7,13 @@ import { twoGroups } from './steps.ts'
 const topic: Topic = {
   hook: 'Yang diminta bukan angka jawaban, melainkan contoh yang benar.',
   idea: [
-    'Soal konstruktif seperti diminta merakit lemari tanpa petunjuk. Tidak ada satu algoritma untuk semuanya, tapi ada dua pertanyaan yang selalu sama: kapan mustahil, dan kalau tidak mustahil, resep apa yang selalu berhasil?',
+    'Soal konstruktif seperti diminta merakit lemari tanpa petunjuk. Tidak ada satu algoritma untuk semuanya, tetapi ada dua pertanyaan yang selalu sama: kapan mustahil, dan jika tidak mustahil, resep apa yang selalu berhasil?',
     'Contoh di sini: bagi 1 sampai n menjadi dua kelompok berjumlah sama. Syaratnya jumlah total genap. Resepnya: dari yang terbesar, ambil setiap angka yang masih muat. Resep ini selalu berhasil karena kebutuhan yang tersisa tidak pernah melebihi jumlah angka yang belum dibagi.',
   ],
   cost: { time: 'O(n)', space: 'O(n)', why: 'Tiap angka dilihat sekali. Pada soal konstruktif, yang sulit biasanya menemukan resepnya, bukan menjalankannya.' },
   when: [
     'Kalimatnya "cetak susunan apa saja yang memenuhi", atau "jika ada beberapa jawaban, cetak yang mana saja".',
-    'Batasannya besar, tapi tidak ada yang perlu dimaksimalkan.',
+    'Batasannya besar, tetapi tidak ada yang perlu dimaksimalkan.',
     'Jawabannya hanya "mustahil" untuk beberapa n kecil atau untuk satu sifat seperti ganjil genap.',
   ],
   pitfalls: [

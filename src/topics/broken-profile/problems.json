@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2181",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung, dengan panjang sampai 1000.",
+    "note": "Sama dengan soal pada visualisasi, dengan panjang sampai 1000.",
     "via": {
       "label": "USACO Guide: DP on Broken Profile",
       "url": "https://usaco.guide/adv/dp-broken-profile"

@@ -7,7 +7,7 @@ import { centroids } from './steps.ts'
 const topic: Topic = {
   hook: 'Divide and conquer di tree: belah di titik keseimbangannya, berkali-kali.',
   idea: [
-    'Di array, divide and conquer membelah tepat di tengah. Di tree, "tengah" adalah centroid: simpul yang kalau dibuang, tidak ada potongan yang lebih besar dari setengahnya. Simpul seperti itu selalu ada.',
+    'Di array, divide and conquer membelah tepat di tengah. Di tree, "tengah" adalah centroid: simpul yang jika dibuang, tidak ada potongan yang lebih besar dari setengahnya. Simpul seperti itu selalu ada.',
     'Setiap jalur di tree punya dua kemungkinan: lewat centroid, atau seluruhnya berada di salah satu potongan. Hitung yang lewat centroid sekarang, lalu ulangi hal yang sama di tiap potongan.',
     'Karena ukurannya selalu terbagi dua, hanya ada log₂ n tingkat. Tiap simpul ikut dihitung sekali per tingkat, jadi totalnya n log n, bukan n².',
   ],
@@ -32,6 +32,6 @@ const topic: Topic = {
   sampleSmall: { parents: '1 2 2 3 3 4' },
   random: () => ({ parents: randomParents(rand(7, 11), rand(2, 4)).join(' ') }),
   play: ({ parents }) => toPlay(centroids(parseParents(parents, 2, 10)), (f) => String(f[0].node)),
-  quiz: 'Simpul berapa centroid pertama? Kalau ada dua, pilih yang lebih dekat ke simpul 1.',
+  quiz: 'Simpul berapa centroid pertama? Jika ada dua, pilih yang lebih dekat ke simpul 1.',
 }
 export default topic

@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1725",
     "judge": "CSES",
     "level": 1,
-    "note": "Tabel seperti di panggung, dengan enam cabang.",
+    "note": "Tabel seperti pada visualisasi, dengan enam cabang.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/1725"
@@ -15,7 +15,7 @@
     "url": "https://atcoder.jp/contests/dp/tasks/dp_i",
     "judge": "AtCoder",
     "level": 1,
-    "note": "Persis tabel di panggung.",
+    "note": "Sama dengan tabel pada visualisasi.",
     "via": {
       "label": "AtCoder: naskah soal",
       "url": "https://atcoder.jp/contests/dp/tasks/dp_i"

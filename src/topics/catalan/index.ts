@@ -13,13 +13,13 @@ const topic: Topic = {
   cost: { time: 'O(n)', space: 'O(n)', why: 'Siapkan faktorial dan inversnya sekali, lalu tiap kombinasi O(1). Kode di sini menghitung satu kombinasi langsung, tanpa tabel.' },
   when: [
     'Stars and bars: membagi benda yang sama, atau menghitung solusi x₁ + x₂ + … + xₖ = n.',
-    'Kalau tiap anak wajib dapat paling sedikit satu: C(n − 1, k − 1). Berikan satu dulu ke tiap anak.',
+    'Jika tiap anak wajib dapat paling sedikit satu: C(n − 1, k − 1). Berikan satu dulu ke tiap anak.',
     'Catalan: kurung yang sah, bentuk binary tree dengan n simpul, jalur di grid yang tidak melewati diagonal, cara memotong segi banyak menjadi segitiga.',
   ],
   pitfalls: [
-    { title: 'Bendanya harus sama', body: 'Kalau permennya berbeda-beda, jawabannya kᴺ untuk N permen, bukan stars and bars.' },
-    { title: 'Batas atas', body: 'Kalau tiap anak paling banyak mendapat m permen, stars and bars menghitung terlalu banyak. Kurangi dengan inklusi-eksklusi.' },
-    { title: 'Membagi dalam modulo', body: 'Rumus C(2n, n) / (n + 1) butuh invers dari n + 1. Bentuk pengurangan tidak butuh pembagian lagi, tapi ingat menambah MOD sebelum mengambil sisa.' },
+    { title: 'Bendanya harus sama', body: 'Jika permennya berbeda-beda, jawabannya kᴺ untuk N permen, bukan stars and bars.' },
+    { title: 'Batas atas', body: 'Jika tiap anak paling banyak mendapat m permen, stars and bars menghitung terlalu banyak. Kurangi dengan inklusi-eksklusi.' },
+    { title: 'Membagi dalam modulo', body: 'Rumus C(2n, n) / (n + 1) butuh invers dari n + 1. Bentuk pengurangan tidak butuh pembagian lagi, tetapi ingat menambah MOD sebelum mengambil sisa.' },
   ],
   sources: [
     { label: 'cp-algorithms: Stars and bars', url: 'https://cp-algorithms.com/combinatorics/stars_and_bars.html' },

@@ -7,19 +7,19 @@ import { blockSum } from './steps.ts'
 const topic: Topic = {
   hook: 'Potong array menjadi blok sebesar √n, lalu bekerja per blok.',
   idea: [
-    'Menghitung uang receh satu per satu itu lama. Lebih cepat kalau sudah dibungkus per seratus: hitung bungkusnya, lalu receh sisanya saja.',
+    'Menghitung uang receh satu per satu itu lama. Lebih cepat jika sudah dibungkus per seratus: hitung bungkusnya, lalu receh sisanya saja.',
     'Bagi array menjadi blok berisi √n elemen dan simpan jumlah tiap blok. Rentang apa pun terdiri dari beberapa blok utuh di tengah dan sisa pendek di dua ujung.',
     'Kenapa √n? Blok yang kecil berarti banyak blok, blok yang besar berarti sisa yang panjang. Di √n keduanya sama-sama paling banyak √n.',
   ],
   cost: { time: 'O(1) per perubahan, O(√n) per query', space: 'O(n)', why: 'Paling banyak √n blok utuh, ditambah kurang dari 2√n elemen di kedua ujung. Untuk n = 2·10⁵ itu sekitar 1.300 langkah.' },
   when: [
-    'Operasi yang sulit digabung di segment tree, tapi mudah dihitung untuk satu blok.',
+    'Operasi yang sulit digabung di segment tree, tetapi mudah dihitung untuk satu blok.',
     'Perubahan jauh lebih sering daripada query, atau sebaliknya: biayanya bisa digeser.',
     'Pembagian kasus "berat" dan "ringan": nilai yang muncul lebih dari √n kali paling banyak ada √n jenis.',
   ],
   pitfalls: [
     { title: 'Kiri dan kanan di blok yang sama', body: 'Versi dengan tiga perulangan terpisah sering menghitung dobel di kasus ini. Satu perulangan seperti di sini tidak perlu kasus khusus.' },
-    { title: 'Terlalu percaya √n', body: 'Kalau kerja per blok lebih mahal daripada kerja per elemen, ukuran terbaiknya bukan √n. Jadikan konstanta, lalu coba beberapa nilai.' },
+    { title: 'Terlalu percaya √n', body: 'Jika kerja per blok lebih mahal daripada kerja per elemen, ukuran terbaiknya bukan √n. Jadikan konstanta, lalu coba beberapa nilai.' },
     { title: 'Dipakai saat segment tree cukup', body: 'Untuk jumlah dan minimum biasa, segment tree lebih cepat. Simpan teknik ini untuk soal yang tidak bisa digabung.' },
   ],
   sources: [

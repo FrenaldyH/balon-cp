@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2189",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: Geometry Primitives",
       "url": "https://usaco.guide/plat/geo-pri"

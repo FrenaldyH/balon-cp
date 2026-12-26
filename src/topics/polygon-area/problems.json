@@ -15,7 +15,7 @@
     "url": "https://cses.fi/problemset/task/2193",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung: titik di dalam dan di tepi.",
+    "note": "Sama dengan soal pada visualisasi: titik di dalam dan di tepi.",
     "via": {
       "label": "USACO Guide: Geometry Primitives",
       "url": "https://usaco.guide/plat/geo-pri"

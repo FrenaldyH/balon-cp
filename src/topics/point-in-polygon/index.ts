@@ -8,20 +8,20 @@ import { locate } from './steps.ts'
 const topic: Topic = {
   hook: 'Tarik garis ke luar dan hitung berapa kali dinding ditembus.',
   idea: [
-    'Kamu berdiri di sebuah kota dengan tembok yang berkelok-kelok. Di dalam atau di luar? Berjalanlah lurus sampai jauh sekali, dan hitung berapa kali menembus tembok.',
-    'Tiap tembusan mengubah keadaan: dari luar ke dalam, atau sebaliknya. Di ujung perjalanan kamu pasti di luar. Jadi kalau jumlahnya ganjil, awalnya di dalam; kalau genap, awalnya di luar.',
+    'Anda berdiri di sebuah kota dengan tembok yang berkelok-kelok. Di dalam atau di luar? Berjalanlah lurus sampai jauh sekali, dan hitung berapa kali menembus tembok.',
+    'Tiap tembusan mengubah keadaan: dari luar ke dalam, atau sebaliknya. Di ujung perjalanan Anda pasti di luar. Jadi jika jumlahnya ganjil, awalnya di dalam; jika genap, awalnya di luar.',
     'Dalam kode, sinarnya mendatar ke kanan. Sisi yang relevan hanya yang melewati ketinggian titik itu, dan satu cross product memberi tahu apakah sisinya ada di kanan.',
   ],
-  cost: { time: 'O(n) per titik', space: 'O(1)', why: 'Tiap sisi diperiksa sekali. Kalau poligonnya cembung, cukup O(log n) dengan binary search pada kipas segitiga, ada di bagian bawah kode.' },
+  cost: { time: 'O(n) per titik', space: 'O(1)', why: 'Tiap sisi diperiksa sekali. Jika poligonnya cembung, cukup O(log n) dengan binary search pada kipas segitiga, ada di bagian bawah kode.' },
   when: [
     'Apakah titik ada di dalam, di tepi, atau di luar suatu daerah.',
     'Memeriksa apakah satu poligon memuat poligon lain yang tidak bersilangan dengannya: cukup uji satu titik.',
-    'Banyak titik terhadap satu poligon cembung: pakai versi O(log n).',
+    'Banyak titik terhadap satu poligon cembung: gunakan versi O(log n).',
   ],
   pitfalls: [
     { title: 'Sinar mengenai titik sudut', body: 'Satu sudut dimiliki dua sisi, jadi bisa terhitung dua kali. Hitung ujung bawah saja (≤ di bawah, < di atas), dan sisi mendatar otomatis terlewati.' },
     { title: 'Titik di tepi', body: 'Periksa tepi lebih dulu dan langsung selesai. Hasil hitungan sinar untuk titik di tepi tidak bisa dipercaya.' },
-    { title: 'Versi cembung', body: 'Butuh urutan berlawanan jarum jam dan tanpa tiga titik segaris. Rapikan dengan convex hull dulu kalau tidak yakin.' },
+    { title: 'Versi cembung', body: 'Butuh urutan berlawanan jarum jam dan tanpa tiga titik segaris. Rapikan dengan convex hull dulu jika tidak yakin.' },
   ],
   sources: [
     { label: 'USACO Guide: Geometry Primitives', url: 'https://usaco.guide/plat/geo-pri' },

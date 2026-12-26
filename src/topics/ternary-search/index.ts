@@ -7,8 +7,8 @@ import { meetingPoint } from './steps.ts'
 const topic: Topic = {
   hook: 'Mencari titik terendah dari fungsi yang turun lalu naik.',
   idea: [
-    'Binary search butuh urutan yang naik terus atau turun terus. Kalau nilainya turun dulu lalu naik, satu pengukuran tidak cukup: kita tidak tahu sedang berada di sisi mana.',
-    'Ukur di dua titik, a dan b. Kalau di b lebih tinggi, titik terendah tidak mungkin di kanan b. Kalau di a lebih tinggi, tidak mungkin di kiri a.',
+    'Binary search butuh urutan yang naik terus atau turun terus. Jika nilainya turun dulu lalu naik, satu pengukuran tidak cukup: kita tidak tahu sedang berada di sisi mana.',
+    'Ukur di dua titik, a dan b. Jika di b lebih tinggi, titik terendah tidak mungkin di kanan b. Jika di a lebih tinggi, tidak mungkin di kiri a.',
     'Seperti mencari dasar lembah dalam kabut: berdiri di dua tempat, bandingkan ketinggiannya, lalu tinggalkan bagian di belakang tempat yang lebih tinggi. Tiap ronde membuang sepertiga.',
   ],
   cost: { time: 'O(log n) pengukuran', space: 'O(1)', why: 'Tiap ronde menyisakan dua pertiga dari rentang. Kalikan dengan biaya menghitung f sekali.' },
@@ -18,7 +18,7 @@ const topic: Topic = {
     'Dua variabel yang sama-sama cembung: ternary search di dalam ternary search.',
   ],
   pitfalls: [
-    { title: 'Bagian datar di lereng', body: 'Kalau dua titik bernilai sama padahal belum di dasar, kita tidak tahu harus membuang sisi mana. Bagian datar hanya aman di dasarnya.' },
+    { title: 'Bagian datar di lereng', body: 'Jika dua titik bernilai sama padahal belum di dasar, kita tidak tahu harus membuang sisi mana. Bagian datar hanya aman di dasarnya.' },
     { title: 'Bilangan bulat', body: 'Berhenti saat tersisa sekitar tiga titik, lalu periksa semuanya. Tanpa itu, perulangannya bisa macet karena a dan b tidak bergerak.' },
     { title: 'Bilangan pecahan', body: 'Ulangi 100 kali saja, jangan menunggu selisihnya lebih kecil dari epsilon. Untuk nilai besar, selisih itu mungkin tidak pernah tercapai.' },
   ],
@@ -32,6 +32,6 @@ const topic: Topic = {
   sampleSmall: { houses: '1 2 5 3' },
   random: () => ({ houses: Array.from({ length: rand(3, 6) }, () => rand(0, 11)).join(' ') }),
   play: (raw) => toPlay(meetingPoint(parseInts(raw.houses, { name: 'Posisi rumah', min: 0, max: 15 }, 2, 8)), String),
-  quiz: 'Berapa total jarak terkecil kalau tempat berkumpulnya dipilih sebaik mungkin?',
+  quiz: 'Berapa total jarak terkecil jika tempat berkumpulnya dipilih sebaik mungkin?',
 }
 export default topic

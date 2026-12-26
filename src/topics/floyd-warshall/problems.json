@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1672",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung. Hati-hati dengan sisi kembar.",
+    "note": "Sama dengan soal pada visualisasi. Hati-hati dengan sisi kembar.",
     "via": {
       "label": "USACO Guide: Shortest Paths with Non-Negative Edge Weights",
       "url": "https://usaco.guide/gold/shortest-paths"

@@ -48,13 +48,13 @@ export function* mostGuests(guests: Guest[]): Generator<Step, number> {
   const tie = events.find((e) => e.change > 0 && events.some((f) => f.change < 0 && f.at === e.at))
   yield {
     ...show('events', 'Kejadiannya belum urut waktu.'),
-    ask: tie && ask(`Di waktu ${tie.at} ada yang pergi dan ada yang datang. Mana yang diproses dulu?`, 'Yang pergi (−1)', ['Yang datang (+1)'], 'Di soal ini, tamu yang pergi tidak bertemu tamu yang baru datang. Kalau +1 didahulukan, keduanya terhitung bersamaan.'),
+    ask: tie && ask(`Di waktu ${tie.at} ada yang pergi dan ada yang datang. Mana yang diproses dulu?`, 'Yang pergi (−1)', ['Yang datang (+1)'], 'Di soal ini, tamu yang pergi tidak bertemu tamu yang baru datang. Jika +1 didahulukan, keduanya terhitung bersamaan.'),
   }
   events.sort((a, b) => a.at - b.at || a.change - b.change)
   /** Asks for the number of guests after the next event. */
   const question = (i: number) =>
     events[i] && ask(`Kejadian berikutnya ${events[i].change > 0 ? '+1' : '−1'} di waktu ${events[i].at}. Berapa tamu setelahnya?`, inside.size + events[i].change, [inside.size, inside.size - events[i].change].filter((v) => v >= 0), `${inside.size} ${events[i].change > 0 ? '+' : '−'} 1. Tidak perlu memeriksa semua tamu lagi.`)
-  yield { ...show('sort', 'Urutkan menurut waktu. Kalau waktunya sama, −1 lebih dulu.'), ask: tie ? undefined : question(0) }
+  yield { ...show('sort', 'Urutkan menurut waktu. Jika waktunya sama, −1 lebih dulu.'), ask: tie ? undefined : question(0) }
   for (let i = 0; i < events.length; i++) {
     const { g, at, change } = events[i]
     if (change > 0) inside.add(g)

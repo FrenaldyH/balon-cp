@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2132",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: Slope Trick",
       "url": "https://usaco.guide/adv/slope-trick"
@@ -61,7 +61,7 @@
     "url": "https://atcoder.jp/contests/arc070/tasks/arc070_c",
     "judge": "AtCoder",
     "level": 3,
-    "note": "Geser persegi panjang sampai semuanya bersinggungan. Kedua sisi kurva bergeser, jadi pakai dua priority queue.",
+    "note": "Geser persegi panjang sampai semuanya bersinggungan. Kedua sisi kurva bergeser, jadi gunakan dua priority queue.",
     "via": {
       "label": "OI Wiki: Slope trick",
       "url": "https://oi-wiki.org/dp/opt/slope-trick/"

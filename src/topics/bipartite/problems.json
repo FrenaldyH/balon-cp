@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1668",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis algoritma di panggung; cetak kelompok tiap murid.",
+    "note": "Penerapan langsung algoritma pada visualisasi; cetak kelompok tiap murid.",
     "via": {
       "label": "USACO Guide: Graph Traversal",
       "url": "https://usaco.guide/silver/graph-traversal"

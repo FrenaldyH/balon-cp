@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1645",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis algoritma di panggung.",
+    "note": "Penerapan langsung algoritma pada visualisasi.",
     "via": {
       "label": "USACO Guide: Stacks",
       "url": "https://usaco.guide/gold/stacks"

@@ -19,9 +19,9 @@ const topic: Topic = {
     'Mencari keterhubungan semua pasangan: ganti jumlah dan minimum dengan "dan" dan "atau".',
   ],
   pitfalls: [
-    { title: 'Urutan perulangan', body: 'Simpul singgah k harus di perulangan paling luar. Kalau di dalam, sebagian jalur tidak pernah dicoba.' },
+    { title: 'Urutan perulangan', body: 'Simpul singgah k harus di perulangan paling luar. Jika di dalam, sebagian jalur tidak pernah dicoba.' },
     { title: 'Menjumlahkan tak hingga', body: 'Dengan INF mendekati batas tipe datanya, INF + INF meluap menjadi negatif. Periksa dulu, atau pilih INF yang cukup kecil.' },
-    { title: 'Sisi kembar', body: 'Kalau dua simpul dihubungkan beberapa sisi, simpan yang terkecil saat membaca input.' },
+    { title: 'Sisi kembar', body: 'Jika dua simpul dihubungkan beberapa sisi, simpan yang terkecil saat membaca input.' },
   ],
   sources: [
     { label: 'cp-algorithms: Floyd-Warshall', url: 'https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html' },
@@ -42,6 +42,6 @@ const topic: Topic = {
     const n = parseInt1(raw.n, { name: 'Banyak simpul', min: 2, max: 7 })
     return toPlay(floydWarshall(n, parseEdges(raw.edges, n, 12, false)), (d) => String(d[0][n - 1] === Infinity ? -1 : d[0][n - 1]))
   },
-  quiz: 'Berapa jarak terpendek dari simpul 1 ke simpul dengan nomor terbesar? Tulis -1 kalau tidak ada jalur.',
+  quiz: 'Berapa jarak terpendek dari simpul 1 ke simpul dengan nomor terbesar? Tulis -1 jika tidak ada jalur.',
 }
 export default topic

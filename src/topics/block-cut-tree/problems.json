@@ -37,7 +37,7 @@
     "url": "https://szkopul.edu.pl/problemset/problem/eDt8w290owtatmCjad0O0ywk/site/?key=statement",
     "judge": "POI",
     "level": 2,
-    "note": "Kalau sebuah kota diblokade, berapa pasangan kota yang terputus?",
+    "note": "Jika sebuah kota diblokade, berapa pasangan kota yang terputus?",
     "via": {
       "label": "USACO Guide: BCCs and 2CCs",
       "url": "https://usaco.guide/adv/BCC-2CC"
@@ -81,7 +81,7 @@
     "url": "https://codeforces.com/gym/101175#H",
     "judge": "World Finals 2011 (Codeforces Gym)",
     "level": 6,
-    "note": "Taruh lubang penyelamat sesedikit mungkin. Yang menentukan adalah daun di block-cut tree.",
+    "note": "Letakkan lubang penyelamat sesedikit mungkin. Yang menentukan adalah daun di block-cut tree.",
     "via": {
       "label": "Sketsa solusi juri World Finals 2011",
       "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2011-ICPC-World-Finals/finals2011solutions.pdf"

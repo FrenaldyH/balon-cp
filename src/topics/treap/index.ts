@@ -14,8 +14,8 @@ const priorities = (n: number) => {
 const topic: Topic = {
   hook: 'Array yang bisa dipotong, disambung, dan dibalik di mana saja, tanpa menggeser isinya.',
   idea: [
-    'Memindahkan potongan di tengah array berarti menggeser semua yang di belakangnya. Kalau barisannya disimpan sebagai binary tree, yang berubah hanya beberapa garis. Masalahnya satu: tree-nya harus tetap pendek.',
-    'Treap menyerahkan urusan itu pada keberuntungan. Tiap elemen mendapat prioritas acak, dan aturannya cuma dua: kiri-kanan mengikuti urutan barisan, atas-bawah mengikuti prioritas. Nama treap memang gabungan tree dan heap.',
+    'Memindahkan potongan di tengah array berarti menggeser semua yang di belakangnya. Jika barisannya disimpan sebagai binary tree, yang berubah hanya beberapa garis. Masalahnya satu: tree-nya harus tetap pendek.',
+    'Treap menyerahkan urusan itu pada keberuntungan. Tiap elemen mendapat prioritas acak, dan aturannya hanya dua: kiri-kanan mengikuti urutan barisan, atas-bawah mengikuti prioritas. Nama treap memang gabungan tree dan heap.',
     'Dua aturan itu sudah menentukan letak tiap simpul, seperti alamat dengan garis bujur dan lintang. Karena prioritasnya acak, tingginya diperkirakan O(log n), apa pun urutan operasinya.',
     'Semua operasi disusun dari dua saja: split memotong menjadi dua treap, merge menyambung dua treap. Pindah, hapus, sisip, balik, dan jumlah rentang tinggal kombinasinya.',
   ],
@@ -28,8 +28,8 @@ const topic: Topic = {
   pitfalls: [
     { title: 'Lupa push sebelum turun', body: 'Tanda balik yang tertunda membuat kiri dan kanan tertukar. Panggil push di awal split dan merge, sebelum membaca anak.' },
     { title: 'Lupa pull setelah berubah', body: 'Ukuran yang salah membuat potongan berikutnya jatuh di tempat yang salah. Tiap kali anak berubah, hitung ulang.' },
-    { title: 'Prioritas tidak acak', body: 'rand() di Windows hanya sampai 32767, jadi banyak yang kembar. Pakai mt19937.' },
-    { title: 'Segment tree sudah cukup', body: 'Kalau urutan elemennya tidak pernah berubah, segment tree lebih pendek dan jauh lebih cepat.' },
+    { title: 'Prioritas tidak acak', body: 'rand() di Windows hanya sampai 32767, jadi banyak yang kembar. Gunakan mt19937.' },
+    { title: 'Segment tree sudah cukup', body: 'Jika urutan elemennya tidak pernah berubah, segment tree lebih pendek dan jauh lebih cepat.' },
   ],
   sources: [
     { label: 'cp-algorithms: Treap', url: 'https://cp-algorithms.com/data_structures/treap.html' },

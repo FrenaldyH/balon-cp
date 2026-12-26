@@ -6,22 +6,22 @@ import code from './code.cpp?raw'
 import { lowLink } from './steps.ts'
 
 const topic: Topic = {
-  hook: 'Sisi atau simpul mana yang kalau hilang memutus graf?',
+  hook: 'Sisi atau simpul mana yang jika hilang memutus graf?',
   idea: [
-    'Jembatan (bridge) adalah jalan yang tidak punya jalan memutar: kalau ditutup, sebagian kota terisolasi. Titik rawan (articulation point) adalah hal yang sama untuk simpul.',
+    'Jembatan (bridge) adalah jalan yang tidak punya jalan memutar: jika ditutup, sebagian kota terisolasi. Titik rawan (articulation point) adalah hal yang sama untuk simpul.',
     'Lakukan DFS dan catat waktu masuk tiap simpul. Lalu hitung low[v]: waktu paling awal yang bisa dicapai dari v dan semua di bawahnya, dengan boleh naik lewat satu sisi yang bukan sisi DFS.',
-    'Setelah kembali dari anak v ke u, tanyakan: apakah bagian bawah punya jalan lain ke u atau ke atasnya? Kalau low[v] > waktu masuk u, tidak ada, jadi u-v jembatan. Untuk titik rawan, cukup low[v] ≥ waktu masuk u.',
+    'Setelah kembali dari anak v ke u, tanyakan: apakah bagian bawah punya jalan lain ke u atau ke atasnya? Jika low[v] > waktu masuk u, tidak ada, jadi u-v jembatan. Untuk titik rawan, cukup low[v] ≥ waktu masuk u.',
   ],
   cost: { time: 'O(n + m)', space: 'O(n + m)', why: 'Satu kali DFS. Mencoba membuang tiap sisi lalu memeriksa ulang butuh O(m (n + m)).' },
   when: [
     'Mencari jalan, kabel, atau server yang tidak punya cadangan.',
-    'Memberi arah pada semua sisi supaya tetap bisa saling mencapai: bisa kalau grafnya terhubung dan tidak ada jembatan.',
+    'Memberi arah pada semua sisi supaya tetap bisa saling mencapai: bisa jika grafnya terhubung dan tidak ada jembatan.',
     'Menciutkan graf: setelah bagian tanpa jembatan dijadikan satu simpul, sisanya tree.',
   ],
   pitfalls: [
-    { title: 'Sisi ganda', body: 'Kalau ada dua jalan antara u dan v, keduanya bukan jembatan. Lewati sisi berdasarkan nomornya, jangan berdasarkan simpul induknya.' },
-    { title: 'Titik awal DFS berbeda', body: 'Syarat low[v] ≥ tin[u] selalu benar untuk akar. Akar baru menjadi titik rawan kalau punya dua anak atau lebih di pohon DFS.' },
-    { title: 'Lebih besar atau sama', body: 'Jembatan memakai >, titik rawan memakai ≥. Bagian bawah yang bisa kembali tepat ke u tidak menyelamatkan u, tapi menyelamatkan sisinya.' },
+    { title: 'Sisi ganda', body: 'Jika ada dua jalan antara u dan v, keduanya bukan jembatan. Lewati sisi berdasarkan nomornya, jangan berdasarkan simpul induknya.' },
+    { title: 'Titik awal DFS berbeda', body: 'Syarat low[v] ≥ tin[u] selalu benar untuk akar. Akar baru menjadi titik rawan jika punya dua anak atau lebih di pohon DFS.' },
+    { title: 'Lebih besar atau sama', body: 'Jembatan memakai >, titik rawan memakai ≥. Bagian bawah yang bisa kembali tepat ke u tidak menyelamatkan u, tetapi menyelamatkan sisinya.' },
   ],
   sources: [
     { label: 'cp-algorithms: Finding bridges', url: 'https://cp-algorithms.com/graph/bridge-searching.html' },

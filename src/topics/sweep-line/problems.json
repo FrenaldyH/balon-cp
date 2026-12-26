@@ -15,7 +15,7 @@
     "url": "https://acm.timus.ru/problem.aspx?space=1&num=1469",
     "judge": "Timus 1469",
     "level": 2,
-    "note": "Persis soal di panggung, dan harus menyebut pasangannya.",
+    "note": "Sama dengan soal pada visualisasi, dan harus menyebut pasangannya.",
     "via": {
       "label": "cp-algorithms: Search for a pair of intersecting segments",
       "url": "https://cp-algorithms.com/geometry/intersecting_segments.html"

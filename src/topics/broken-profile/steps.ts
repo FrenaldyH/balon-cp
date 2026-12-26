@@ -72,6 +72,6 @@ export function* countTilings(n: number, m: number): Generator<Step, number> {
     dp = next
     next = masks.map(() => 0)
   }
-  yield show('end', dp[0] ? `Semua sel selesai. Keadaan ${text(0)} berarti tidak ada domino yang keluar papan: ${dp[0]} cara.` : `Semua sel selesai, tapi keadaan ${text(0)} punya 0 cara. ${(n * m) % 2 ? `Papan dengan ${n * m} sel, ganjil, memang tidak bisa dibagi dua-dua.` : ''}`.trim(), n * m)
+  yield show('end', dp[0] ? `Semua sel selesai. Keadaan ${text(0)} berarti tidak ada domino yang keluar papan: ${dp[0]} cara.` : `Semua sel selesai, tetapi keadaan ${text(0)} punya 0 cara. ${(n * m) % 2 ? `Papan dengan ${n * m} sel, ganjil, memang tidak bisa dibagi dua-dua.` : ''}`.trim(), n * m)
   return dp[0]
 }

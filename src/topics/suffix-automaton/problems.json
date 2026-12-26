@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2105",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "cp-algorithms: Suffix automaton",
       "url": "https://cp-algorithms.com/string/suffix-automaton.html"
@@ -60,7 +60,7 @@
     "url": "https://loj.ac/p/2033",
     "judge": "LibreOJ 2033",
     "level": 3,
-    "note": "Banyak potongan berbeda setelah tiap huruf ditambahkan. Hurufnya sampai 10⁹, jadi pakai map.",
+    "note": "Banyak potongan berbeda setelah tiap huruf ditambahkan. Hurufnya sampai 10⁹, jadi gunakan map.",
     "via": {
       "label": "OI Wiki: Suffix automaton",
       "url": "https://oi-wiki.org/string/sam/"

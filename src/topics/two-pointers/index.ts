@@ -10,16 +10,16 @@ const topic: Topic = {
     'Bayangkan dua orang berjalan dari dua ujung lorong lemari yang sudah urut. Tiap kali melihat jumlahnya, salah satu pasti boleh melangkah, dan tidak ada alasan untuk kembali.',
     'Kuncinya keteraturan: menggeser l selalu menaikkan jumlah, menggeser r selalu menurunkannya. Karena itu satu perbandingan cukup untuk menyingkirkan satu elemen dari semua pasangan yang tersisa.',
   ],
-  cost: { time: 'O(n log n)', space: 'O(1)', why: 'Tiap langkah menyingkirkan satu elemen, jadi paling banyak n − 1 langkah. Yang mahal justru pengurutannya; kalau sudah urut, totalnya O(n).' },
+  cost: { time: 'O(n log n)', space: 'O(1)', why: 'Tiap langkah menyingkirkan satu elemen, jadi paling banyak n − 1 langkah. Yang mahal justru pengurutannya; jika sudah urut, totalnya O(n).' },
   when: [
     'Mencari atau menghitung pasangan di array urut menurut jumlah atau selisihnya.',
     'Mencari subarray terpanjang atau terpendek yang memenuhi syarat: kedua penunjuk berjalan searah.',
     'Menggabungkan dua daftar yang masing-masing sudah urut.',
   ],
   pitfalls: [
-    { title: 'Syarat tidak monoton', body: 'Kalau menggeser penunjuk bisa membuat jumlah naik atau turun sesukanya, cara ini salah. Contohnya subarray berjumlah x dengan bilangan negatif: di situ pakai prefix sum dan map.' },
+    { title: 'Syarat tidak monoton', body: 'Jika menggeser penunjuk bisa membuat jumlah naik atau turun sesukanya, cara ini salah. Contohnya subarray berjumlah x dengan bilangan negatif: di situ gunakan prefix sum dan map.' },
     { title: 'Menghitung satu, bukan r − l', body: 'Saat a[l] + a[r] cukup kecil, semua elemen di antara l dan r juga cocok dengan a[l]. Hitung semuanya sekaligus sebelum l maju.' },
-    { title: 'Indeks asli hilang', body: 'Pengurutan mengacak posisi. Kalau yang diminta adalah posisi asal, urutkan pasangan (nilai, indeks).' },
+    { title: 'Indeks asli hilang', body: 'Pengurutan mengacak posisi. Jika yang diminta adalah posisi asal, urutkan pasangan (nilai, indeks).' },
   ],
   sources: [
     { label: 'USACO Guide: Two Pointers', url: 'https://usaco.guide/silver/two-pointers' },

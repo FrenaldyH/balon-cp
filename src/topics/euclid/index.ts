@@ -7,14 +7,14 @@ import { extgcd } from './steps.ts'
 const topic: Topic = {
   hook: 'FPB dalam beberapa pembagian, lengkap dengan x dan y-nya.',
   idea: [
-    'Kalau g membagi a dan b, g juga membagi a − b, a − 2b, dan seterusnya, sampai a mod b. Jadi FPB(a, b) = FPB(b, a mod b), dengan angka yang jauh lebih kecil.',
+    'Jika g membagi a dan b, g juga membagi a − b, a − 2b, dan seterusnya, sampai a mod b. Jadi FPB(a, b) = FPB(b, a mod b), dengan angka yang jauh lebih kecil.',
     'Bayangkan lantai a × b yang harus ditutup ubin persegi sebesar mungkin. Potong dulu persegi-persegi b × b, lalu sisanya adalah masalah yang sama dalam ukuran lebih kecil.',
     'Versi extended juga mencari x dan y dengan a·x + b·y = FPB. Dasarnya mudah, a·1 + 0·0 = a, dan tiap langkah kembali ke atas menghitung x dan y yang baru dari yang lama.',
   ],
   cost: { time: 'O(log min(a, b))', space: 'O(log min(a, b))', why: 'Setelah dua langkah, angkanya paling banyak tinggal separuh. Kasus terburuknya dua bilangan Fibonacci berurutan.' },
   when: [
     'Menyederhanakan pecahan atau rasio, dan KPK = a / FPB · b.',
-    'Persamaan a·x + b·y = c dengan bilangan bulat: ada jawabannya hanya kalau c habis dibagi FPB(a, b).',
+    'Persamaan a·x + b·y = c dengan bilangan bulat: ada jawabannya hanya jika c habis dibagi FPB(a, b).',
     'Mencari invers modular saat modulusnya bukan prima.',
   ],
   pitfalls: [

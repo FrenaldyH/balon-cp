@@ -53,7 +53,7 @@ export function* catalan(s: string): Generator<Step, number> {
     if (height < 0) dip = read - 1
     yield {
       ...show('walk', height < 0 ? `Kurung tutup ke-${read} tidak punya pasangan: jalurnya masuk ke bawah tanah. Barisan ini salah.` : `"${row[read - 1]}": ${row[read - 1] === '(' ? 'naik' : 'turun'} ke tinggi ${height}.`, read - 1),
-      ask: height < 0 ? ask('Semua kurung setelah titik ini dibalik. Di tinggi berapa jalurnya berakhir?', '−2', ['0', '−1', '2'], 'Dari −1 seharusnya naik 1 untuk kembali ke 0. Setelah dibalik, jalurnya malah turun 1 lagi.') : undefined,
+      ask: height < 0 ? ask('Semua kurung setelah titik ini dibalik. Di tinggi berapa jalurnya berakhir?', '−2', ['0', '−1', '2'], 'Dari −1 seharusnya naik 1 untuk kembali ke 0. Setelah dibalik, jalurnya justru turun 1 lagi.') : undefined,
     }
   }
   if (dip < 0) yield show('flip', 'Tidak pernah turun di bawah tanah: barisan ini sah. Yang salah pasti turun, dan bagian setelah turunnya bisa dibalik.')

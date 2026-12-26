@@ -74,7 +74,7 @@ export function* twoColors(n: number, edges: Edge[]): Generator<Step, number> {
       } else {
         const cycle = [u]
         while (cycle[cycle.length - 1] !== v) cycle.push(parent.get(cycle[cycle.length - 1])!)
-        yield show('clash', `${u} dan ${v} bertetangga tapi sama-sama di ${LETTER[c]}. Siklus ${[...cycle, u].join('-')} panjangnya ${cycle.length}, ganjil, jadi tidak mungkin dua kelompok.`, u, cycle)
+        yield show('clash', `${u} dan ${v} bertetangga tetapi sama-sama di ${LETTER[c]}. Siklus ${[...cycle, u].join('-')} panjangnya ${cycle.length}, ganjil, jadi tidak mungkin dua kelompok.`, u, cycle)
         return false
       }
     }

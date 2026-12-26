@@ -7,10 +7,10 @@ import { majority } from './steps.ts'
 const topic: Topic = {
   hook: 'Melempar dadu dengan sengaja, dan menghitung sendiri peluang salahnya.',
   idea: [
-    'Untuk mencicipi sup, tidak perlu menghabiskan panci: satu sendok dari tempat acak sudah banyak bercerita. Banyak soal punya sifat yang sama. Kalau jawabannya mengisi lebih dari separuh kemungkinan, pilihan acak mengenainya dengan peluang di atas ½.',
-    'Satu percobaan memang bisa meleset. Tapi tiap ulangan membagi dua peluang gagal: 10 kali menjadi 1 per seribu, 20 kali 1 per sejuta, 40 kali 1 per sejuta juta. Yang penting tiap percobaan bebas dari yang lain.',
-    'Ada dua keluarga. Yang satu jawabannya selalu benar dan hanya waktunya yang bergantung pada keberuntungan, misalnya quicksort dengan pivot acak. Yang lain waktunya pasti, tapi ada peluang kecil salah, misalnya hashing.',
-    'Acak juga melindungi dari lawan. Kalau pilihanmu tidak bisa ditebak, tidak ada orang yang bisa menyiapkan input terburuk untuk programmu.',
+    'Untuk mencicipi sup, tidak perlu menghabiskan panci: satu sendok dari tempat acak sudah banyak bercerita. Banyak soal punya sifat yang sama. Jika jawabannya mengisi lebih dari separuh kemungkinan, pilihan acak mengenainya dengan peluang di atas ½.',
+    'Satu percobaan memang bisa meleset. Namun, tiap ulangan membagi dua peluang gagal: 10 kali menjadi 1 per seribu, 20 kali 1 per sejuta, 40 kali 1 per sejuta juta. Yang penting tiap percobaan bebas dari yang lain.',
+    'Ada dua keluarga. Yang satu jawabannya selalu benar dan hanya waktunya yang bergantung pada keberuntungan, misalnya quicksort dengan pivot acak. Yang lain waktunya pasti, tetapi ada peluang kecil salah, misalnya hashing.',
+    'Acak juga melindungi dari lawan. Jika pilihan Anda tidak bisa ditebak, tidak ada orang yang bisa menyiapkan input terburuk untuk program Anda.',
   ],
   cost: { time: 'O(t log n) per pertanyaan', space: 'O(n)', why: 't adalah banyak percobaan. Memeriksa satu tebakan butuh dua binary search di daftar posisi. Peluang salah di bawah 2⁻ᵗ.' },
   when: [
@@ -20,10 +20,10 @@ const topic: Topic = {
     'Peluang salah total bisa dihitung, dan masih kecil setelah dikali banyak tes dan banyak pertanyaan.',
   ],
   pitfalls: [
-    { title: 'Benih yang tetap', body: 'mt19937 tanpa benih selalu menghasilkan deret yang sama, dan di Codeforces orang bisa membuat tes khusus untuk itu. Pakai waktu dari chrono::steady_clock.' },
-    { title: 'rand()', body: 'Di sebagian compiler nilainya hanya sampai 32767, jadi posisi di array besar tidak pernah terpilih. Pakai mt19937 dan uniform_int_distribution.' },
-    { title: 'Lupa mengalikan peluang', body: 'Salah 1 per seribu terdengar kecil, tapi dengan 10⁵ pertanyaan hampir pasti ada yang salah. Hitung untuk seluruh tes.' },
-    { title: 'XOR dan kemunculan genap', body: 'XOR dari angka acak tidak melihat angka yang muncul dua kali. Kalau banyaknya penting, pakai penjumlahan.' },
+    { title: 'Benih yang tetap', body: 'mt19937 tanpa benih selalu menghasilkan deret yang sama, dan di Codeforces orang bisa membuat tes khusus untuk itu. Gunakan waktu dari chrono::steady_clock.' },
+    { title: 'rand()', body: 'Di sebagian compiler nilainya hanya sampai 32767, jadi posisi di array besar tidak pernah terpilih. Gunakan mt19937 dan uniform_int_distribution.' },
+    { title: 'Lupa mengalikan peluang', body: 'Salah 1 per seribu terdengar kecil, tetapi dengan 10⁵ pertanyaan hampir pasti ada yang salah. Hitung untuk seluruh tes.' },
+    { title: 'XOR dan kemunculan genap', body: 'XOR dari angka acak tidak melihat angka yang muncul dua kali. Jika banyaknya penting, gunakan penjumlahan.' },
   ],
   sources: [
     { label: 'USACO Guide: Randomness', url: 'https://usaco.guide/adv/random' },
@@ -50,6 +50,6 @@ const topic: Topic = {
     if (l > r) throw new Error('Rentang: posisi kiri harus ≤ posisi kanan.')
     return toPlay(majority(a, l, r, parseInt1(raw.s, { name: 'Benih acak', min: 1, max: 999 })), String)
   },
-  quiz: 'Angka apa yang mengisi lebih dari separuh rentang itu? Tulis 0 kalau tidak ada.',
+  quiz: 'Angka apa yang mengisi lebih dari separuh rentang itu? Tulis 0 jika tidak ada.',
 }
 export default topic

@@ -15,7 +15,7 @@
     "url": "https://codeforces.com/contest/687/problem/B",
     "judge": "Codeforces",
     "level": 2,
-    "note": "Bukan mencari x, tapi memeriksa apakah semua sisa sudah cukup menentukannya.",
+    "note": "Bukan mencari x, tetapi memeriksa apakah semua sisa sudah cukup menentukannya.",
     "via": {
       "label": "cp-algorithms: Chinese remainder theorem",
       "url": "https://cp-algorithms.com/algebra/chinese-remainder-theorem.html"

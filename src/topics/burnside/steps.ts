@@ -31,7 +31,7 @@ export function* necklaces(n: number, k: number): Generator<Step, number> {
     }
   }
 
-  yield show('start', `Ada ${k}^${n} = ${k ** n} pewarnaan, tapi yang hanya berbeda putaran dianggap sama. Periksa tiap putaran.`, -1)
+  yield show('start', `Ada ${k}^${n} = ${k ** n} pewarnaan, tetapi yang hanya berbeda putaran dianggap sama. Periksa tiap putaran.`, -1)
   for (const r of beads) {
     const g = gcd(r, n)
     if (r) {

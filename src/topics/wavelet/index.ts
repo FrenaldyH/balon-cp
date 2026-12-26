@@ -7,22 +7,22 @@ import { kthSmallest } from './steps.ts'
 const topic: Topic = {
   hook: 'Angka terkecil ke-k di rentang mana pun, dengan memutuskan satu bit per langkah.',
   idea: [
-    'Untuk satu array, "yang terkecil ke-k" cukup diurutkan. Kalau rentangnya berganti di tiap pertanyaan, mengurutkan ulang terlalu mahal.',
-    'Tentukan jawabannya bit demi bit, dari yang terbesar. Di rentang itu, semua angka yang bit teratasnya 0 pasti lebih kecil dari yang bitnya 1. Kalau yang berbit 0 ada paling sedikit k, jawabannya di sana. Kalau tidak, lewati mereka semua dan cari di yang berbit 1.',
+    'Untuk satu array, "yang terkecil ke-k" cukup diurutkan. Jika rentangnya berganti di tiap pertanyaan, mengurutkan ulang terlalu mahal.',
+    'Tentukan jawabannya bit demi bit, dari yang terbesar. Di rentang itu, semua angka yang bit teratasnya 0 pasti lebih kecil dari yang bitnya 1. Jika yang berbit 0 ada paling sedikit k, jawabannya di sana. Jika tidak, lewati mereka semua dan cari di yang berbit 1.',
     'Supaya bisa dilanjutkan, tiap tingkat menyusun ulang barisannya: yang berbit 0 ke kiri, yang berbit 1 ke kanan, tanpa mengubah urutan di dalamnya. Karena itu satu rentang tetap menjadi satu rentang di tiap kelompok, dan batas barunya cukup dihitung dari banyaknya bit 0 sebelum posisi itu.',
-    'Kalau tiap kelompok digambar sebagai simpul, bentuknya tree dengan nilai yang makin sempit ke bawah. Menyimpannya sebagai baris seperti di sini sering disebut wavelet matrix.',
+    'Jika tiap kelompok digambar sebagai simpul, bentuknya tree dengan nilai yang makin sempit ke bawah. Menyimpannya sebagai baris seperti di sini sering disebut wavelet matrix.',
   ],
   cost: { time: 'O(log C) per pertanyaan', space: 'O(n log C)', why: 'C adalah banyak nilai yang mungkin. Ada log C baris, dan tiap baris menyimpan satu prefix sum. Kompres nilainya dulu supaya log C ≤ log n.' },
   when: [
     'Angka terkecil ke-k di rentang l..r, dan array-nya tidak berubah.',
     'Banyak angka yang lebih kecil dari x, atau di antara x dan y, di sebuah rentang.',
-    'Persistent segment tree bisa, tapi memorinya terlalu besar.',
+    'Persistent segment tree bisa, tetapi memorinya terlalu besar.',
   ],
   pitfalls: [
     { title: 'Pembagian yang tidak stabil', body: 'std::partition boleh mengacak urutan. Yang dibutuhkan stable_partition, supaya rentangnya tetap bersambung.' },
     { title: 'Batas rentang', body: 'Kode ini memakai l sampai r − 1. Mencampurnya dengan rentang yang ujungnya ikut adalah sumber salah yang paling sering.' },
     { title: 'Nilai negatif atau sampai 10⁹', body: 'Kompres koordinat dulu. Nilai negatif tidak bisa dibaca bit demi bit seperti ini.' },
-    { title: 'Array-nya berubah', body: 'Struktur ini hanya untuk data tetap. Kalau ada perubahan, pakai CDQ, sqrt decomposition, atau segment tree yang berisi Fenwick.' },
+    { title: 'Array-nya berubah', body: 'Struktur ini hanya untuk data tetap. Jika ada perubahan, gunakan CDQ, sqrt decomposition, atau segment tree yang berisi Fenwick.' },
   ],
   sources: [{ label: 'USACO Guide: Wavelet Tree', url: 'https://usaco.guide/adv/wavelet' }],
   code,

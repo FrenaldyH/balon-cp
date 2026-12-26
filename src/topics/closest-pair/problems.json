@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2194",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/2194"
@@ -26,7 +26,7 @@
     "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1186",
     "judge": "UVa 10245",
     "level": 1,
-    "note": "Jaraknya pecahan, dan ada pesan khusus kalau terlalu jauh.",
+    "note": "Jaraknya pecahan, dan ada pesan khusus jika terlalu jauh.",
     "via": {
       "label": "cp-algorithms: Finding the nearest pair of points",
       "url": "https://cp-algorithms.com/geometry/nearest_points.html"

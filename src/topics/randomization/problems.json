@@ -27,7 +27,7 @@
     "url": "https://codeforces.com/contest/840/problem/D",
     "judge": "Codeforces",
     "level": 3,
-    "note": "Angka yang mengisi lebih dari 1/k rentang. Lanjutan langsung dari panggung.",
+    "note": "Angka yang mengisi lebih dari 1/k rentang. Lanjutan langsung dari visualisasi.",
     "via": {
       "label": "USACO Guide: Randomness",
       "url": "https://usaco.guide/adv/random"

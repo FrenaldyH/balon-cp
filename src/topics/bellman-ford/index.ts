@@ -10,18 +10,18 @@ const topic: Topic = {
   idea: [
     'Bayangkan bobot negatif sebagai jalan yang memberi uang. Dijkstra mengunci simpul terdekat karena yakin jalan lain hanya bisa lebih mahal. Dengan bobot negatif, keyakinan itu runtuh.',
     'Bellman-Ford tidak mengunci apa pun. Ia memeriksa semua sisi: "apakah lewat u, jarak ke v jadi lebih kecil?" Lalu mengulanginya. Setelah babak ke-k, semua jalur terpendek yang memakai paling banyak k sisi sudah benar.',
-    'Jalur terpendek tanpa putaran punya paling banyak n − 1 sisi. Jadi kalau di babak ke-n masih ada yang mengecil, pasti ada siklus negatif: berputar di sana membuat jarak turun terus.',
+    'Jalur terpendek tanpa putaran punya paling banyak n − 1 sisi. Jadi jika di babak ke-n masih ada yang mengecil, pasti ada siklus negatif: berputar di sana membuat jarak turun terus.',
   ],
-  cost: { time: 'O(n · m)', space: 'O(n)', why: 'Paling banyak n babak, tiap babak melihat m sisi. Kalau satu babak tidak mengubah apa pun, boleh berhenti lebih awal.' },
+  cost: { time: 'O(n · m)', space: 'O(n)', why: 'Paling banyak n babak, tiap babak melihat m sisi. Jika satu babak tidak mengubah apa pun, boleh berhenti lebih awal.' },
   when: [
     'Ada bobot negatif, atau soal menanyakan siklus negatif.',
     'Mencari jalur terpanjang di graf yang boleh berputar: balik tanda semua bobot.',
-    'Sistem syarat berbentuk x[v] − x[u] ≤ w: jadikan sisi u → v berbobot w. Solusinya ada kalau tidak ada siklus negatif.',
+    'Sistem syarat berbentuk x[v] − x[u] ≤ w: jadikan sisi u → v berbobot w. Solusinya ada jika tidak ada siklus negatif.',
   ],
   pitfalls: [
     { title: 'Tak hingga dikurangi 1', body: 'Tanpa pemeriksaan d[u] != INF, sisi negatif dari simpul yang belum terjangkau membuat jarak palsu seperti ∞ − 1.' },
-    { title: 'Siklus yang tidak relevan', body: 'Siklus negatif hanya merusak jarak simpul yang bisa dicapai darinya. Kalau yang ditanya hanya jarak 1 ke n, periksa apakah siklusnya terjangkau dari 1 dan bisa mencapai n.' },
-    { title: 'Mengandalkan SPFA', body: 'Versi dengan queue biasanya cepat, tapi kasus terburuknya tetap O(n · m), dan mudah dibuatkan data yang memaksanya.' },
+    { title: 'Siklus yang tidak relevan', body: 'Siklus negatif hanya merusak jarak simpul yang bisa dicapai darinya. Jika yang ditanya hanya jarak 1 ke n, periksa apakah siklusnya terjangkau dari 1 dan bisa mencapai n.' },
+    { title: 'Mengandalkan SPFA', body: 'Versi dengan queue biasanya cepat, tetapi kasus terburuknya tetap O(n · m), dan mudah dibuatkan data yang memaksanya.' },
   ],
   sources: [
     { label: 'cp-algorithms: Bellman-Ford', url: 'https://cp-algorithms.com/graph/bellman_ford.html' },
@@ -45,6 +45,6 @@ const topic: Topic = {
     const n = parseInt1(raw.n, { name: 'Banyak simpul', min: 2, max: 7 })
     return toPlay(bellmanFord(n, parseEdges(raw.edges, n, 10, true, -20)), (d) => (d ? String(d[n - 1] ?? 'tidak') : 'siklus'))
   },
-  quiz: 'Berapa jarak terpendek dari simpul 1 ke simpul terakhir? Tulis "siklus" kalau ada siklus negatif yang terjangkau dari 1, atau "tidak" kalau tujuannya tidak terjangkau.',
+  quiz: 'Berapa jarak terpendek dari simpul 1 ke simpul terakhir? Tulis "siklus" jika ada siklus negatif yang terjangkau dari 1, atau "tidak" jika tujuannya tidak terjangkau.',
 }
 export default topic

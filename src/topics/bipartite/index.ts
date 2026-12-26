@@ -9,7 +9,7 @@ const topic: Topic = {
   hook: 'Bisakah semua dibagi menjadi dua kubu tanpa musuh sekubu?',
   idea: [
     'Bayangkan membagi kelas menjadi dua tim, dengan daftar pasangan yang tidak mau setim. Begitu satu orang ditempatkan, lawannya wajib di tim lain, lawannya lawan kembali ke tim pertama, dan seterusnya. Tidak ada tebakan sama sekali.',
-    'Yang bisa menggagalkannya hanya siklus berpanjang ganjil: berselang-seling A, B, A lalu kembali ke awal pasti bertabrakan. Kalau tidak ada siklus ganjil, pembagiannya selalu berhasil.',
+    'Yang bisa menggagalkannya hanya siklus berpanjang ganjil: berselang-seling A, B, A lalu kembali ke awal pasti bertabrakan. Jika tidak ada siklus ganjil, pembagiannya selalu berhasil.',
   ],
   cost: { time: 'O(n + m)', space: 'O(n)', why: 'Ini DFS biasa yang membawa satu informasi tambahan, yaitu kelompok simpulnya.' },
   when: [
@@ -19,7 +19,7 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Hanya mulai dari simpul 1', body: 'Graf bisa terdiri dari beberapa komponen. Mulai lagi dari setiap simpul yang belum berwarna.' },
-    { title: 'Komponen bisa dibalik', body: 'Tiap komponen punya dua pembagian yang sah. Kalau soal meminta ukuran kelompok tertentu, pilih per komponen.' },
+    { title: 'Komponen bisa dibalik', body: 'Tiap komponen punya dua pembagian yang sah. Jika soal meminta ukuran kelompok tertentu, pilih per komponen.' },
     { title: 'Tree selalu bipartit', body: 'Tree tidak punya siklus. Kelompoknya cukup dilihat dari kedalaman genap atau ganjil.' },
   ],
   sources: [

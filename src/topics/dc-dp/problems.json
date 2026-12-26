@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2086",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/2086"
@@ -83,7 +83,7 @@
     "url": "https://oj.uz/problem/view/IOI14_holiday",
     "judge": "IOI",
     "level": 4,
-    "note": "Pembagiannya sama, tapi nilainya butuh jumlah k terbesar di sebuah rentang.",
+    "note": "Pembagiannya sama, tetapi nilainya butuh jumlah k terbesar di sebuah rentang.",
     "via": {
       "label": "USACO Guide: Divide & Conquer - DP",
       "url": "https://usaco.guide/plat/DC-DP"

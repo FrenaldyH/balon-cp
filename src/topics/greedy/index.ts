@@ -16,7 +16,7 @@ function parseMovies(text?: string): Movie[] {
 const topic: Topic = {
   hook: 'Ambil yang terbaik sekarang, dan jangan pernah menyesal.',
   idea: [
-    'Greedy membuat satu pilihan demi satu pilihan tanpa pernah mundur. Itu cepat, tapi hanya benar kalau pilihan terbaik saat ini tidak pernah merugikan pilihan berikutnya.',
+    'Greedy membuat satu pilihan demi satu pilihan tanpa pernah mundur. Itu cepat, tetapi hanya benar jika pilihan terbaik saat ini tidak pernah merugikan pilihan berikutnya.',
     'Cara membuktikannya: tukar. Ambil jawaban terbaik mana pun, lalu ganti film pertamanya dengan film yang selesai paling awal. Jadwalnya tetap sah dan jumlahnya tetap sama. Jadi pilihan greedy selalu aman.',
   ],
   cost: { time: 'O(n log n)', space: 'O(1)', why: 'Pengurutan memakan O(n log n). Setelah itu tiap film dilihat sekali.' },
@@ -26,7 +26,7 @@ const topic: Topic = {
     'n terlalu besar untuk mencoba semua kemungkinan.',
   ],
   pitfalls: [
-    { title: 'Aturan yang tampak benar', body: 'Memilih film terpendek, atau yang mulai paling awal, sama-sama terdengar masuk akal tapi salah. Cari contoh penyangkalnya dulu, sebelum menulis kode.' },
+    { title: 'Aturan yang tampak benar', body: 'Memilih film terpendek, atau yang mulai paling awal, sama-sama terdengar masuk akal tetapi salah. Cari contoh penyangkalnya dulu, sebelum menulis kode.' },
     { title: 'Greedy untuk koin', body: 'Mengambil koin terbesar dulu gagal untuk koin 1, 3, 4 dan target 6: greedy memakai 3 koin (4 + 1 + 1), padahal cukup 2 (3 + 3). Soal seperti itu butuh DP.' },
     { title: 'Yakin tanpa diuji', body: 'Tulis juga solusi yang mencoba semua kemungkinan, lalu bandingkan pada ribuan input kecil acak. Aturan yang salah biasanya ketahuan dalam hitungan detik.' },
   ],

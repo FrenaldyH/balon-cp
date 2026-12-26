@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1643",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis dua cara di panggung. Kirim cara O(n²) dulu dan lihat TLE-nya, lalu kirim yang O(n).",
+    "note": "Sama dengan dua cara pada visualisasi. Kirim cara O(n²) dulu dan lihat TLE-nya, lalu kirim yang O(n).",
     "via": {
       "label": "Competitive Programmer's Handbook, bab 2",
       "url": "https://cses.fi/book/book.pdf"
@@ -37,7 +37,7 @@
     "url": "https://cses.fi/problemset/task/1628",
     "judge": "CSES",
     "level": 3,
-    "note": "2⁴⁰ mustahil, tapi 2²⁰ dua kali mudah. Batasannya sendiri yang memberi petunjuk.",
+    "note": "2⁴⁰ mustahil, tetapi 2²⁰ dua kali mudah. Batasannya sendiri yang memberi petunjuk.",
     "via": {
       "label": "USACO Guide: (Optional) Meet In The Middle",
       "url": "https://usaco.guide/gold/meet-in-the-middle"

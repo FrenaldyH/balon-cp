@@ -4,7 +4,7 @@
     "url": "https://judge.yosupo.jp/problem/discrete_logarithm_mod",
     "judge": "Library Checker",
     "level": 1,
-    "note": "Persis soal di panggung, tapi a dan m boleh punya faktor bersama.",
+    "note": "Sama dengan soal pada visualisasi, tetapi a dan m boleh punya faktor bersama.",
     "via": {
       "label": "Library Checker: naskah soal",
       "url": "https://judge.yosupo.jp/problem/discrete_logarithm_mod"

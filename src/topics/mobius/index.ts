@@ -7,10 +7,10 @@ import { coprime } from './steps.ts'
 const topic: Topic = {
   hook: 'Inklusi-eksklusi untuk pembagi, dengan tanda plus-minus yang sudah disiapkan.',
   idea: [
-    'Menghitung pasangan yang FPB-nya tepat 1 itu sulit, tapi menghitung pasangan yang sama-sama kelipatan d itu mudah: ⌊n/d⌋ × ⌊m/d⌋. Tinggal menggabungkan yang mudah untuk mendapat yang sulit.',
+    'Menghitung pasangan yang FPB-nya tepat 1 itu sulit, tetapi menghitung pasangan yang sama-sama kelipatan d itu mudah: ⌊n/d⌋ × ⌊m/d⌋. Tinggal menggabungkan yang mudah untuk mendapat yang sulit.',
     'Mulai dari semua pasangan, buang yang sama-sama genap, buang yang sama-sama kelipatan 3. Sekarang yang kelipatan 6 terbuang dua kali, jadi kembalikan sekali. Itu inklusi-eksklusi, dan fungsi Möbius adalah daftar tandanya.',
-    'μ(d) = −1 kalau d hasil kali ganjil banyaknya prima berbeda, +1 kalau genap, dan 0 kalau ada prima yang muncul dua kali. Seperti kasir yang mencatat potongan harga: yang telanjur dipotong dua kali dikembalikan sekali.',
-    'Sifat yang dipakai: jumlah μ(d) untuk semua pembagi d dari g bernilai 1 kalau g = 1, dan 0 selain itu. Jadi syarat "FPB = 1" boleh diganti dengan jumlah atas pembagi, lalu urutan penjumlahannya ditukar.',
+    'μ(d) = −1 jika d hasil kali ganjil banyaknya prima berbeda, +1 jika genap, dan 0 jika ada prima yang muncul dua kali. Seperti kasir yang mencatat potongan harga: yang telanjur dipotong dua kali dikembalikan sekali.',
+    'Sifat yang dipakai: jumlah μ(d) untuk semua pembagi d dari g bernilai 1 jika g = 1, dan 0 selain itu. Jadi syarat "FPB = 1" boleh diganti dengan jumlah atas pembagi, lalu urutan penjumlahannya ditukar.',
   ],
   cost: { time: 'O(C) menyiapkan μ, lalu O(√n) per pertanyaan', space: 'O(C)', why: '⌊n/d⌋ hanya punya sekitar 2√n nilai berbeda. Semua d dengan hasil bagi yang sama dijumlah sekaligus lewat prefix sum dari μ.' },
   when: [

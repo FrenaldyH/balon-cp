@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1679",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: Topological Sort",
       "url": "https://usaco.guide/gold/toposort"
@@ -49,7 +49,7 @@
     "url": "https://codeforces.com/contest/919/problem/D",
     "judge": "Codeforces",
     "level": 3,
-    "note": "DP untuk tiap huruf. Kalau ada siklus, jawabannya -1.",
+    "note": "DP untuk tiap huruf. Jika ada siklus, jawabannya -1.",
     "via": {
       "label": "USACO Guide: Topological Sort",
       "url": "https://usaco.guide/gold/toposort"

@@ -4,7 +4,7 @@
     "url": "https://atcoder.jp/contests/dp/tasks/dp_p",
     "judge": "AtCoder",
     "level": 1,
-    "note": "Aturan yang sama dengan panggung, tapi menghitung banyaknya cara.",
+    "note": "Aturan yang sama dengan visualisasi, tetapi menghitung banyaknya cara.",
     "via": {
       "label": "AtCoder Educational DP",
       "url": "https://atcoder.jp/contests/dp/tasks/dp_p"

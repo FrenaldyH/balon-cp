@@ -4,7 +4,7 @@
     "url": "https://judge.yosupo.jp/problem/static_range_sum",
     "judge": "Library Checker",
     "level": 1,
-    "note": "Persis algoritma di panggung.",
+    "note": "Penerapan langsung algoritma pada visualisasi.",
     "via": {
       "label": "USACO Guide: Introduction to Prefix Sums",
       "url": "https://usaco.guide/silver/prefix-sums"

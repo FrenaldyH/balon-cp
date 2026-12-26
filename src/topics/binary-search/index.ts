@@ -16,12 +16,12 @@ const topic: Topic = {
   when: [
     'Data urut, dan soal bertanya "yang pertama ≥ x" atau "berapa yang ≤ x".',
     '"Minimalkan nilai maksimum" atau "maksimalkan nilai minimum": cari jawabannya, dengan pertanyaan "apakah X cukup?".',
-    'Mengecek satu jawaban mudah, dan kalau X cukup maka X + 1 juga cukup.',
+    'Mengecek satu jawaban mudah, dan jika X cukup maka X + 1 juga cukup.',
   ],
   pitfalls: [
     { title: 'Loop tak berhenti', body: 'Pada bentuk while (l < r) dengan l = m, l bisa berhenti bergerak saat jaraknya 1. Bentuk di atas (l dan r tidak pernah diperiksa, berhenti saat bersebelahan) tidak punya masalah ini.' },
     { title: 'l + r meluap', body: '(l + r) / 2 bisa melewati batas int. Bug ini pernah hidup sekitar 9 tahun di pustaka Java. Tulis l + (r − l) / 2.' },
-    { title: 'Pertanyaan tidak monoton', body: 'Kalau jawabannya bisa kembali dari "ya" ke "tidak", binary search tetap memberi angka, tapi angkanya salah. Buktikan dulu sifat monotonnya.' },
+    { title: 'Pertanyaan tidak monoton', body: 'Jika jawabannya bisa kembali dari "ya" ke "tidak", binary search tetap memberi angka, tetapi angkanya salah. Buktikan dulu sifat monotonnya.' },
   ],
   sources: [
     { label: 'cp-algorithms: Binary search', url: 'https://cp-algorithms.com/num_methods/binary_search.html' },

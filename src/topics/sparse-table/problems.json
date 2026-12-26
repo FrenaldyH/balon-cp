@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1647",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "cp-algorithms: Sparse table",
       "url": "https://cp-algorithms.com/data_structures/sparse-table.html"
@@ -86,7 +86,7 @@
     "url": "https://codeforces.com/contest/2206/problem/E",
     "judge": "ICPC Asia Pacific Championship 2026",
     "level": 5,
-    "note": "Untuk m kecil, satu sparse table per kelompok sisa. Untuk m besar, pakai cara lain.",
+    "note": "Untuk m kecil, satu sparse table per kelompok sisa. Untuk m besar, gunakan cara lain.",
     "via": {
       "label": "Pembahasan resmi Asia Pacific Championship 2026",
       "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2026-ICPC-Asia-Pacific-Championship/solutions.pdf"

@@ -17,7 +17,7 @@ const topic: Topic = {
     'Langkah pertama sebelum membandingkan bentuk atau menggabungkan dua wilayah.',
   ],
   pitfalls: [
-    { title: 'Rekursi terlalu dalam', body: 'Grid 1000 × 1000 tanpa tembok bisa membuat rekursi sedalam 10⁶. Kalau memorinya terbatas, pakai antrean seperti di BFS.' },
+    { title: 'Rekursi terlalu dalam', body: 'Grid 1000 × 1000 tanpa tembok bisa membuat rekursi sedalam 10⁶. Jika memorinya terbatas, gunakan antrean seperti di BFS.' },
     { title: 'Empat atau delapan arah', body: 'Baca soal: apakah dua sel yang bersentuhan di sudut dianggap tersambung? Jawabannya bisa jauh berbeda.' },
     { title: 'Keluar grid', body: 'Periksa batas sebelum membaca g[i][j]. Cara lain: kelilingi grid dengan satu lapis tembok.' },
   ],

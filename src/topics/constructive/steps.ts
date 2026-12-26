@@ -35,7 +35,7 @@ export function* twoGroups(n: number): Generator<Step, number> {
       'Bisakah dibagi menjadi dua kelompok berjumlah sama?',
       total % 2 ? 'Mustahil' : 'Mungkin bisa',
       ['Mustahil', 'Mungkin bisa'],
-      total % 2 ? `${total} ganjil. Dua jumlah yang sama selalu menghasilkan bilangan genap.` : `${total} genap, jadi tidak ada halangan dari sisi ini. Tapi genap saja belum bukti; susunannya masih harus dibuat.`,
+      total % 2 ? `${total} ganjil. Dua jumlah yang sama selalu menghasilkan bilangan genap.` : `${total} genap, jadi tidak ada halangan dari sisi ini. Namun, genap saja belum bukti; susunannya masih harus dibuat.`,
     ),
   }
   if (total % 2) {

@@ -43,7 +43,7 @@ export function* countDivisors(n: number): Generator<Step, number> {
   if (rest > 1) {
     yield {
       ...show('try', `Sekarang ${p} × ${p} = ${p * p}, lebih besar dari sisa ${rest}.`),
-      ask: ask(`Sisanya ${rest}, dan semua bilangan di bawah ${p} sudah dicoba. Apa berikutnya?`, `Berhenti: ${rest} pasti prima`, [`Lanjut mencoba ${p}`, `Berhenti: ${rest} dibuang`], `Kalau ${rest} bisa dipecah, salah satu faktornya paling besar √${rest}, dan itu pasti sudah ditemukan.`),
+      ask: ask(`Sisanya ${rest}, dan semua bilangan di bawah ${p} sudah dicoba. Apa berikutnya?`, `Berhenti: ${rest} pasti prima`, [`Lanjut mencoba ${p}`, `Berhenti: ${rest} dibuang`], `Jika ${rest} bisa dipecah, salah satu faktornya paling besar √${rest}, dan itu pasti sudah ditemukan.`),
     }
     factors.push([rest, 1])
     yield show('rest', `${rest} adalah faktor prima terakhir.`, rest)

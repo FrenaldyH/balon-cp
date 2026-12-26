@@ -4,7 +4,7 @@
     "url": "https://atcoder.jp/contests/abc036/tasks/abc036_c",
     "judge": "AtCoder",
     "level": 1,
-    "note": "Persis algoritma di panggung. Judul soalnya sendiri berarti kompresi koordinat.",
+    "note": "Penerapan langsung algoritma pada visualisasi. Judul soalnya sendiri berarti kompresi koordinat.",
     "via": {
       "label": "AtCoder: naskah ABC 036 C",
       "url": "https://atcoder.jp/contests/abc036/tasks/abc036_c"
@@ -60,7 +60,7 @@
     "url": "https://cses.fi/problemset/task/1748",
     "judge": "CSES",
     "level": 3,
-    "note": "Hanya urutan yang penting, jadi kompres nilainya lalu pakai Fenwick tree.",
+    "note": "Hanya urutan yang penting, jadi kompres nilainya lalu gunakan Fenwick tree.",
     "via": {
       "label": "USACO Guide: Point Update Range Sum",
       "url": "https://usaco.guide/gold/PURS"
@@ -82,7 +82,7 @@
     "url": "https://codeforces.com/contest/1627/problem/E",
     "judge": "Codeforces",
     "level": 4,
-    "note": "Gedungnya raksasa, tapi hanya ujung tangga yang perlu menjadi simpul.",
+    "note": "Gedungnya raksasa, tetapi hanya ujung tangga yang perlu menjadi simpul.",
     "via": {
       "label": "USACO Guide: Shortest Paths with Non-Negative Edge Weights",
       "url": "https://usaco.guide/gold/shortest-paths"

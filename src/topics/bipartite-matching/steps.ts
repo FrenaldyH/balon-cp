@@ -52,7 +52,7 @@ export function* matching(left: number, right: number, pairs: Edge[]): Generator
       if (holder === undefined) {
         yield show('move', wish.length > 1 ? `Orang ${u} pindah ke tugas ${v} yang masih kosong. Semua yang diminta pindah bisa bergeser.` : `Tugas ${v} masih kosong. Berikan ke orang ${u}.`)
       } else {
-        yield show('try', `Orang ${u} mau tugas ${v}, tapi sudah dipegang orang ${holder}. Bisakah orang ${holder} pindah?`)
+        yield show('try', `Orang ${u} mau tugas ${v}, tetapi sudah dipegang orang ${holder}. Bisakah orang ${holder} pindah?`)
         if (!(yield* place(holder))) {
           wish = wish.slice(0, -1)
           continue

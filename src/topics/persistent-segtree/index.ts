@@ -5,7 +5,7 @@ import code from './code.cpp?raw'
 import { persistent, SIZE } from './steps.ts'
 
 const topic: Topic = {
-  hook: 'Ubah datanya, tapi semua versi lama tetap bisa dibaca.',
+  hook: 'Ubah datanya, tetapi semua versi lama tetap bisa dibaca.',
   idea: [
     'Kadang pertanyaannya tentang masa lalu: "berapa jumlahnya sebelum perubahan ke-7?". Menyalin seluruh tree tiap kali ada perubahan terlalu mahal.',
     'Perhatikan bahwa satu perubahan hanya menyentuh satu jalur dari akar ke daun. Jadi salin jalur itu saja, dan sisanya menunjuk ke simpul lama. Seperti edisi revisi buku yang hanya mencetak ulang satu halaman, dan halaman lainnya memakai cetakan lama.',
@@ -19,7 +19,7 @@ const topic: Topic = {
     'Tiap simpul tree butuh segment tree sendiri yang hampir sama dengan milik induknya.',
   ],
   pitfalls: [
-    { title: 'Memori', body: '2·10⁵ perubahan × 19 simpul × 16 byte sekitar 60 MB. Kalau batasnya ketat, simpan jumlah sebagai int, dan panggil reserve di awal supaya vector tidak berpindah-pindah.' },
+    { title: 'Memori', body: '2·10⁵ perubahan × 19 simpul × 16 byte sekitar 60 MB. Jika batasnya ketat, simpan jumlah sebagai int, dan panggil reserve di awal supaya vector tidak berpindah-pindah.' },
     { title: 'Mengubah simpul lama', body: 'Satu saja t[old].sum += x akan merusak semua versi yang berbagi simpul itu. Yang boleh diubah hanya simpul yang baru dibuat.' },
     { title: 'Lazy propagation', body: 'Menurunkan lazy berarti menyalin kedua anak, dan memorinya membengkak. Lebih baik lazy tidak diturunkan: tambahkan saat membaca sambil lewat.' },
     { title: 'Nilainya sampai 10⁹', body: 'Untuk pertanyaan ke-k, posisi di tree adalah nilai. Kompres dulu nilainya.' },

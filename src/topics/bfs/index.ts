@@ -26,8 +26,8 @@ const topic: Topic = {
     'Banyak titik awal sekaligus: masukkan semuanya ke antrean dengan jarak 0.',
   ],
   pitfalls: [
-    { title: 'Menandai saat keluar', body: 'Tandai sel saat masuk antrean, bukan saat keluar. Kalau terlambat, sel yang sama bisa masuk berkali-kali dan antreannya membengkak.' },
-    { title: 'Bobot berbeda', body: 'BFS salah kalau langkahnya tidak sama mahal. Untuk bobot 0 dan 1 pakai 0-1 BFS, selain itu Dijkstra.' },
+    { title: 'Menandai saat keluar', body: 'Tandai sel saat masuk antrean, bukan saat keluar. Jika terlambat, sel yang sama bisa masuk berkali-kali dan antreannya membengkak.' },
+    { title: 'Bobot berbeda', body: 'BFS salah jika langkahnya tidak sama mahal. Untuk bobot 0 dan 1 gunakan 0-1 BFS, selain itu Dijkstra.' },
     { title: 'Menyimpan jalur di antrean', body: 'Menaruh seluruh jalur di tiap elemen antrean menghabiskan memori. Simpan saja asal tiap sel, lalu telusuri mundur dari tujuan.' },
   ],
   sources: [

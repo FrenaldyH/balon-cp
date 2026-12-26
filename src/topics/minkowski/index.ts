@@ -21,19 +21,19 @@ const topic: Topic = {
   hook: 'Jumlahkan dua bentuk, dan pertanyaan tentang dua benda menjadi pertanyaan tentang satu benda.',
   idea: [
     'P + Q adalah semua titik yang bisa didapat dari satu titik di P ditambah satu titik di Q. Bayangkan mencap: tempelkan cap berbentuk Q di setiap titik P, dan lihat seluruh bekas tintanya.',
-    'Kalau keduanya cembung, tepi hasilnya hanyalah sisi-sisi P dan sisi-sisi Q yang disusun ulang menurut arahnya. Di poligon cembung sisi sudah terurut menurut arah, jadi tinggal menggabungkan dua daftar terurut seperti di merge sort.',
-    'Gunanya: P dan Q bersentuhan kalau ada p = q, atau p − q = 0. Jadi balik tanda Q, hitung P + (−Q), dan periksa apakah titik (0, 0) ada di dalamnya. Soal dua benda menjadi soal titik dalam poligon.',
+    'Jika keduanya cembung, tepi hasilnya hanyalah sisi-sisi P dan sisi-sisi Q yang disusun ulang menurut arahnya. Di poligon cembung sisi sudah terurut menurut arah, jadi tinggal menggabungkan dua daftar terurut seperti di merge sort.',
+    'Gunanya: P dan Q bersentuhan jika ada p = q, atau p − q = 0. Jadi balik tanda Q, hitung P + (−Q), dan periksa apakah titik (0, 0) ada di dalamnya. Soal dua benda menjadi soal titik dalam poligon.',
   ],
   cost: { time: 'O(n + m)', space: 'O(n + m)', why: 'Tiap sisi dipakai tepat sekali, dan memilih yang berikutnya hanya satu cross product.' },
   when: [
-    'Jarak terdekat dua poligon cembung, atau kapan keduanya bertabrakan kalau yang satu bergerak lurus.',
+    'Jarak terdekat dua poligon cembung, atau kapan keduanya bertabrakan jika yang satu bergerak lurus.',
     'Menggerakkan benda berbentuk di antara rintangan: besarkan rintangannya, dan bendanya cukup menjadi titik.',
     'Menggabung dua fungsi cembung: hasil terbaik untuk tiap total didapat dengan mengurutkan selisihnya, ide yang sama.',
   ],
   pitfalls: [
     { title: 'Hanya untuk bentuk cembung', body: 'Poligon yang melekuk harus dipecah dulu menjadi bagian cembung. Menggabung sisinya langsung memberi bentuk yang salah.' },
     { title: 'Titik awal berbeda', body: 'Kedua daftar sisi harus mulai dari arah yang sama. Putar dulu supaya masing-masing mulai dari sudut paling kiri (atau paling bawah).' },
-    { title: 'Sisi sejajar', body: 'Kalau arah kedua sisi sama, majukan keduanya. Kalau tidak, muncul titik di tengah sisi yang mengganggu pencarian O(log n).' },
+    { title: 'Sisi sejajar', body: 'Jika arah kedua sisi sama, majukan keduanya. Jika tidak, muncul titik di tengah sisi yang mengganggu pencarian O(log n).' },
   ],
   sources: [
     { label: 'cp-algorithms: Minkowski sum of convex polygons', url: 'https://cp-algorithms.com/geometry/minkowski.html' },

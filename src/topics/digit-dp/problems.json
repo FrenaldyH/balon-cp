@@ -4,7 +4,7 @@
     "url": "https://atcoder.jp/contests/dp/tasks/dp_s",
     "judge": "AtCoder",
     "level": 1,
-    "note": "Persis soal di panggung, dengan N sampai 10.000 digit.",
+    "note": "Sama dengan soal pada visualisasi, dengan N sampai 10.000 digit.",
     "via": {
       "label": "AtCoder Educational DP",
       "url": "https://atcoder.jp/contests/dp/tasks/dp_s"

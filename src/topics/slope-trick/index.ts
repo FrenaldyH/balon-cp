@@ -7,7 +7,7 @@ import { slopeTrick } from './steps.ts'
 const topic: Topic = {
   hook: 'Simpan satu kurva utuh hanya dengan mengingat di mana ia menekuk.',
   idea: [
-    'Soalnya: naikkan atau turunkan angka satu per satu supaya barisannya tidak pernah turun, dengan langkah sesedikit mungkin. DP-nya jelas: f(y) = ongkos termurah kalau angka terakhir paling besar y. Masalahnya, y bisa sampai 10⁹.',
+    'Soalnya: naikkan atau turunkan angka satu per satu supaya barisannya tidak pernah turun, dengan langkah sesedikit mungkin. DP-nya jelas: f(y) = ongkos termurah jika angka terakhir paling besar y. Masalahnya, y bisa sampai 10⁹.',
     'Untungnya f selalu berbentuk mangkuk yang tersusun dari garis lurus. Seperti rute lurus di peta: tidak perlu mencatat tiap meter, cukup catat tikungannya.',
     'Dua operasi sudah cukup. Menambah |x − y| berarti memasukkan dua tikungan di x. Mengambil "paling besar y" berarti membuang bagian yang naik, yaitu tikungan terbesar. Priority queue melakukan keduanya.',
   ],
@@ -18,9 +18,9 @@ const topic: Topic = {
     'Bagian naiknya juga dibutuhkan, misalnya angka boleh turun sampai batas tertentu: simpan dua priority queue, kiri dan kanan.',
   ],
   pitfalls: [
-    { title: 'Harus naik ketat', body: 'Kalau a[i] harus lebih kecil dari a[i + 1], ganti dulu a[i] menjadi a[i] − i. Setelah itu soalnya kembali menjadi "tidak turun".' },
-    { title: 'Fungsinya tidak cembung', body: 'Jumlah dua mangkuk tetap mangkuk, tapi nilai terkecil dari dua mangkuk belum tentu. Kalau DP-nya memilih yang terkecil dari dua kurva, periksa dulu.' },
-    { title: 'Ongkos meluap', body: 'Titiknya muat di int, tapi jumlah ongkosnya sampai 2·10⁵ × 10⁹. Pakai long long.' },
+    { title: 'Harus naik ketat', body: 'Jika a[i] harus lebih kecil dari a[i + 1], ganti dulu a[i] menjadi a[i] − i. Setelah itu soalnya kembali menjadi "tidak turun".' },
+    { title: 'Fungsinya tidak cembung', body: 'Jumlah dua mangkuk tetap mangkuk, tetapi nilai terkecil dari dua mangkuk belum tentu. Jika DP-nya memilih yang terkecil dari dua kurva, periksa dulu.' },
+    { title: 'Ongkos meluap', body: 'Titiknya muat di int, tetapi jumlah ongkosnya sampai 2·10⁵ × 10⁹. Gunakan long long.' },
   ],
   sources: [
     { label: 'USACO Guide: Slope Trick', url: 'https://usaco.guide/adv/slope-trick' },

@@ -9,8 +9,8 @@ const topic: Topic = {
   idea: [
     'Soalnya: ambil paling banyak k segmen dengan jumlah terbesar. DP biasa harus mengingat "sudah berapa segmen", jadi keadaannya n × k, dan itu terlalu banyak.',
     'Caranya seperti tempat parkir yang penuh. Daripada menghitung mobil satu per satu di gerbang, naikkan tarifnya sampai jumlah yang mau parkir pas dengan tempatnya. Di sini tiap segmen dikenai pajak λ, dan DP tidak perlu lagi mengingat jumlahnya.',
-    'Makin mahal pajaknya, makin sedikit segmen yang dipilih. Jadi λ dicari dengan binary search. Setelah ketemu, pajak yang telanjur dipotong dikembalikan: tambah λ·k.',
-    'Ini hanya sah kalau tambahan untung dari segmen ke-1, ke-2, ke-3 makin lama makin kecil (konkaf). Kalau tidak, ada jumlah segmen yang tidak pernah terpilih oleh pajak berapa pun.',
+    'Makin mahal pajaknya, makin sedikit segmen yang dipilih. Jadi λ dicari dengan binary search. Setelah ditemukan, pajak yang telanjur dipotong dikembalikan: tambah λ·k.',
+    'Ini hanya sah jika tambahan untung dari segmen ke-1, ke-2, ke-3 makin lama makin kecil (konkaf). Jika tidak, ada jumlah segmen yang tidak pernah terpilih oleh pajak berapa pun.',
   ],
   cost: { time: 'O(n log S)', space: 'O(1) selain input', why: 'S adalah pajak terbesar yang masuk akal, di sini jumlah semua angka positif. Tiap tebakan menjalankan DP satu kali tanpa dimensi k.' },
   when: [
@@ -21,7 +21,7 @@ const topic: Topic = {
   pitfalls: [
     { title: 'Seri', body: 'Pada satu pajak, 2 dan 4 segmen bisa sama untungnya, sehingga 3 tidak pernah muncul. Tetap benar asalkan yang dihitung selalu jumlah paling sedikit, dan yang dikembalikan λ·k, bukan λ kali jumlah segmen yang didapat.' },
     { title: 'Konkafnya hanya ditebak', body: 'Teknik ini tetap mengeluarkan angka walau fungsinya tidak konkaf, dan angkanya salah. Buktikan, atau bandingkan dengan DP biasa untuk n kecil.' },
-    { title: 'Pajak pecahan', body: 'Kalau semua nilai bulat, selisih total antar k juga bulat, jadi λ cukup dicari di bilangan bulat. Nilai pecahan butuh binary search dengan double.' },
+    { title: 'Pajak pecahan', body: 'Jika semua nilai bulat, selisih total antar k juga bulat, jadi λ cukup dicari di bilangan bulat. Nilai pecahan butuh binary search dengan double.' },
   ],
   sources: [
     { label: 'USACO Guide: Lagrangian Relaxation', url: 'https://usaco.guide/adv/lagrange' },

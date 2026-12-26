@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1085",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: Binary Search",
       "url": "https://usaco.guide/silver/binary-search"
@@ -60,7 +60,7 @@
     "url": "https://codeforces.com/contest/1486/problem/D",
     "judge": "Codeforces",
     "level": 3,
-    "note": "Tebak median, ubah elemen menjadi +1 atau −1, lalu pakai prefix minimum.",
+    "note": "Tebak median, ubah elemen menjadi +1 atau −1, lalu gunakan prefix minimum.",
     "via": {
       "label": "USACO Guide: Binary Search",
       "url": "https://usaco.guide/silver/binary-search"
@@ -106,7 +106,7 @@
     "url": "https://codeforces.com/gym/101208#F",
     "judge": "World Finals 2013 (Codeforces Gym)",
     "level": 6,
-    "note": "Tebak selisih daya terbesar, lalu cek dengan greedy setelah diurutkan.",
+    "note": "Tebak selisih daya terbesar, lalu periksa dengan greedy setelah diurutkan.",
     "via": {
       "label": "Sketsa solusi juri World Finals 2013",
       "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2013-ICPC-World-Finals/finals2013solutions.pdf"

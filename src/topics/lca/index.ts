@@ -8,8 +8,8 @@ import { lca } from './steps.ts'
 const topic: Topic = {
   hook: 'Temukan titik temu dua simpul dengan lompatan 1, 2, 4, 8.',
   idea: [
-    'Naik satu per satu bisa butuh n langkah. Tapi setiap jarak bisa ditulis sebagai jumlah pangkat dua: 13 = 8 + 4 + 1. Kalau tiap simpul tahu leluhurnya sejauh 1, 2, 4, 8, dan seterusnya, jarak berapa pun selesai dalam log n lompatan.',
-    'Samakan dulu kedalamannya. Lalu naikkan keduanya bersama, dari lompatan terbesar, hanya kalau tujuannya masih berbeda. Keduanya berhenti tepat di bawah titik temu.',
+    'Naik satu per satu bisa butuh n langkah. Namun, setiap jarak bisa ditulis sebagai jumlah pangkat dua: 13 = 8 + 4 + 1. Jika tiap simpul tahu leluhurnya sejauh 1, 2, 4, 8, dan seterusnya, jarak berapa pun selesai dalam log n lompatan.',
+    'Samakan dulu kedalamannya. Lalu naikkan keduanya bersama, dari lompatan terbesar, hanya jika tujuannya masih berbeda. Keduanya berhenti tepat di bawah titik temu.',
   ],
   cost: { time: 'O(n log n) + O(log n) per query', space: 'O(n log n)', why: 'Tabelnya berisi log n leluhur untuk tiap simpul. Lompatan 2^k diisi dari dua lompatan 2^(k−1).' },
   when: [
@@ -18,7 +18,7 @@ const topic: Topic = {
     'Leluhur ke-k, atau maju k langkah di graf yang tiap simpulnya punya satu tujuan.',
   ],
   pitfalls: [
-    { title: 'Berhenti saat tujuan sama', body: 'Tujuan yang sama memang leluhur bersama, tapi mungkin terlalu tinggi. Lompat hanya kalau berbeda, lalu jawab dengan induknya.' },
+    { title: 'Berhenti saat tujuan sama', body: 'Tujuan yang sama memang leluhur bersama, tetapi mungkin terlalu tinggi. Lompat hanya jika berbeda, lalu jawab dengan induknya.' },
     { title: 'Melompati akar', body: 'Buat akar menjadi leluhur dirinya sendiri, supaya lompatan yang terlalu jauh tetap berhenti di akar.' },
     { title: 'Rekursi terlalu dalam', body: 'Tree berbentuk rantai dengan 10⁶ simpul bisa menghabiskan stack saat DFS rekursif. Kode di sini memakai urutan BFS.' },
   ],

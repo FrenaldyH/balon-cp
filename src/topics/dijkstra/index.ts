@@ -8,7 +8,7 @@ import { dijkstra } from './steps.ts'
 const topic: Topic = {
   hook: 'Lintasan terpendek saat tiap jalan punya panjangnya sendiri.',
   idea: [
-    'Bayangkan air yang mengalir dari simpul awal lewat pipa dengan panjang berbeda. Simpul yang basah duluan adalah yang terdekat, dan setelah basah, waktunya tidak akan berubah.',
+    'Bayangkan air yang mengalir dari simpul awal lewat pipa dengan panjang berbeda. Simpul yang basah lebih dulu adalah yang terdekat, dan setelah basah, waktunya tidak akan berubah.',
     'Priority queue selalu memberi simpul dengan jarak sementara terkecil. Jarak itu langsung pasti: jalur lain ke sana harus melewati simpul yang lebih jauh dulu, dan bobot tidak pernah negatif.',
   ],
   cost: { time: 'O((V + E) log E)', space: 'O(V + E)', why: 'Tiap sisi bisa menaruh satu catatan di priority queue, dan tiap operasi di sana O(log E). Karena E ≤ V², log E sekelas dengan log V.' },
@@ -18,7 +18,7 @@ const topic: Topic = {
     'Butuh jarak ke satu tujuan dari semua titik: jalankan dari tujuan di graf yang dibalik.',
   ],
   pitfalls: [
-    { title: 'Bobot negatif', body: 'Bukti Dijkstra memakai "menambah sisi tidak pernah memperpendek jalur". Dengan bobot negatif itu runtuh. Pakai Bellman-Ford.' },
+    { title: 'Bobot negatif', body: 'Bukti Dijkstra memakai "menambah sisi tidak pernah memperpendek jalur". Dengan bobot negatif itu runtuh. Gunakan Bellman-Ford.' },
     { title: 'Lupa membuang catatan lama', body: 'priority_queue tidak bisa menghapus, jadi catatan lama tetap ada. Tanpa if (d > dist[u]) continue, simpul diproses berulang dan bisa TLE.' },
     { title: 'int meluap', body: '10⁵ sisi dengan bobot 10⁹ menghasilkan jarak 10¹⁴. Simpan jarak sebagai long long.' },
   ],

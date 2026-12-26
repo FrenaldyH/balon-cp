@@ -26,15 +26,15 @@ const topic: Topic = {
     'Caranya sederhana: selalu kirim lewat jalur termurah yang masih punya ruang. Mengirim balik lewat pipa berarti membatalkan, jadi ongkosnya dikembalikan. Karena itu sisi balik berbobot negatif.',
     'Bobot negatif membuat Dijkstra biasa tidak bisa dipakai, jadi jalurnya dicari dengan Bellman-Ford. Harga jalur berikutnya tidak pernah lebih murah dari sebelumnya, seperti memetik buah dari dahan terendah.',
   ],
-  cost: { time: 'O(F · V E)', space: 'O(V + E)', why: 'F = besar aliran. Tiap pencarian jalur menambah paling sedikit 1 unit. Kalau F bisa sangat besar, cara ini terlalu lambat.' },
+  cost: { time: 'O(F · V E)', space: 'O(V + E)', why: 'F = besar aliran. Tiap pencarian jalur menambah paling sedikit 1 unit. Jika F bisa sangat besar, cara ini terlalu lambat.' },
   when: [
     'Memasangkan dua kelompok, dan tiap pasangan punya harga sendiri.',
     'Memilih k jalur yang tidak berbagi sisi dengan total terpendek.',
     'Keuntungan yang makin kecil tiap kali diambil: buat beberapa sisi sejajar dengan harga yang makin mahal.',
   ],
   pitfalls: [
-    { title: 'Siklus berharga negatif', body: 'Kalau dari awal ada siklus dengan total negatif, jarak terpendek tidak ada dan programnya berputar terus. Jaringan tanpa siklus aman, walaupun ada harga negatif.' },
-    { title: 'Memaksimalkan keuntungan', body: 'Balik tanda semua harga. Kalau alirannya tidak harus maksimum, berhenti saat jalur termurah tidak lagi menguntungkan.' },
+    { title: 'Siklus berharga negatif', body: 'Jika dari awal ada siklus dengan total negatif, jarak terpendek tidak ada dan programnya berputar terus. Jaringan tanpa siklus aman, walaupun ada harga negatif.' },
+    { title: 'Memaksimalkan keuntungan', body: 'Balik tanda semua harga. Jika alirannya tidak harus maksimum, berhenti saat jalur termurah tidak lagi menguntungkan.' },
     { title: 'Terlalu lambat', body: 'Dijkstra bisa dipakai lagi dengan potensial: harga tiap sisi digeser memakai jarak dari putaran sebelumnya supaya tidak negatif.' },
   ],
   sources: [

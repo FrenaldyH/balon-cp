@@ -16,7 +16,7 @@ export function* meetingPoint(houses: number[]): Generator<Step, number> {
     panels: [
       {
         kind: 'array',
-        label: 'Total jarak kalau berkumpul di posisi ini (angka kecil)',
+        label: 'Total jarak jika berkumpul di posisi ini (angka kecil)',
         bars: true,
         pointers: marks,
         cells: f.map((v, x) => ({ id: x, text: v, sub: x, tone: x === best ? 'done' : marks.some((m) => m.at === x) ? 'active' : x < lo || x > hi ? 'discard' : seen.has(x) ? 'candidate' : undefined })),

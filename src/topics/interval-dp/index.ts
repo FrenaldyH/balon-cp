@@ -7,7 +7,7 @@ import { mergeCost } from './steps.ts'
 const topic: Topic = {
   hook: 'Selesaikan rentang panjang dari rentang yang lebih pendek.',
   idea: [
-    'Beberapa tumpukan berjajar. Dua yang bersebelahan boleh digabung dengan biaya sebesar jumlah isinya, sampai tersisa satu. Selalu menggabung pasangan termurah lebih dulu terdengar masuk akal, tapi bisa salah karena yang boleh digabung hanya tetangga.',
+    'Beberapa tumpukan berjajar. Dua yang bersebelahan boleh digabung dengan biaya sebesar jumlah isinya, sampai tersisa satu. Selalu menggabung pasangan termurah lebih dulu terdengar masuk akal, tetapi bisa salah karena yang boleh digabung hanya tetangga.',
     'Pikirkan penggabungan terakhir. Saat itu hanya ada dua tumpukan: kumpulan l sampai k, dan k + 1 sampai r. Masing-masing adalah soal yang sama dengan rentang lebih pendek.',
     'Kita tidak tahu k yang terbaik, jadi coba semuanya. Isi tabel menurut panjang rentang, supaya kedua bagian selalu sudah jadi.',
   ],
@@ -19,7 +19,7 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Urutan loop', body: 'Loop l lalu r dari kecil ke besar memakai rentang yang belum dihitung. Loop luarnya harus panjang rentang.' },
-    { title: 'Bentuk melingkar', body: 'Kalau elemen terakhir bersebelahan dengan yang pertama, gandakan barisannya menjadi 2n, lalu cari rentang sepanjang n yang terbaik.' },
+    { title: 'Bentuk melingkar', body: 'Jika elemen terakhir bersebelahan dengan yang pertama, gandakan barisannya menjadi 2n, lalu cari rentang sepanjang n yang terbaik.' },
     { title: 'n terlalu besar', body: 'Untuk n beberapa ribu, O(n³) tidak cukup cepat. Beberapa soal memenuhi syarat optimasi Knuth yang membuatnya O(n²).' },
   ],
   sources: [

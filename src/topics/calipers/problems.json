@@ -4,7 +4,7 @@
     "url": "https://www.luogu.com.cn/problem/P1452",
     "judge": "Luogu P1452",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "OI Wiki: Rotating calipers",
       "url": "https://oi-wiki.org/geometry/rotating-calipers/"
@@ -48,7 +48,7 @@
     "url": "https://codeforces.com/contest/1578/problem/F",
     "judge": "ICPC WF Moscow Invitational 2021",
     "level": 4,
-    "note": "Rata-rata luas bingkai kalau fotonya diputar.",
+    "note": "Rata-rata luas bingkai jika fotonya diputar.",
     "via": {
       "label": "OI Wiki: Rotating calipers",
       "url": "https://oi-wiki.org/geometry/rotating-calipers/"

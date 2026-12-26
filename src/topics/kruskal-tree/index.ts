@@ -8,7 +8,7 @@ import { reachable } from './steps.ts'
 const topic: Topic = {
   hook: 'Catat urutan kerja Kruskal sebagai pohon, lalu pertanyaan "sisi paling berat" menjadi pertanyaan subtree.',
   idea: [
-    'Saat Kruskal berjalan dari sisi paling ringan, kelompok simpul terus bergabung. DSU hanya ingat keadaan terakhir. Padahal sering ditanya: "kalau hanya boleh memakai sisi ≤ w, siapa saja yang terhubung dengan u?"',
+    'Saat Kruskal berjalan dari sisi paling ringan, kelompok simpul terus bergabung. DSU hanya ingat keadaan terakhir. Padahal sering ditanya: "jika hanya boleh memakai sisi ≤ w, siapa saja yang terhubung dengan u?"',
     'Jadi simpan sejarahnya. Tiap kali dua kelompok bergabung, buat simpul baru di atas keduanya dan tulis bobot sisinya. Hasilnya seperti silsilah perusahaan yang saling membeli: tiap penggabungan punya tanggal.',
     'Makin ke atas, angkanya tidak pernah mengecil. Naik dari u selama angkanya ≤ w, dan semua daun di bawah tempat berhenti itulah jawabannya.',
   ],

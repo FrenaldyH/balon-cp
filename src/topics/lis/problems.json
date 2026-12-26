@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1145",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis algoritma di panggung.",
+    "note": "Penerapan langsung algoritma pada visualisasi.",
     "via": {
       "label": "USACO Guide: Longest Increasing Subsequence",
       "url": "https://usaco.guide/gold/lis"
@@ -37,7 +37,7 @@
     "url": "https://usaco.org/index.php?page=viewproblem2&cpid=496",
     "judge": "USACO Old Gold",
     "level": 2,
-    "note": "Dua sapi bentrok kalau urutannya tertukar di akhir. Banyak jalur = barisan tidak naik terpanjang.",
+    "note": "Dua sapi bentrok jika urutannya tertukar di akhir. Banyak jalur = barisan tidak naik terpanjang.",
     "via": {
       "label": "USACO Guide: Longest Increasing Subsequence",
       "url": "https://usaco.guide/gold/lis"

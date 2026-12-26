@@ -70,7 +70,7 @@
     "url": "https://codeforces.com/contest/1444/problem/A",
     "judge": "Codeforces",
     "level": 3,
-    "note": "Bilangannya sampai 10¹⁸, tapi yang perlu difaktorkan hanya yang kecil. Pilih angka yang tepat dulu.",
+    "note": "Bilangannya sampai 10¹⁸, tetapi yang perlu difaktorkan hanya yang kecil. Pilih angka yang tepat dulu.",
     "via": {
       "label": "OI Wiki: Pollard rho",
       "url": "https://oi-wiki.org/math/number-theory/pollard-rho/"

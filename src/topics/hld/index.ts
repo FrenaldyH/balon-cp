@@ -8,14 +8,14 @@ import { pathSum } from './steps.ts'
 const topic: Topic = {
   hook: 'Potong tree menjadi rantai, supaya jalur mana pun hanya terdiri dari beberapa rentang.',
   idea: [
-    'Euler tour membuat subtree menjadi satu rentang, tapi jalur antara dua simpul tetap terpencar. Heavy-light decomposition menyelesaikan kebalikannya.',
+    'Euler tour membuat subtree menjadi satu rentang, tetapi jalur antara dua simpul tetap terpencar. Heavy-light decomposition menyelesaikan kebalikannya.',
     'Tiap simpul memilih satu anak berat, yaitu anak dengan subtree terbesar. Sambungan ke anak berat membentuk rantai panjang, seperti jalan tol, dan sambungan lainnya seperti jalan kecil. Tiap rantai disimpan berurutan di array.',
     'Setiap kali turun lewat jalan kecil, ukuran subtree menjadi paling banyak setengahnya. Jadi dari akar ke simpul mana pun hanya ada paling banyak log₂ n jalan kecil, dan sebuah jalur hanya menyentuh sekitar 2 log₂ n rantai.',
   ],
   cost: { time: 'O(log² n) per jalur, O(log n) per perubahan', space: 'O(n)', why: 'Ada O(log n) rantai di sebuah jalur, dan tiap rantai menjadi satu query segment tree seharga O(log n).' },
   when: [
     'Nilai simpul atau sisi berubah, dan yang ditanya jumlah atau maksimum di sebuah jalur.',
-    'Mengubah semua simpul di sebuah jalur: pakai segment tree dengan lazy propagation.',
+    'Mengubah semua simpul di sebuah jalur: gunakan segment tree dengan lazy propagation.',
     'DP di tree dengan perubahan: simpan sumbangan anak ringan, lalu gabungkan sepanjang rantai.',
   ],
   pitfalls: [

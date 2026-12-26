@@ -35,7 +35,7 @@ const topic: Topic = {
   pitfalls: [
     { title: 'Lupa sisi balik', body: 'Hasilnya bergantung pada urutan jalur dan sering kurang dari maksimum. Tekan putar di contoh dan perhatikan babak kedua.' },
     { title: 'Sisi dua arah', body: 'Untuk jalan dua arah, beri kapasitas yang sama di kedua arah. Tidak perlu empat sisi: isi saja kapasitas sisi balik.' },
-    { title: 'Batas pada simpul', body: 'Kapasitas hanya ada di sisi. Kalau simpul yang dibatasi, pecah menjadi dua simpul (masuk dan keluar) yang dihubungkan sisi berkapasitas itu.' },
+    { title: 'Batas pada simpul', body: 'Kapasitas hanya ada di sisi. Jika simpul yang dibatasi, pecah menjadi dua simpul (masuk dan keluar) yang dihubungkan sisi berkapasitas itu.' },
   ],
   sources: [
     { label: "cp-algorithms: Dinic's algorithm", url: 'https://cp-algorithms.com/graph/dinic.html' },

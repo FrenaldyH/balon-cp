@@ -8,7 +8,7 @@ import { bestParty } from './steps.ts'
 const topic: Topic = {
   hook: 'Tiap subtree melaporkan jawabannya ke atas.',
   idea: [
-    'Pilih simpul dengan total nilai terbesar, tapi dua simpul yang terhubung langsung tidak boleh terpilih bersama. Seperti mengundang karyawan ke pesta tanpa mengundang siapa pun bersama atasan langsungnya.',
+    'Pilih simpul dengan total nilai terbesar, tetapi dua simpul yang terhubung langsung tidak boleh terpilih bersama. Seperti mengundang karyawan ke pesta tanpa mengundang siapa pun bersama atasan langsungnya.',
     'Subtree dari dua anak yang berbeda tidak saling terhubung, jadi bisa diselesaikan sendiri-sendiri. Satu-satunya hal yang perlu diketahui induknya: apakah anak itu diambil atau tidak.',
     'Karena itu tiap simpul menyimpan dua angka, bukan satu. DFS menghitungnya dari daun ke akar.',
   ],
@@ -19,9 +19,9 @@ const topic: Topic = {
     'Graf dengan n simpul dan n − 1 sisi yang terhubung: itu pasti tree, walaupun soalnya tidak menyebutnya.',
   ],
   pitfalls: [
-    { title: 'Kembali ke induk', body: 'Daftar tetangga memuat induknya juga. Lewati, kalau tidak rekursinya tidak pernah berhenti.' },
+    { title: 'Kembali ke induk', body: 'Daftar tetangga memuat induknya juga. Lewati, jika tidak rekursinya tidak pernah berhenti.' },
     { title: 'Rekursi terlalu dalam', body: 'Tree berbentuk rantai dengan 10⁵ simpul atau lebih bisa menghabiskan stack di sebagian judge. Simpan urutan BFS, lalu proses dari belakang.' },
-    { title: 'Simpul dilewati bukan berarti anaknya diambil', body: 'Kalau u dilewati, tiap anak tetap bebas: ambil yang terbesar dari dua angkanya.' },
+    { title: 'Simpul dilewati bukan berarti anaknya diambil', body: 'Jika u dilewati, tiap anak tetap bebas: ambil yang terbesar dari dua angkanya.' },
   ],
   sources: [
     { label: 'USACO Guide: DP on Trees', url: 'https://usaco.guide/gold/dp-trees' },

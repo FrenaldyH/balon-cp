@@ -8,7 +8,7 @@ import { dfs } from './steps.ts'
 const topic: Topic = {
   hook: 'Masuk sedalam mungkin, dan mundur hanya saat buntu.',
   idea: [
-    'Seperti menjelajahi labirin sambil mengulur benang. Selama ada lorong baru, masuk. Kalau buntu, ikuti benang kembali ke persimpangan terakhir yang masih punya lorong.',
+    'Seperti menjelajahi labirin sambil mengulur benang. Selama ada lorong baru, masuk. Jika buntu, ikuti benang kembali ke persimpangan terakhir yang masih punya lorong.',
     'Benangnya adalah tumpukan rekursi: ia mencatat jalur dari awal sampai posisi sekarang. Tanda "sudah dikunjungi" memastikan tiap simpul dimasuki sekali saja.',
   ],
   cost: { time: 'O(n + m)', space: 'O(n)', why: 'Tiap simpul dimasuki sekali, dan tiap sisi dilihat dua kali, sekali dari tiap ujungnya. Tumpukan rekursinya bisa sedalam n.' },
@@ -18,9 +18,9 @@ const topic: Topic = {
     'Dasar untuk siklus, topological sort, bridge, dan SCC.',
   ],
   pitfalls: [
-    { title: 'Dipakai untuk jarak terpendek', body: 'DFS menemukan sebuah jalan, bukan jalan terpendek. Untuk langkah paling sedikit, pakai BFS.' },
-    { title: 'Tumpukan penuh', body: 'Graf berbentuk rantai dengan 10⁶ simpul berarti rekursi sedalam 10⁶. Di beberapa judge itu meluap; tulis ulang dengan tumpukan sendiri atau pakai BFS.' },
-    { title: 'Terlambat menandai', body: 'Tandai simpul begitu dimasuki, sebelum melihat tetangganya. Kalau tidak, siklus membuat rekursinya tidak berakhir.' },
+    { title: 'Dipakai untuk jarak terpendek', body: 'DFS menemukan sebuah jalan, bukan jalan terpendek. Untuk langkah paling sedikit, gunakan BFS.' },
+    { title: 'Tumpukan penuh', body: 'Graf berbentuk rantai dengan 10⁶ simpul berarti rekursi sedalam 10⁶. Di beberapa judge itu meluap; tulis ulang dengan tumpukan sendiri atau gunakan BFS.' },
+    { title: 'Terlambat menandai', body: 'Tandai simpul begitu dimasuki, sebelum melihat tetangganya. Jika tidak, siklus membuat rekursinya tidak berakhir.' },
   ],
   sources: [
     { label: 'cp-algorithms: Depth first search', url: 'https://cp-algorithms.com/graph/depth-first-search.html' },

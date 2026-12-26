@@ -4,7 +4,7 @@
     "url": "https://leetcode.com/problems/search-insert-position/",
     "judge": "LeetCode",
     "level": 1,
-    "note": "Persis algoritma di panggung.",
+    "note": "Penerapan langsung algoritma pada visualisasi.",
     "via": {
       "label": "cp-algorithms: Binary search",
       "url": "https://cp-algorithms.com/num_methods/binary_search.html"
@@ -84,7 +84,7 @@
     "url": "https://codeforces.com/contest/2073/problem/H",
     "judge": "ICPC Asia Pacific Championship 2025",
     "level": 5,
-    "note": "Interaktif: cari tempat bunga berganti jenis. Isinya tidak urut, tapi pergantian pasti ada.",
+    "note": "Interaktif: cari tempat bunga berganti jenis. Isinya tidak urut, tetapi pergantian pasti ada.",
     "via": {
       "label": "Pembahasan resmi Asia Pacific Championship 2025",
       "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2025-ICPC-Asia-Pacific-Championship/solutions.pdf"

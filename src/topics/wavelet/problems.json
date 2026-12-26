@@ -26,7 +26,7 @@
     "url": "https://www.spoj.com/problems/KQUERY",
     "judge": "SPOJ",
     "level": 2,
-    "note": "Banyak angka yang lebih besar dari k di rentang: pakai below.",
+    "note": "Banyak angka yang lebih besar dari k di rentang: gunakan below.",
     "via": {
       "label": "USACO Guide: Wavelet Tree",
       "url": "https://usaco.guide/adv/wavelet"

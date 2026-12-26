@@ -35,7 +35,7 @@ const topic: Topic = {
   when: [
     'Pertanyaan tentang simpul yang wajib dilewati, atau jalan yang menghindari satu simpul.',
     'Menghitung pasangan atau tripel simpul berdasarkan jalan sederhana di graf umum.',
-    'DP yang mudah di tree, tapi grafnya punya siklus: kerjakan di block-cut tree.',
+    'DP yang mudah di tree, tetapi grafnya punya siklus: kerjakan di block-cut tree.',
   ],
   pitfalls: [
     { title: 'Ukuran array', body: 'Simpul bloknya bisa sampai n − 1, jadi siapkan 2n tempat untuk tree, waktu masuk, dan LCA.' },

@@ -27,9 +27,9 @@ const topic: Topic = {
     'Mencoba semua persegi panjang: tiap percobaan menjadi O(1).',
   ],
   pitfalls: [
-    { title: 'Lupa mengembalikan pojok', body: 'Kesalahan paling sering: mengurangi baris atas dan kolom kiri, tapi tidak menambah pojoknya. Hasilnya benar hanya jika persegi panjangnya menempel di tepi.' },
+    { title: 'Lupa mengembalikan pojok', body: 'Kesalahan paling sering: mengurangi baris atas dan kolom kiri, tetapi tidak menambah pojoknya. Hasilnya benar hanya jika persegi panjangnya menempel di tepi.' },
     { title: 'Indeks campur aduk', body: 'a mulai dari 0, p mulai dari 1 dengan tepi nol. Tentukan sekali apakah r2 dan c2 ikut dihitung, lalu jangan ganti.' },
-    { title: 'Koordinat terlalu besar', body: 'Tabel 10⁹ × 10⁹ tidak mungkin dibuat. Kalau titiknya sedikit, kompres koordinatnya dulu.' },
+    { title: 'Koordinat terlalu besar', body: 'Tabel 10⁹ × 10⁹ tidak mungkin dibuat. Jika titiknya sedikit, kompres koordinatnya dulu.' },
   ],
   sources: [
     { label: 'USACO Guide: More on Prefix Sums', url: 'https://usaco.guide/silver/more-prefix-sums' },

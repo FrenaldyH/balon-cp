@@ -7,7 +7,7 @@ import { distinctBySweep } from './steps.ts'
 const topic: Topic = {
   hook: 'Baca semua query dulu, lalu jawab tiap query pada saat yang paling mudah.',
   idea: [
-    'Pertanyaan "berapa nilai berbeda di l sampai r" punya dua batas yang sama-sama bergerak. Kalau semua query boleh dibaca dulu, satu batas bisa dihilangkan: sapu array dari kiri, dan jawab query saat garis sapu tepat berada di r.',
+    'Pertanyaan "berapa nilai berbeda di l sampai r" punya dua batas yang sama-sama bergerak. Jika semua query boleh dibaca dulu, satu batas bisa dihilangkan: sapu array dari kiri, dan jawab query saat garis sapu tepat berada di r.',
     'Pada saat itu, r sudah pasti. Tinggal menghitung tiap nilai sekali saja. Caranya: beri tanda hanya di kemunculan terakhirnya. Nilai yang ada di l..r pasti punya kemunculan terakhir di l..r juga.',
     'Jadi jawabannya jumlah tanda di l..r. Menghapus tanda, memberi tanda, dan menjumlahkannya adalah pekerjaan Fenwick tree.',
   ],
@@ -18,9 +18,9 @@ const topic: Topic = {
     'Menghitung titik di dalam banyak persegi panjang, atau perpotongan garis datar dan tegak.',
   ],
   pitfalls: [
-    { title: 'Query harus dijawab langsung', body: 'Kalau query berikutnya bergantung pada jawaban sebelumnya, urutannya tidak boleh diubah. Pakai persistent segment tree.' },
+    { title: 'Query harus dijawab langsung', body: 'Jika query berikutnya bergantung pada jawaban sebelumnya, urutannya tidak boleh diubah. Gunakan persistent segment tree.' },
     { title: 'Urutan di titik yang sama', body: 'Proses elemen r dulu, baru jawab query yang berakhir di r. Terbalik berarti elemen terakhir tidak terhitung.' },
-    { title: 'Memilih batas yang disapu', body: 'Menyapu dari kanan menurut l juga bisa, tapi yang ditandai harus kemunculan pertama.' },
+    { title: 'Memilih batas yang disapu', body: 'Menyapu dari kanan menurut l juga bisa, tetapi yang ditandai harus kemunculan pertama.' },
   ],
   sources: [
     { label: 'USACO Guide: Range Queries with Sweep Line', url: 'https://usaco.guide/plat/range-sweep' },

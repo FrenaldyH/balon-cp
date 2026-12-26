@@ -4,7 +4,7 @@
     "url": "https://atcoder.jp/contests/dp/tasks/dp_n",
     "judge": "AtCoder",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "AtCoder Educational DP",
       "url": "https://atcoder.jp/contests/dp/tasks/dp_n"
@@ -15,7 +15,7 @@
     "url": "https://usaco.org/index.php?page=viewproblem2&cpid=647",
     "judge": "USACO Gold",
     "level": 1,
-    "note": "Dua bagian hanya bisa digabung kalau nilainya sama.",
+    "note": "Dua bagian hanya bisa digabung jika nilainya sama.",
     "via": {
       "label": "USACO Guide: Range DP",
       "url": "https://usaco.guide/gold/dp-ranges"
@@ -26,7 +26,7 @@
     "url": "https://codeforces.com/contest/607/problem/B",
     "judge": "Codeforces",
     "level": 2,
-    "note": "Kalau ujungnya sama, keduanya ikut hilang bersama isinya.",
+    "note": "Jika ujungnya sama, keduanya ikut hilang bersama isinya.",
     "via": {
       "label": "USACO Guide: Range DP",
       "url": "https://usaco.guide/gold/dp-ranges"

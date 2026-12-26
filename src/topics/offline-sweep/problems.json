@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1734",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/1734"
@@ -26,7 +26,7 @@
     "url": "https://usaco.org/index.php?page=viewproblem2&cpid=721",
     "judge": "USACO Platinum",
     "level": 2,
-    "note": "Penyeberangan terbanyak tanpa berpotongan: seperti LCS, tapi nilai terbaiknya dicari di segment tree.",
+    "note": "Penyeberangan terbanyak tanpa berpotongan: seperti LCS, tetapi nilai terbaiknya dicari di segment tree.",
     "via": {
       "label": "USACO Guide: Range Queries with Sweep Line",
       "url": "https://usaco.guide/plat/range-sweep"

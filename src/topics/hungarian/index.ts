@@ -9,7 +9,7 @@ const topic: Topic = {
   idea: [
     'Soalnya sama dengan contoh di bitmask DP: tiap orang mendapat satu tugas, dan total harganya harus terkecil. Bitmask berhenti di sekitar 20 orang. Hungarian sanggup untuk ratusan.',
     'Kuncinya: mengurangi semua harga di satu baris dengan angka yang sama tidak mengubah pembagian mana yang terbaik, karena tiap baris dipakai tepat sekali. Begitu juga kolom. Jadi kurangi terus, tanpa membuat sel mana pun negatif.',
-    'Kalau semua orang bisa mendapat sel bernilai 0, itu pasti terbaik. Mencarinya sama seperti bipartite matching. Saat buntu, geser angka baris dan kolom sedikit supaya muncul satu sel 0 yang baru.',
+    'Jika semua orang bisa mendapat sel bernilai 0, itu pasti terbaik. Mencarinya sama seperti bipartite matching. Saat buntu, geser angka baris dan kolom sedikit supaya muncul satu sel 0 yang baru.',
   ],
   cost: { time: 'O(n² m)', space: 'O(n m)', why: 'Ada n orang, dan tiap orang memperluas pencariannya paling banyak n kali. Tiap perluasan hanya O(m) karena sisa terkecil tiap kolom disimpan di slack.' },
   when: [
@@ -18,8 +18,8 @@ const topic: Topic = {
     'Mencari total terbesar: balik tanda semua harga.',
   ],
   pitfalls: [
-    { title: 'Baris lebih banyak dari kolom', body: 'Kode ini butuh n ≤ m. Kalau orangnya lebih banyak dari tugas, tukar baris dan kolomnya.' },
-    { title: 'Pasangan yang dilarang', body: 'Beri harga yang sangat besar, tapi jauh di bawah batas long long. Setelah selesai, periksa apakah harga itu ikut terpakai.' },
+    { title: 'Baris lebih banyak dari kolom', body: 'Kode ini butuh n ≤ m. Jika orangnya lebih banyak dari tugas, tukar baris dan kolomnya.' },
+    { title: 'Pasangan yang dilarang', body: 'Beri harga yang sangat besar, tetapi jauh di bawah batas long long. Setelah selesai, periksa apakah harga itu ikut terpakai.' },
     { title: 'Memilih yang termurah satu per satu', body: 'Greedy bisa salah: pilihan termurah untuk orang 1 mungkin satu-satunya pilihan murah untuk orang 2.' },
   ],
   sources: [

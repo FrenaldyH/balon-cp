@@ -4,7 +4,7 @@
     "url": "https://oj.uz/problem/view/NOI19_feast",
     "judge": "NOI.sg",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: Lagrangian Relaxation",
       "url": "https://usaco.guide/adv/lagrange"

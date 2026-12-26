@@ -7,7 +7,7 @@ import { countMultiples } from './steps.ts'
 const topic: Topic = {
   hook: 'Hitung bilangan sampai 10¹⁸ dengan membangunnya digit demi digit.',
   idea: [
-    'Berapa bilangan dari 1 sampai N yang jumlah digitnya habis dibagi D? Kalau N punya 18 digit, memeriksanya satu per satu tidak mungkin. Tapi dua awalan dengan jumlah digit yang sama akan berlanjut dengan cara yang sama, jadi cukup dihitung banyaknya.',
+    'Berapa bilangan dari 1 sampai N yang jumlah digitnya habis dibagi D? Jika N punya 18 digit, memeriksanya satu per satu tidak mungkin. Namun, dua awalan dengan jumlah digit yang sama akan berlanjut dengan cara yang sama, jadi cukup dihitung banyaknya.',
     'Batas N ditangani dengan satu penanda. Selama awalannya masih sama dengan awalan N, digit berikutnya dibatasi. Begitu ada satu digit yang lebih kecil, semua digit sesudahnya bebas 0 sampai 9.',
     'Awalan yang masih sama dengan N selalu tepat satu, jadi cukup diingat sisanya. Semua yang lain masuk ke tabel.',
   ],
@@ -18,9 +18,9 @@ const topic: Topic = {
     'Rentang [A, B]: hitung sampai B, lalu kurangi dengan hasil sampai A − 1.',
   ],
   pitfalls: [
-    { title: 'Nol di depan', body: 'Bilangan pendek ditulis dengan nol di depan. Untuk jumlah digit itu tidak berpengaruh, tapi untuk syarat seperti "tidak ada digit kembar" perlu penanda "bilangannya sudah dimulai".' },
-    { title: 'Bilangan 0', body: 'Hitungan ini memuat 0, yang jumlah digitnya selalu habis dibagi. Kurangi satu kalau soalnya mulai dari 1.' },
-    { title: 'Memo yang salah pakai', body: 'Kalau ditulis sebagai rekursi, hasil untuk awalan yang masih sama dengan N tidak boleh disimpan bersama yang sudah bebas. Masukkan penandanya ke dalam keadaan.' },
+    { title: 'Nol di depan', body: 'Bilangan pendek ditulis dengan nol di depan. Untuk jumlah digit itu tidak berpengaruh, tetapi untuk syarat seperti "tidak ada digit kembar" perlu penanda "bilangannya sudah dimulai".' },
+    { title: 'Bilangan 0', body: 'Hitungan ini memuat 0, yang jumlah digitnya selalu habis dibagi. Kurangi satu jika soalnya mulai dari 1.' },
+    { title: 'Memo yang salah digunakan', body: 'Jika ditulis sebagai rekursi, hasil untuk awalan yang masih sama dengan N tidak boleh disimpan bersama yang sudah bebas. Masukkan penandanya ke dalam keadaan.' },
   ],
   sources: [
     { label: 'USACO Guide: Digit DP', url: 'https://usaco.guide/gold/digit-dp' },

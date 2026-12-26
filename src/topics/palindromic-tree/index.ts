@@ -7,7 +7,7 @@ import { palindromicTree } from './steps.ts'
 const topic: Topic = {
   hook: 'Satu simpul untuk tiap palindrom yang berbeda.',
   idea: [
-    'Sebuah kata sepanjang n bisa punya n² potongan, tapi palindrom yang berbeda paling banyak n. Saat satu huruf ditambahkan di belakang, hanya palindrom terpanjang di ujung yang mungkin baru. Yang lebih pendek adalah cerminnya, dan sudah pernah muncul.',
+    'Sebuah kata sepanjang n bisa punya n² potongan, tetapi palindrom yang berbeda paling banyak n. Saat satu huruf ditambahkan di belakang, hanya palindrom terpanjang di ujung yang mungkin baru. Yang lebih pendek adalah cerminnya, dan sudah pernah muncul.',
     'Jadi tiap palindrom bisa menjadi satu simpul. Turun ke anak lewat huruf x berarti menulis x di kedua ujung: dari "b" ke "aba" ke "cabac".',
     'Tiap simpul juga punya link ke palindrom terpanjang berikutnya di ujungnya. Dari "abcba" ke "a". Saat huruf baru x datang, ikuti link sampai menemukan palindrom yang di sebelah kirinya juga ada x.',
   ],
@@ -19,7 +19,7 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Dua akar', body: 'Akar −1 dan 0 berbeda peran. Link dari akar 0 harus ke akar −1, dan akar −1 selalu cocok, jadi pencarian pasti berhenti.' },
-    { title: 'Link untuk palindrom satu huruf', body: 'Untuk panjang 1, link-nya ke akar 0. Kalau dicari dengan cara biasa, hasilnya menunjuk ke dirinya sendiri.' },
+    { title: 'Link untuk palindrom satu huruf', body: 'Untuk panjang 1, link-nya ke akar 0. Jika dicari dengan cara biasa, hasilnya menunjuk ke dirinya sendiri.' },
     { title: 'Menghitung kemunculan', body: 'count di simpul hanya mencatat saat palindrom itu yang terpanjang di ujung. Jumlahkan dulu ke arah link, dari simpul terbaru ke yang terlama.' },
   ],
   sources: [

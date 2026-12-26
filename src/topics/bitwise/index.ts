@@ -10,7 +10,7 @@ const topic: Topic = {
     'Di dalam komputer, int adalah 32 saklar nyala atau mati. Operasi bit mengatur semua saklar sekaligus, dalam satu instruksi.',
     'Karena itu satu int bisa mewakili himpunan: bit ke-i menyala berarti elemen ke-i ikut. AND menjadi irisan, OR menjadi gabungan, dan loop dari 0 sampai 2ⁿ − 1 mengunjungi semua himpunan bagian.',
   ],
-  cost: { time: 'O(1)', space: 'O(1)', why: 'AND, OR, XOR, dan geser masing-masing satu instruksi prosesor. Panggung mengerjakannya bit demi bit hanya supaya aturannya terlihat.' },
+  cost: { time: 'O(1)', space: 'O(1)', why: 'AND, OR, XOR, dan geser masing-masing satu instruksi prosesor. Visualisasi mengerjakannya bit demi bit hanya supaya aturannya terlihat.' },
   when: [
     'n ≤ 20 dan semua himpunan bagian perlu dicoba.',
     'Soal menyebut XOR: ingat bahwa x ^ x = 0, jadi yang muncul genap kali saling menghapus.',

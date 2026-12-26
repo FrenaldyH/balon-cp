@@ -43,7 +43,7 @@ export function* pathSum(parents: number[], w: number[], a: number, b: number): 
         `Ukuran subtree anak ${u}: ${below.map((v) => `${v} berukuran ${size[v]}`).join(', ')}. Yang mana anak beratnya?`,
         heavy[u],
         below,
-        `Subtree ${heavy[u]} ${below.some((v) => v !== heavy[u] && size[v] === size[heavy[u]]) ? 'termasuk yang terbesar. Kalau seri, di sini dipilih nomor yang lebih kecil' : 'paling besar'}. Pindah ke anak lain berarti ukurannya turun menjadi paling banyak setengahnya.`,
+        `Subtree ${heavy[u]} ${below.some((v) => v !== heavy[u] && size[v] === size[heavy[u]]) ? 'termasuk yang terbesar. Jika seri, di sini dipilih nomor yang lebih kecil' : 'paling besar'}. Pindah ke anak lain berarti ukurannya turun menjadi paling banyak setengahnya.`,
       ),
     }
     yield show('heavy', `Anak berat ${u} adalah ${heavy[u]}. Rantai dari ${u} diteruskan ke sana.`, [u, heavy[u]])
@@ -72,7 +72,7 @@ export function* pathSum(parents: number[], w: number[], a: number, b: number): 
         `Kepala rantai: ${head[u]} (kedalaman ${depth[head[u]]}) untuk ${u}, dan ${head[v]} (kedalaman ${depth[head[v]]}) untuk ${v}. Siapa yang naik?`,
         first ? u : v,
         depth[head[u]] === depth[head[v]] ? [] : [first ? v : u],
-        'Yang kepala rantainya lebih dalam. Kalau yang satunya naik, ia bisa melewati titik temu.',
+        'Yang kepala rantainya lebih dalam. Jika yang satunya naik, ia bisa melewati titik temu.',
       ),
     }
     if (!first) [u, v] = [v, u]

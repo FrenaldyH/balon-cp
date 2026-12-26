@@ -72,7 +72,7 @@ export function* lca(parents: number[], a: number, b: number): Generator<Step, n
         [jump ? 'Jangan lompat' : 'Lompat', 'Selesai, ini jawabannya'],
         jump
           ? 'Tujuannya masih berbeda, jadi leluhur bersama ada di atasnya. Lompat tidak akan melewatinya.'
-          : `Tujuannya sama. ${x} memang leluhur bersama, tapi mungkin bukan yang terdekat. Coba lompatan lebih kecil.`,
+          : `Tujuannya sama. ${x} memang leluhur bersama, tetapi mungkin bukan yang terdekat. Coba lompatan lebih kecil.`,
       ),
     }
     if (!jump) continue

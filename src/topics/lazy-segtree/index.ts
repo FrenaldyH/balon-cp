@@ -7,8 +7,8 @@ import { lazyAdd } from './steps.ts'
 const topic: Topic = {
   hook: 'Ubah seluruh rentang sekaligus, dan tunda pekerjaan sampai benar-benar dibutuhkan.',
   idea: [
-    'Segment tree biasa cepat mengubah satu elemen. Kalau yang diubah 100.000 elemen sekaligus, semua daunnya harus dikunjungi, dan keunggulannya hilang.',
-    'Bayangkan atasan yang menerima tugas untuk semua bawahannya. Ia mencatat hasil akhirnya di laporannya sendiri, menempelkan catatan "tambah 5 untuk kalian semua", lalu berhenti. Catatan itu baru diteruskan kalau ada yang bertanya langsung ke bawahannya.',
+    'Segment tree biasa cepat mengubah satu elemen. Jika yang diubah 100.000 elemen sekaligus, semua daunnya harus dikunjungi, dan keunggulannya hilang.',
+    'Bayangkan atasan yang menerima tugas untuk semua bawahannya. Ia mencatat hasil akhirnya di laporannya sendiri, menempelkan catatan "tambah 5 untuk kalian semua", lalu berhenti. Catatan itu baru diteruskan jika ada yang bertanya langsung ke bawahannya.',
     'Jadi simpul yang tertutup penuh cukup diubah jumlahnya dan diberi titipan. Titipan turun satu tingkat hanya ketika kita harus lewat di bawahnya.',
   ],
   cost: { time: 'O(log n) per operasi', space: 'O(n)', why: 'Seperti query biasa, paling banyak 4 simpul dikunjungi di tiap tingkat. Meneruskan titipan hanya menambah pekerjaan O(1) di simpul yang memang dilewati.' },
@@ -19,7 +19,7 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Lupa meneruskan titipan', body: 'Setiap kali turun, push dulu. Ini berlaku juga di query, bukan hanya di update.' },
-    { title: 'Dua jenis perubahan', body: 'Kalau ada "isi" dan "tambah", urutannya penting: isi menghapus titipan tambah yang lama, sedangkan tambah menumpuk di atas isi.' },
+    { title: 'Dua jenis perubahan', body: 'Jika ada "isi" dan "tambah", urutannya penting: isi menghapus titipan tambah yang lama, sedangkan tambah menumpuk di atas isi.' },
     { title: 'Panjang rentang', body: 'Jumlah bertambah x dikali banyak elemen. Untuk minimum atau maksimum cukup bertambah x.' },
   ],
   sources: [

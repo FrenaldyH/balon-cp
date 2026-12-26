@@ -7,7 +7,7 @@ import { SIZE, sparseSum } from './steps.ts'
 const topic: Topic = {
   hook: 'Segment tree untuk indeks sampai 10⁹, tanpa menyediakan 10⁹ tempat.',
   idea: [
-    'Segment tree biasa menyiapkan semua simpul di awal. Kalau posisinya sampai 10⁹, memorinya tidak cukup, padahal yang benar-benar dipakai mungkin hanya 10⁵ titik.',
+    'Segment tree biasa menyiapkan semua simpul di awal. Jika posisinya sampai 10⁹, memorinya tidak cukup, padahal yang benar-benar dipakai mungkin hanya 10⁵ titik.',
     'Jadi buat simpul saat pertama kali dibutuhkan. Seperti folder di komputer: folder untuk tahun 2087 tidak perlu ada sampai ada file untuk disimpan di sana.',
     'Karena simpulnya dibuat tidak berurutan, anak dari v tidak lagi di 2v dan 2v + 1. Tiap simpul menyimpan sendiri nomor anak kiri dan kanannya. Nomor 0 berarti belum ada, dan jumlahnya pasti 0.',
   ],
@@ -18,7 +18,7 @@ const topic: Topic = {
     'Dasar untuk persistent segment tree dan segment tree di dalam segment tree.',
   ],
   pitfalls: [
-    { title: 'Padahal bisa dikompres', body: 'Kalau semua query boleh dibaca dulu, kompresi koordinat dengan Fenwick tree lebih cepat dan jauh lebih hemat memori.' },
+    { title: 'Padahal bisa dikompres', body: 'Jika semua query boleh dibaca dulu, kompresi koordinat dengan Fenwick tree lebih cepat dan jauh lebih hemat memori.' },
     { title: 'Referensi yang mati', body: 'push_back bisa memindahkan seluruh vector. Jangan menyimpan referensi ke t[v] melewati pembuatan simpul baru.' },
     { title: 'Batas memori', body: '2·10⁵ operasi × 30 simpul = 6 juta simpul, sekitar 100 MB dengan ukuran simpul di sini. Hitung dulu sebelum menulis.' },
   ],

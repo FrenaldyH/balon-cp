@@ -7,7 +7,7 @@ import { fenwick } from './steps.ts'
 const topic: Topic = {
   hook: 'Prefix sum yang boleh berubah, dalam beberapa baris kode.',
   idea: [
-    'Prefix sum biasa menjawab dalam O(1), tapi mengubah satu elemen merusak semua jumlah sesudahnya. Fenwick tree menyeimbangkannya: ubah dan tanya sama-sama O(log n).',
+    'Prefix sum biasa menjawab dalam O(1), tetapi mengubah satu elemen merusak semua jumlah sesudahnya. Fenwick tree menyeimbangkannya: ubah dan tanya sama-sama O(log n).',
     'Tiap t[i] menyimpan jumlah satu blok yang berakhir di i. Panjang bloknya adalah bit terendah dari i, seperti uang pecahan 1, 2, 4, 8 yang bisa menyusun jumlah berapa pun.',
     'Untuk bertanya, ambil t[i] lalu hapus bit terendah i, ulangi sampai 0. Untuk mengubah, perbarui t[i] lalu tambahkan bit terendahnya, ulangi sampai melewati n.',
   ],
@@ -15,12 +15,12 @@ const topic: Topic = {
   when: [
     'Jumlah rentang, dan nilainya berubah di antara pertanyaan.',
     'Menghitung inversi, atau "berapa elemen sebelum ini yang lebih kecil".',
-    'Operasinya bisa dibalik, seperti jumlah dan XOR. Untuk minimum atau maksimum pakai segment tree.',
+    'Operasinya bisa dibalik, seperti jumlah dan XOR. Untuk minimum atau maksimum gunakan segment tree.',
   ],
   pitfalls: [
     { title: 'Indeks mulai dari 1', body: 'Bit terendah dari 0 adalah 0, jadi add(0, x) berulang tanpa henti. Geser semua posisi dengan 1.' },
     { title: 'Mengubah bukan menambah', body: 'add menambahkan selisih. Untuk mengganti a[i] menjadi v, simpan nilai lamanya dan panggil add(i, v − a[i]).' },
-    { title: 'Nilai terlalu besar untuk dijadikan indeks', body: 'Kalau posisinya adalah nilai sampai 10⁹, lakukan kompresi koordinat dulu.' },
+    { title: 'Nilai terlalu besar untuk dijadikan indeks', body: 'Jika posisinya adalah nilai sampai 10⁹, lakukan kompresi koordinat dulu.' },
   ],
   sources: [
     { label: 'USACO Guide: Point Update Range Sum', url: 'https://usaco.guide/gold/PURS' },

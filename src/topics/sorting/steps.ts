@@ -21,7 +21,7 @@ export function* bubbleSort(input: number[]): Generator<Step, number> {
     ],
   })
 
-  yield show('pass', 'Bandingkan tetangga dari kiri ke kanan. Kalau yang kiri lebih besar, tukar.', n - 1)
+  yield show('pass', 'Bandingkan tetangga dari kiri ke kanan. Jika yang kiri lebih besar, tukar.', n - 1)
   for (let end = n - 1; end > 0; end--) {
     const part = a.slice(0, end + 1).map((x) => x.v)
     const top = Math.max(...part)

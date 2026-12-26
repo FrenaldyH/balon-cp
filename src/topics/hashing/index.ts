@@ -7,7 +7,7 @@ import { sameSubstring } from './steps.ts'
 const topic: Topic = {
   hook: 'Membandingkan dua potongan string hanya dengan satu angka.',
   idea: [
-    'Membandingkan dua potongan huruf demi huruf butuh waktu sepanjang potongannya. Kalau tiap potongan diwakili satu angka, cukup bandingkan angkanya.',
+    'Membandingkan dua potongan huruf demi huruf butuh waktu sepanjang potongannya. Jika tiap potongan diwakili satu angka, cukup bandingkan angkanya.',
     'Anggap string sebagai bilangan: tiap huruf adalah satu digit, dan seluruhnya diambil sisanya modulo M. Hitung untuk semua awalan, persis seperti prefix sum.',
     'Hash potongan didapat dengan mengurangkan. Seperti mengambil 45 dari 12345: 12345 − 123 · 100. Bagian depannya digeser dulu, baru dikurangkan.',
   ],
@@ -18,10 +18,10 @@ const topic: Topic = {
     'Mencari potongan yang muncul berulang, atau palindrom dengan hash dari depan dan belakang.',
   ],
   pitfalls: [
-    { title: 'Tabrakan', body: 'Dua string berbeda bisa punya hash yang sama. Dengan modulus 10⁹ dan 10⁵ string yang dibandingkan semuanya, peluang ada tabrakan sudah besar. Pakai modulus 2⁶¹ − 1 atau dua modulus.' },
+    { title: 'Tabrakan', body: 'Dua string berbeda bisa punya hash yang sama. Dengan modulus 10⁹ dan 10⁵ string yang dibandingkan semuanya, peluang ada tabrakan sudah besar. Gunakan modulus 2⁶¹ − 1 atau dua modulus.' },
     { title: 'Basis yang bisa ditebak', body: 'Di Codeforces orang bisa membuat test untuk menggagalkan basis tetap (hack). Pilih basis secara acak saat program berjalan.' },
-    { title: 'Huruf bernilai 0', body: 'Kalau a = 0, maka "a" dan "aa" punya hash yang sama. Mulai dari 1, atau pakai kode ASCII.' },
-    { title: 'Modulus 2⁶⁴', body: 'Membiarkan unsigned long long meluap memang cepat, tapi ada string khusus (Thue-Morse) yang menggagalkannya untuk basis apa pun.' },
+    { title: 'Huruf bernilai 0', body: 'Jika a = 0, maka "a" dan "aa" punya hash yang sama. Mulai dari 1, atau gunakan kode ASCII.' },
+    { title: 'Modulus 2⁶⁴', body: 'Membiarkan unsigned long long meluap memang cepat, tetapi ada string khusus (Thue-Morse) yang menggagalkannya untuk basis apa pun.' },
   ],
   sources: [
     { label: 'USACO Guide: Hashing', url: 'https://usaco.guide/gold/hashing' },

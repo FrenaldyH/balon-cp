@@ -18,9 +18,9 @@ const topic: Topic = {
     'Susunan huruf dengan huruf kembar: n! dibagi faktorial banyaknya tiap huruf.',
   ],
   pitfalls: [
-    { title: 'k di luar batas', body: 'C(n, k) = 0 kalau k < 0 atau k > n. Tanpa pemeriksaan, programnya membaca di luar array.' },
+    { title: 'k di luar batas', body: 'C(n, k) = 0 jika k < 0 atau k > n. Tanpa pemeriksaan, programnya membaca di luar array.' },
     { title: 'Tabel terlalu pendek', body: 'Membagikan n permen ke m anak memakai C(n + m − 1, m − 1), jadi tabelnya harus sampai n + m.' },
-    { title: 'Modulus lebih kecil dari n', body: 'Kalau n ≥ p, n! menjadi 0 dan tidak punya invers. Pakai segitiga Pascal atau teorema Lucas.' },
+    { title: 'Modulus lebih kecil dari n', body: 'Jika n ≥ p, n! menjadi 0 dan tidak punya invers. Gunakan segitiga Pascal atau teorema Lucas.' },
   ],
   sources: [
     { label: 'USACO Guide: Combinatorics', url: 'https://usaco.guide/gold/combo' },

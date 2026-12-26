@@ -18,8 +18,8 @@ const topic: Topic = {
     'Melompat 2ᵏ langkah sekaligus: tabelnya sama, isinya tujuan lompatan.',
   ],
   pitfalls: [
-    { title: 'Dipakai untuk jumlah', body: 'Bagian yang bertumpuk terhitung dua kali. Untuk jumlah pakai prefix sum.' },
-    { title: 'Array berubah', body: 'Satu perubahan memengaruhi banyak blok. Pakai segment tree.' },
+    { title: 'Dipakai untuk jumlah', body: 'Bagian yang bertumpuk terhitung dua kali. Untuk jumlah gunakan prefix sum.' },
+    { title: 'Array berubah', body: 'Satu perubahan memengaruhi banyak blok. Gunakan segment tree.' },
     { title: 'Memori', body: 'Untuk n = 10⁶ ada sekitar 20 baris: 80 MB dengan int. Hitung dulu sebelum memakai long long.' },
   ],
   sources: [

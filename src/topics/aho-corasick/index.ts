@@ -8,7 +8,7 @@ const topic: Topic = {
   hook: 'Mencari banyak kata sekaligus dalam satu kali baca.',
   idea: [
     'KMP mencari satu pola. Untuk 1.000 pola, menjalankannya 1.000 kali berarti membaca teks 1.000 kali. Aho-Corasick menaruh semua pola di satu trie dan membaca teks sekali saja.',
-    'Posisi di trie berarti: "akhiran teks yang sedang cocok dengan awal sebuah pola". Kalau huruf berikutnya tidak punya jalan, jangan mulai dari nol. Buang huruf dari depan sampai sisanya ada di trie. Tujuan itu dihitung sekali untuk tiap simpul, dan disebut link.',
+    'Posisi di trie berarti: "akhiran teks yang sedang cocok dengan awal sebuah pola". Jika huruf berikutnya tidak punya jalan, jangan mulai dari nol. Buang huruf dari depan sampai sisanya ada di trie. Tujuan itu dihitung sekali untuk tiap simpul, dan disebut link.',
     'Ini persis tabel pi di KMP, hanya saja di atas trie. Link selalu menuju simpul yang lebih dangkal, jadi dihitung dengan BFS. Simpul yang tidak punya cabang meminjam cabang dari link-nya, sehingga saat membaca teks tidak ada lagi perulangan.',
   ],
   cost: { time: 'O(26 · Σ|p| + |t|)', space: 'O(26 · Σ|p|)', why: 'Tiap simpul mengisi 26 cabang sekali. Setelah itu tiap huruf teks adalah satu lompatan.' },

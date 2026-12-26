@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1733",
     "judge": "CSES",
     "level": 1,
-    "note": "Periode p berlaku kalau awalan dan akhiran sepanjang n − p sama.",
+    "note": "Periode p berlaku jika awalan dan akhiran sepanjang n − p sama.",
     "via": {
       "label": "USACO Guide: Hashing",
       "url": "https://usaco.guide/gold/hashing"

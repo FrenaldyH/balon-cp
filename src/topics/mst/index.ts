@@ -9,7 +9,7 @@ const topic: Topic = {
   hook: 'Menghubungkan semua simpul dengan biaya paling kecil.',
   idea: [
     'Seperti membangun jalan antar desa: semua desa harus terhubung, dan total biayanya sekecil mungkin. Jawabannya pasti berbentuk tree, karena sisi yang menutup siklus selalu bisa dibuang.',
-    'Kruskal mengambil sisi dari yang paling murah. Kalau kedua ujungnya belum terhubung, pakai. Kalau sudah, lewati.',
+    'Kruskal mengambil sisi dari yang paling murah. Jika kedua ujungnya belum terhubung, gunakan. Jika sudah, lewati.',
     'Kenapa serakah begini benar? Saat dua kelompok akan disambung, sisi yang sedang dipegang adalah yang termurah di antara semua sisi yang keluar dari kelompok itu. Memilih sisi lain tidak mungkin lebih murah.',
   ],
   cost: { time: 'O(m log m)', space: 'O(n + m)', why: 'Hampir seluruh waktunya habis untuk mengurutkan. Pemeriksaan kelompok memakai DSU, yang hampir O(1).' },
@@ -19,8 +19,8 @@ const topic: Topic = {
     'Semua pasangan titik terhubung dengan biaya seperti jarak: cari dulu sisi mana saja yang mungkin terpakai.',
   ],
   pitfalls: [
-    { title: 'Graf tidak terhubung', body: 'Hitung sisi yang terpakai. Kalau kurang dari n − 1, tidak ada jawaban.' },
-    { title: 'Total melebihi int', body: '10⁵ sisi berbobot 10⁹ berjumlah 10¹⁴. Pakai long long.' },
+    { title: 'Graf tidak terhubung', body: 'Hitung sisi yang terpakai. Jika kurang dari n − 1, tidak ada jawaban.' },
+    { title: 'Total melebihi int', body: '10⁵ sisi berbobot 10⁹ berjumlah 10¹⁴. Gunakan long long.' },
     { title: 'Membuat semua n² sisi', body: 'Untuk titik di bidang dengan n besar, itu terlalu banyak. Urutkan menurut x dan y, sering kali hanya tetangga terdekat yang perlu.' },
   ],
   sources: [
@@ -42,6 +42,6 @@ const topic: Topic = {
     const n = parseInt1(raw.n, { name: 'Banyak simpul', min: 2, max: 8 })
     return toPlay(kruskal(n, parseEdges(raw.edges, n, 12, false)), String)
   },
-  quiz: 'Berapa total bobot terkecil supaya semua simpul terhubung? Tulis -1 kalau tidak mungkin.',
+  quiz: 'Berapa total bobot terkecil supaya semua simpul terhubung? Tulis -1 jika tidak mungkin.',
 }
 export default topic

@@ -9,13 +9,13 @@ const topic: Topic = {
   idea: [
     'z[i] adalah banyak huruf mulai dari posisi i yang sama dengan awal kata. Di "aabxaab", posisi 4 punya z = 3 karena "aab" muncul lagi di sana.',
     'Menghitungnya satu per satu butuh O(n²). Kuncinya: simpan salinan awal kata yang ujungnya paling kanan, sebut jendela [l, r). Isi jendela sudah kita kenal, karena sama persis dengan awal kata.',
-    'Jadi posisi i di dalam jendela punya kembaran di i − l, dan jawabannya sudah dihitung. Pakai angka itu, tapi jangan lebih dari sisa jendela. Huruf baru hanya dibandingkan di luar r, dan r tidak pernah mundur.',
+    'Jadi posisi i di dalam jendela punya kembaran di i − l, dan jawabannya sudah dihitung. Gunakan angka itu, tetapi jangan lebih dari sisa jendela. Huruf baru hanya dibandingkan di luar r, dan r tidak pernah mundur.',
   ],
   cost: { time: 'O(n)', space: 'O(n)', why: 'Tiap perbandingan yang cocok di dalam while memajukan r satu langkah, dan tiap posisi paling banyak satu kali gagal.' },
   when: [
     'Mencari pola p di teks t: hitung z dari p + "#" + t, lalu cari nilai yang sama dengan panjang p.',
     'Membandingkan potongan mana pun dengan awal kata, dalam O(1).',
-    'Periode: i terkecil dengan i + z[i] = n. Kalau i membagi n, kata itu ulangan dari i huruf pertamanya.',
+    'Periode: i terkecil dengan i + z[i] = n. Jika i membagi n, kata itu ulangan dari i huruf pertamanya.',
   ],
   pitfalls: [
     { title: 'Lupa min dengan sisa jendela', body: 'Yang diketahui hanya isi jendela. Mengambil z[i − l] bulat-bulat bisa memberi angka yang terlalu besar.' },

@@ -8,7 +8,7 @@ const topic: Topic = {
   hook: 'Kalikan dua polinom sepanjang 500.000 tanpa mencoba semua pasangan.',
   idea: [
     'Mengalikan dua polinom berarti menjumlahkan semua A[i] × B[k − i]. Caranya sama dengan perkalian bersusun di SD, dan ongkosnya n².',
-    'Ada cara lain untuk menyimpan polinom: bukan koefisiennya, tapi nilainya di cukup banyak titik. Dua titik menentukan garis, tiga titik menentukan parabola. Dalam bentuk itu perkalian menjadi mudah: nilai hasil di sebuah titik adalah nilai A kali nilai B.',
+    'Ada cara lain untuk menyimpan polinom: bukan koefisiennya, tetapi nilainya di cukup banyak titik. Dua titik menentukan garis, tiga titik menentukan parabola. Dalam bentuk itu perkalian menjadi mudah: nilai hasil di sebuah titik adalah nilai A kali nilai B.',
     'Yang mahal adalah bolak-balik antara kedua bentuk. FFT memilih titik yang berpasangan, z dan −z. Bagian pangkat genap bernilai sama di keduanya, bagian pangkat ganjil hanya berganti tanda. Jadi satu perhitungan dipakai dua kali, dan itu berlaku lagi di tiap separuhnya.',
     'NTT adalah FFT dengan bilangan bulat modulo prima seperti 998244353. Titiknya pangkat dari akar primitif, sehingga tidak ada pembulatan sama sekali.',
   ],
@@ -20,10 +20,10 @@ const topic: Topic = {
     'Knapsack yang tiap barangnya boleh dipakai berkali-kali: pangkatkan polinomnya.',
   ],
   pitfalls: [
-    { title: 'Ukuran terlalu kecil', body: 'Kalau titiknya kurang dari panjang hasil, koefisien belakang melipat dan menumpuk di depan. Panjang hasil = panjang A + panjang B − 1.' },
-    { title: 'Hasil lebih besar dari modulus', body: 'NTT hanya memberi sisa bagi. Kalau nilai aslinya bisa melebihi 998244353, pakai dua atau tiga modulus lalu gabungkan dengan CRT.' },
-    { title: 'Modulus 10⁹ + 7', body: '10⁹ + 6 hanya habis dibagi 2 satu kali, jadi tidak punya titik yang dibutuhkan. Pakai tiga modulus NTT, atau FFT dengan double yang angkanya dipecah.' },
-    { title: 'Pembulatan FFT', body: 'Dengan double, galat tumbuh bersama n dan besarnya angka. Untuk nilai sampai 10⁶ dan n = 10⁶, pakai NTT.' },
+    { title: 'Ukuran terlalu kecil', body: 'Jika titiknya kurang dari panjang hasil, koefisien belakang melipat dan menumpuk di depan. Panjang hasil = panjang A + panjang B − 1.' },
+    { title: 'Hasil lebih besar dari modulus', body: 'NTT hanya memberi sisa bagi. Jika nilai aslinya bisa melebihi 998244353, gunakan dua atau tiga modulus lalu gabungkan dengan CRT.' },
+    { title: 'Modulus 10⁹ + 7', body: '10⁹ + 6 hanya habis dibagi 2 satu kali, jadi tidak punya titik yang dibutuhkan. Gunakan tiga modulus NTT, atau FFT dengan double yang angkanya dipecah.' },
+    { title: 'Pembulatan FFT', body: 'Dengan double, galat tumbuh bersama n dan besarnya angka. Untuk nilai sampai 10⁶ dan n = 10⁶, gunakan NTT.' },
   ],
   sources: [
     { label: 'cp-algorithms: Fast Fourier transform', url: 'https://cp-algorithms.com/algebra/fft.html' },

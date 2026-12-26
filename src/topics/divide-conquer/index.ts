@@ -17,9 +17,9 @@ const topic: Topic = {
     'Soal yang membangun sesuatu berukuran n dari dua bagian berukuran n/2.',
   ],
   pitfalls: [
-    { title: 'Langkah gabung terlalu mahal', body: 'Kalau menggabungkan butuh O(n²), membelah dua tidak menolong. Targetnya O(n) atau O(n log n) per lapis.' },
+    { title: 'Langkah gabung terlalu mahal', body: 'Jika menggabungkan butuh O(n²), membelah dua tidak menolong. Targetnya O(n) atau O(n log n) per lapis.' },
     { title: 'Lupa kasus terkecil', body: 'Bagian kosong atau berisi satu elemen harus langsung selesai. Tanpa itu, rekursinya tidak pernah berhenti.' },
-    { title: 'Elemen kembar', body: 'Pakai a[i] <= a[j] saat mengambil dari kiri. Dengan <, dua nilai yang sama ikut terhitung sebagai inversi.' },
+    { title: 'Elemen kembar', body: 'Gunakan a[i] <= a[j] saat mengambil dari kiri. Dengan <, dua nilai yang sama ikut terhitung sebagai inversi.' },
   ],
   sources: [
     { label: "Competitive Programmer's Handbook, bab 3.1", url: 'https://cses.fi/book/book.pdf' },

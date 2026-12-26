@@ -32,7 +32,7 @@ export function* sparseSum(points: number[][], [l, r]: number[]): Generator<Step
     ],
   })
 
-  yield show('start', `Posisinya 0 sampai ${SIZE - 1}, tapi di awal hanya akar yang dibuat. Bayangkan ukuran aslinya 10⁹.`)
+  yield show('start', `Posisinya 0 sampai ${SIZE - 1}, tetapi di awal hanya akar yang dibuat. Bayangkan ukuran aslinya 10⁹.`)
   for (const [p, x] of points) {
     const path: number[] = []
     for (let i = p + SIZE; i; i >>= 1) path.unshift(i)

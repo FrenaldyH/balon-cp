@@ -60,7 +60,7 @@
     "url": "https://usaco.org/index.php?page=viewproblem2&cpid=992",
     "judge": "USACO Silver",
     "level": 3,
-    "note": "Tebak lebar lubang cacing terkecil, lalu cek komponennya.",
+    "note": "Tebak lebar lubang cacing terkecil, lalu periksa komponennya.",
     "via": {
       "label": "USACO Guide: Graph Traversal",
       "url": "https://usaco.guide/silver/graph-traversal"

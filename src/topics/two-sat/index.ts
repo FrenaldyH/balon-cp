@@ -9,19 +9,19 @@ const topic: Topic = {
   hook: 'Banyak syarat "ini atau itu", dan tiap hal hanya punya dua pilihan.',
   idea: [
     'Seorang panitia menerima permintaan: "undang Ani, atau jangan undang Budi". Tiap permintaan menyebut dua hal, dan cukup salah satunya dituruti. Bisakah semua orang puas?',
-    'Syarat "x atau y" berarti: kalau x gagal, y wajib; kalau y gagal, x wajib. Jadi tiap syarat menjadi dua panah, dan memilih satu nilai menyeret semua yang terjangkau darinya.',
-    'Kalau x memaksa ¬x dan ¬x memaksa x, keduanya satu SCC dan soalnya mustahil. Kalau tidak ada yang begitu, solusi selalu ada: untuk tiap variabel, pilih pernyataan yang SCC-nya lebih akhir dalam urutan topologis.',
+    'Syarat "x atau y" berarti: jika x gagal, y wajib; jika y gagal, x wajib. Jadi tiap syarat menjadi dua panah, dan memilih satu nilai menyeret semua yang terjangkau darinya.',
+    'Jika x memaksa ¬x dan ¬x memaksa x, keduanya satu SCC dan soalnya mustahil. Jika tidak ada yang begitu, solusi selalu ada: untuk tiap variabel, pilih pernyataan yang SCC-nya lebih akhir dalam urutan topologis.',
   ],
-  cost: { time: 'O(n + m)', space: 'O(n + m)', why: 'Ada 2n simpul dan 2m panah, lalu sekali mencari SCC. Kalau satu syarat menyebut tiga hal (3-SAT), belum ada cara cepat yang dikenal.' },
+  cost: { time: 'O(n + m)', space: 'O(n + m)', why: 'Ada 2n simpul dan 2m panah, lalu sekali mencari SCC. Jika satu syarat menyebut tiga hal (3-SAT), belum ada cara cepat yang dikenal.' },
   when: [
     'Tiap benda punya tepat dua pilihan, dan tiap syarat melibatkan paling banyak dua benda.',
-    '"Kalau A dipilih maka B tidak boleh": itu syarat ¬A atau ¬B.',
+    '"Jika A dipilih maka B tidak boleh": itu syarat ¬A atau ¬B.',
     'Digabung dengan binary search jawaban: tebak batasnya, lalu periksa dengan 2-SAT.',
   ],
   pitfalls: [
     { title: 'Hanya memasang satu panah', body: 'Tiap syarat selalu memberi dua panah: ¬x → y dan ¬y → x. Lupa yang kedua sering lolos di contoh, lalu gagal di data besar.' },
     { title: 'Memaksa satu nilai', body: 'Untuk "x harus benar", tulis syarat "x atau x". Hasilnya panah ¬x → x.' },
-    { title: 'Terlalu banyak syarat', body: '"Paling banyak satu dari k benda" butuh k² syarat kalau ditulis langsung. Dengan variabel bantu untuk awalan, cukup sekitar 3k.' },
+    { title: 'Terlalu banyak syarat', body: '"Paling banyak satu dari k benda" butuh k² syarat jika ditulis langsung. Dengan variabel bantu untuk awalan, cukup sekitar 3k.' },
   ],
   sources: [
     { label: 'cp-algorithms: 2-SAT', url: 'https://cp-algorithms.com/graph/2SAT.html' },
@@ -47,7 +47,7 @@ const topic: Topic = {
     const n = parseInt1(raw.n, { name: 'Banyak variabel', min: 2, max: 4 })
     const clauses = parseRows(raw.clauses, { name: 'Syarat', min: -n, max: n }, 2, 1, 7)
     clauses.forEach(([x, y], i) => {
-      if (!x || !y) throw new Error(`Syarat, baris ${i + 1}: 0 bukan variabel. Pakai 1 sampai ${n}, atau −1 sampai −${n}.`)
+      if (!x || !y) throw new Error(`Syarat, baris ${i + 1}: 0 bukan variabel. Gunakan 1 sampai ${n}, atau −1 sampai −${n}.`)
       if (x === -y) throw new Error(`Syarat, baris ${i + 1}: ${x} atau ${y} selalu terpenuhi, jadi tidak perlu ditulis.`)
     })
     return toPlay(twoSat(n, clauses), (value) => (value ? 'ya' : 'tidak'))

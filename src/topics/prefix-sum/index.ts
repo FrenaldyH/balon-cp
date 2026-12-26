@@ -17,9 +17,9 @@ const topic: Topic = {
     'Operasi lain yang bisa dibatalkan, misalnya XOR.',
   ],
   pitfalls: [
-    { title: 'Meleset satu', body: 'Dengan p sepanjang n + 1, rentang [l, r] adalah p[r + 1] − p[l]. Pilih satu gaya penulisan dan pakai di semua soal.' },
+    { title: 'Meleset satu', body: 'Dengan p sepanjang n + 1, rentang [l, r] adalah p[r + 1] − p[l]. Pilih satu gaya penulisan dan gunakan di semua soal.' },
     { title: 'Meluap', body: '2·10⁵ elemen bernilai 10⁹ berjumlah 2·10¹⁴, jauh di luar int. Simpan p sebagai long long.' },
-    { title: 'Array yang berubah', body: 'Mengubah satu elemen merusak semua p setelahnya. Kalau ada perubahan di antara pertanyaan, pakai Fenwick tree atau segment tree.' },
+    { title: 'Array yang berubah', body: 'Mengubah satu elemen merusak semua p setelahnya. Jika ada perubahan di antara pertanyaan, gunakan Fenwick tree atau segment tree.' },
   ],
   sources: [
     { label: 'USACO Guide: Introduction to Prefix Sums', url: 'https://usaco.guide/silver/prefix-sums' },

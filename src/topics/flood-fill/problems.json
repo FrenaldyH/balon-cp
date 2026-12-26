@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1192",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis algoritma di panggung.",
+    "note": "Penerapan langsung algoritma pada visualisasi.",
     "via": {
       "label": "USACO Guide: Flood Fill",
       "url": "https://usaco.guide/silver/flood-fill"
@@ -71,7 +71,7 @@
     "url": "https://codeforces.com/gym/101175#C",
     "judge": "World Finals 2011 (Codeforces Gym)",
     "level": 6,
-    "note": "Bentuk berubah-ubah, tapi banyak lubangnya tetap. Isi latar luar, lalu hitung wilayah putih di tiap simbol.",
+    "note": "Bentuk berubah-ubah, tetapi banyak lubangnya tetap. Isi latar luar, lalu hitung wilayah putih di tiap simbol.",
     "via": {
       "label": "Sketsa solusi juri World Finals 2011",
       "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2011-ICPC-World-Finals/finals2011solutions.pdf"

@@ -11,7 +11,7 @@ const topic: Topic = {
     'Graf adalah benda dan hubungannya: kota dan jalan, orang dan pertemanan. Bendanya disebut simpul, hubungannya disebut sisi.',
     'Hampir semua algoritma graf bertanya hal yang sama: "siapa saja tetangga simpul ini?" Daftar sisi harus dibaca seluruhnya untuk menjawabnya. Daftar tetangga seperti buku kontak: tiap simpul langsung punya daftarnya sendiri.',
   ],
-  cost: { time: 'O(n + m)', space: 'O(n + m)', why: 'Satu daftar per simpul dan dua catatan per sisi. Matriks n × n menjawab "apakah u dan v terhubung" dalam O(1), tapi untuk n = 10⁵ ia butuh 10¹⁰ sel.' },
+  cost: { time: 'O(n + m)', space: 'O(n + m)', why: 'Satu daftar per simpul dan dua catatan per sisi. Matriks n × n menjawab "apakah u dan v terhubung" dalam O(1), tetapi untuk n = 10⁵ ia butuh 10¹⁰ sel.' },
   when: [
     'Daftar tetangga: pilihan biasa untuk BFS, DFS, dan Dijkstra.',
     'Matriks: n paling banyak beberapa ribu, atau sering bertanya apakah satu sisi ada. Floyd-Warshall memakainya.',

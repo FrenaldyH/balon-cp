@@ -12,7 +12,7 @@ const topic: Topic = {
     'Catat tiap simpul saat DFS pertama kali memasukinya. Sejak masuk ke u sampai keluar lagi, yang tercatat hanya keturunan u. Seperti daftar isi buku: semua subbab ditulis tepat setelah babnya, sebelum bab berikutnya.',
     'Jadi subtree u selalu menempati satu blok berurutan, dari in[u] sampai sebelum out[u]. Pertanyaan tentang subtree menjadi pertanyaan tentang rentang.',
   ],
-  cost: { time: 'O(n), lalu O(1) per jumlah', space: 'O(n)', why: 'DFS mencatat tiap simpul sekali. Kalau nilainya berubah, ganti prefix sum dengan Fenwick tree: O(log n).' },
+  cost: { time: 'O(n), lalu O(1) per jumlah', space: 'O(n)', why: 'DFS mencatat tiap simpul sekali. Jika nilainya berubah, ganti prefix sum dengan Fenwick tree: O(log n).' },
   when: [
     'Jumlah, terbesar, atau banyak nilai berbeda di sebuah subtree.',
     'Mengubah nilai satu simpul atau satu subtree, lalu bertanya lagi.',
@@ -20,8 +20,8 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Tertukar antara nomor dan tempat', body: 'Struktur datanya memakai tempat in[v], bukan nomor v. Nilai simpul v disimpan di posisi in[v].' },
-    { title: 'Batas kanan', body: 'Di sini out[v] satu setelah elemen terakhir. Kalau versimu memakai batas yang termasuk, sesuaikan semua rumusnya.' },
-    { title: 'Pertanyaan jalur', body: 'Jalur antara dua simpul bukan satu blok. Jumlah dari akar ke v bisa lewat pembaruan subtree, tapi jalur bebas butuh LCA atau heavy-light decomposition.' },
+    { title: 'Batas kanan', body: 'Di sini out[v] satu setelah elemen terakhir. Jika versi Anda memakai batas yang termasuk, sesuaikan semua rumusnya.' },
+    { title: 'Pertanyaan jalur', body: 'Jalur antara dua simpul bukan satu blok. Jumlah dari akar ke v bisa lewat pembaruan subtree, tetapi jalur bebas butuh LCA atau heavy-light decomposition.' },
   ],
   sources: [
     { label: 'USACO Guide: Euler Tour Technique', url: 'https://usaco.guide/gold/tree-euler' },

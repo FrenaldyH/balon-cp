@@ -17,9 +17,9 @@ const topic: Topic = {
     'Menghitung sesuatu untuk semua kelipatan d, untuk tiap d. Loop-nya sama, totalnya O(n log n).',
   ],
   pitfalls: [
-    { title: 'p × p meluap', body: 'Kalau batas loop-nya p ≤ n, p × p bisa melewati int. Pakai long long, atau berhenti di p × p ≤ n.' },
+    { title: 'p × p meluap', body: 'Jika batas loop-nya p ≤ n, p × p bisa melewati int. Gunakan long long, atau berhenti di p × p ≤ n.' },
     { title: '0 dan 1', body: 'Keduanya bukan prima, dan tidak akan dicoret oleh loop. Tandai sendiri.' },
-    { title: 'n terlalu besar', body: 'Untuk n = 10¹² array-nya tidak muat. Kalau yang ditanya hanya rentang pendek, pakai segmented sieve.' },
+    { title: 'n terlalu besar', body: 'Untuk n = 10¹² array-nya tidak muat. Jika yang ditanya hanya rentang pendek, gunakan segmented sieve.' },
   ],
   sources: [
     { label: 'cp-algorithms: Sieve of Eratosthenes', url: 'https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html' },

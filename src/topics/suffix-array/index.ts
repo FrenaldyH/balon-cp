@@ -7,7 +7,7 @@ import { suffixArray } from './steps.ts'
 const topic: Topic = {
   hook: 'Semua akhiran string, terurut seperti isi kamus.',
   idea: [
-    'Tiap potongan string adalah awalan dari sebuah akhiran. Kalau semua akhiran sudah terurut seperti di kamus, mencari potongan apa pun tinggal binary search.',
+    'Tiap potongan string adalah awalan dari sebuah akhiran. Jika semua akhiran sudah terurut seperti di kamus, mencari potongan apa pun tinggal binary search.',
     'Mengurutkan akhiran secara langsung lambat, karena satu perbandingan bisa butuh n huruf. Triknya: urutkan menurut 1 huruf, lalu 2, lalu 4, lalu 8. Untuk 2k huruf, lihat tempat akhiran i dan tempat akhiran i + k dari babak sebelumnya. Satu perbandingan menjadi dua angka.',
     'Setelah terurut, akhiran yang mirip bertetangga. LCP mencatat berapa huruf awal yang sama antara dua tetangga, dan hampir semua jawaban tentang potongan berulang dibaca dari sana.',
   ],
@@ -20,7 +20,7 @@ const topic: Topic = {
   pitfalls: [
     { title: 'LCP dua akhiran yang tidak bertetangga', body: 'Nilainya adalah LCP terkecil di antara keduanya, jadi butuh sparse table. Bukan jumlahnya, dan bukan selisihnya.' },
     { title: 'Akhiran yang lebih pendek', body: '"a" datang sebelum "ab". Karena itu bagian yang sudah habis diberi −1, lebih kecil dari semua tempat.' },
-    { title: 'Pemisah', body: 'Saat menggabungkan beberapa string, pakai pemisah yang berbeda-beda dan lebih kecil dari semua huruf. Pemisah yang sama membuat LCP melewati batas string.' },
+    { title: 'Pemisah', body: 'Saat menggabungkan beberapa string, gunakan pemisah yang berbeda-beda dan lebih kecil dari semua huruf. Pemisah yang sama membuat LCP melewati batas string.' },
   ],
   sources: [
     { label: 'cp-algorithms: Suffix array', url: 'https://cp-algorithms.com/string/suffix-array.html' },

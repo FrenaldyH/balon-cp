@@ -82,7 +82,7 @@ export function* boundedFlow(n: number, edges: number[][]): Generator<Step, numb
   }
   const stuck = [...extra].filter(([, x]) => x > 0).map(([v]) => nodeName(v, n))
   if (stuck.length) {
-    yield show('fix', `${stuck.join(' dan ')} masih kelebihan, tapi tidak ada sisa ruang ke simpul yang kekurangan. Batas-batas ini mustahil dipenuhi bersama.`)
+    yield show('fix', `${stuck.join(' dan ')} masih kelebihan, tetapi tidak ada sisa ruang ke simpul yang kekurangan. Batas-batas ini mustahil dipenuhi bersama.`)
     return -1
   }
   flow = net.cap[loopArc + 1]

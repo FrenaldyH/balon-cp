@@ -7,7 +7,7 @@ import { segmentTree } from './steps.ts'
 const topic: Topic = {
   hook: 'Jawab jumlah, minimum, atau maksimum rentang mana pun, walau isinya terus berubah.',
   idea: [
-    'Array biasa cepat diubah tapi lambat dijumlah. Prefix sum cepat dijumlah tapi lambat diubah. Segment tree mengambil jalan tengah: simpan jumlah untuk potongan berukuran 1, 2, 4, 8, dan seterusnya.',
+    'Array biasa cepat diubah tetapi lambat dijumlah. Prefix sum cepat dijumlah tetapi lambat diubah. Segment tree mengambil jalan tengah: simpan jumlah untuk potongan berukuran 1, 2, 4, 8, dan seterusnya.',
     'Rentang apa pun bisa disusun dari sedikit potongan itu, paling banyak dua per baris. Mengubah satu elemen hanya memengaruhi potongan yang memuatnya: satu per baris.',
   ],
   cost: { time: 'O(log n) per operasi', space: 'O(n)', why: 'Ada sekitar log₂ n baris, dan tiap baris disentuh O(1) kali. Versi ini memakai tepat 2n tempat.' },

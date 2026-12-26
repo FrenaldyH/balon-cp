@@ -41,14 +41,14 @@ export function* majority(a: number[], l: number, r: number, seed: number): Gene
       },
       {
         kind: 'array',
-        label: 'Peluang terlewat, kalau angkanya memang ada',
+        label: 'Peluang terlewat, jika angkanya memang ada',
         slots: Math.ceil(size / 2),
         cells: failed.map((i, t) => ({ id: i, text: `<1/${2 ** (t + 1)}`, tone: t === failed.length - 1 ? ('active' as const) : undefined })),
       },
     ],
   })
 
-  yield show('start', 'Adakah angka yang mengisi lebih dari separuh rentang? Kalau ada, posisi yang dipilih acak akan mengenainya lebih sering daripada tidak.')
+  yield show('start', 'Adakah angka yang mengisi lebih dari separuh rentang? Jika ada, posisi yang dipilih acak akan mengenainya lebih sering daripada tidak.')
   for (const i of picks) {
     yield show('pick', `Pilih posisi acak: ${i}, isinya ${a[i]}.`, i)
     const count = a.slice(l, r + 1).filter((x) => x === a[i]).length
@@ -59,11 +59,11 @@ export function* majority(a: number[], l: number, r: number, seed: number): Gene
         `${a[i]} muncul ${count} kali dari ${size} posisi. Berikutnya?`,
         good ? 'Selesai, ini jawabannya' : 'Coba posisi acak lain',
         ['Selesai, ini jawabannya', 'Coba posisi acak lain'],
-        good ? `2 × ${count} > ${size}. Sudah diperiksa, jadi tidak mungkin salah.` : `2 × ${count} ≤ ${size}, jadi bukan ${a[i]}. Tapi belum tentu tidak ada.`,
+        good ? `2 × ${count} > ${size}. Sudah diperiksa, jadi tidak mungkin salah.` : `2 × ${count} ≤ ${size}, jadi bukan ${a[i]}. Namun, belum tentu tidak ada.`,
       ),
     }
     if (good) {
-      yield show('check', `Ketemu ${a[i]} setelah ${failed.length + 1} kali mencoba.`, i, true, true)
+      yield show('check', `Ditemukan ${a[i]} setelah ${failed.length + 1} kali mencoba.`, i, true, true)
       return a[i]
     }
     failed.push(i)

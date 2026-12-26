@@ -52,7 +52,7 @@ export function* mustPass(n: number, edges: Edge[], a: number, b: number): Gener
     tin.set(u, tin.size + 1)
     low.set(u, tin.get(u)!)
     stack.push(u)
-    yield show('enter', `Masuk ke ${u}, waktu ${tin.get(u)}, dan taruh di tumpukan.`, [u])
+    yield show('enter', `Masuk ke ${u}, waktu ${tin.get(u)}, dan letakkan di tumpukan.`, [u])
     for (const v of adj[u]) {
       if (tin.has(v)) {
         if (v === up || tin.get(v)! > tin.get(u)!) continue

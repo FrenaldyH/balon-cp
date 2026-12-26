@@ -8,8 +8,8 @@ const topic: Topic = {
   hook: 'Semua potongan string di dalam satu graf yang ukurannya hanya O(n).',
   idea: [
     'Masukkan semua akhiran sebuah kata ke trie, dan tiap potongan menjadi satu jalan dari akar. Sayangnya trie itu bisa punya n² simpul. Suffix automaton adalah versi paling ringkasnya.',
-    'Dua potongan digabung ke satu keadaan kalau selalu berakhir di posisi yang sama. Di "abcbc", potongan "bc" dan "c" selalu muncul bersama, jadi tidak perlu dibedakan.',
-    'Huruf ditambahkan satu per satu. Tiap keadaan punya link ke keadaan yang berisi akhiran lebih pendek. Saat huruf baru datang, ikuti link dan pasang panah. Kalau ada keadaan yang isinya sekarang berbeda nasib, pecah menjadi dua.',
+    'Dua potongan digabung ke satu keadaan jika selalu berakhir di posisi yang sama. Di "abcbc", potongan "bc" dan "c" selalu muncul bersama, jadi tidak perlu dibedakan.',
+    'Huruf ditambahkan satu per satu. Tiap keadaan punya link ke keadaan yang berisi akhiran lebih pendek. Saat huruf baru datang, ikuti link dan pasang panah. Jika ada keadaan yang isinya sekarang berbeda nasib, pecah menjadi dua.',
   ],
   cost: { time: 'O(26 · n)', space: 'O(26 · n)', why: 'Paling banyak 2n − 1 keadaan dan 3n − 4 panah. Panah yang dipasang tidak pernah dibuang, dan pemindahan panah terbukti O(n) seluruhnya. Faktor 26 berasal dari menyalin array panah.' },
   when: [

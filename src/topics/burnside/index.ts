@@ -7,13 +7,13 @@ import { necklaces } from './steps.ts'
 const topic: Topic = {
   hook: 'Menghitung benda berbeda saat putarannya dianggap sama.',
   idea: [
-    'Kalung merah-biru-biru dan biru-merah-biru adalah kalung yang sama, hanya diputar. Membagi semua pewarnaan dengan banyaknya putaran hampir benar, tapi gagal untuk kalung yang polanya berulang.',
+    'Kalung merah-biru-biru dan biru-merah-biru adalah kalung yang sama, hanya diputar. Membagi semua pewarnaan dengan banyaknya putaran hampir benar, tetapi gagal untuk kalung yang polanya berulang.',
     'Lemma Burnside memperbaikinya: untuk tiap putaran, hitung pewarnaan yang terlihat sama sesudah diputar. Banyaknya benda yang berbeda adalah rata-rata dari semua hitungan itu.',
     'Menghitungnya mudah. Putaran r langkah memaksa manik i dan i + r sewarna, sehingga manik-manik terbagi menjadi gcd(r, n) kelompok. Tiap kelompok bebas memilih satu dari k warna.',
   ],
   cost: { time: 'O(n log n)', space: 'O(1)', why: 'Untuk tiap putaran, satu FPB dan satu fast power.' },
   when: [
-    '"Dua susunan dianggap sama kalau bisa diputar atau dicerminkan."',
+    '"Dua susunan dianggap sama jika bisa diputar atau dicerminkan."',
     'Banyaknya simetri kecil, atau punya pola yang mudah dihitung.',
     'Pewarnaan kalung, gelang, papan persegi, atau kubus.',
   ],

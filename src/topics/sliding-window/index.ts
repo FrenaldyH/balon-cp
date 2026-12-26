@@ -9,12 +9,12 @@ const topic: Topic = {
   idea: [
     'Dua jendela yang bersebelahan hampir sama: satu elemen masuk dari kanan, satu keluar dari kiri. Untuk jumlah, cukup tambah yang masuk dan kurangi yang keluar.',
     'Untuk nilai terbesar itu tidak cukup, karena begitu yang terbesar keluar kita harus tahu penggantinya. Simpan antrean calon di deque.',
-    'Bayangkan pemain cadangan yang diurutkan. Kalau datang pemain yang lebih muda dan tidak kalah kuat, pemain lama di belakang tidak akan pernah dipanggil lagi, jadi boleh dicoret. Yang tersisa selalu menurun dari depan ke belakang.',
+    'Bayangkan pemain cadangan yang diurutkan. Jika datang pemain yang lebih muda dan tidak kalah kuat, pemain lama di belakang tidak akan pernah dipanggil lagi, jadi boleh dicoret. Yang tersisa selalu menurun dari depan ke belakang.',
   ],
   cost: { time: 'O(n)', space: 'O(k)', why: 'Tiap indeks masuk deque sekali dan keluar paling banyak sekali, jadi seluruh perulangan while berjumlah paling banyak n.' },
   when: [
     'Semua subarray dengan panjang tetap k: jumlah, terbesar, terkecil, atau banyak nilai berbeda.',
-    'Subarray terpanjang atau terpendek dengan syarat, kalau memanjangkan jendela hanya membuat syaratnya makin sulit atau makin mudah.',
+    'Subarray terpanjang atau terpendek dengan syarat, jika memanjangkan jendela hanya membuat syaratnya makin sulit atau makin mudah.',
     'DP yang mengambil nilai terbaik dari k keadaan sebelumnya.',
   ],
   pitfalls: [

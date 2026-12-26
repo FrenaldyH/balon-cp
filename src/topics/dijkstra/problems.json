@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1671",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis algoritma di panggung.",
+    "note": "Penerapan langsung algoritma pada visualisasi.",
     "via": {
       "label": "cp-algorithms: Dijkstra",
       "url": "https://cp-algorithms.com/graph/dijkstra.html"
@@ -15,7 +15,7 @@
     "url": "https://codeforces.com/contest/20/problem/C",
     "judge": "Codeforces",
     "level": 1,
-    "note": "Sama, tapi jalurnya dicetak.",
+    "note": "Sama, tetapi jalurnya dicetak.",
     "via": {
       "label": "cp-algorithms: Dijkstra",
       "url": "https://cp-algorithms.com/graph/dijkstra.html"
@@ -49,7 +49,7 @@
     "url": "https://codeforces.com/contest/1627/problem/E",
     "judge": "Codeforces",
     "level": 3,
-    "note": "Grid terlalu besar; cukup pakai ujung-ujung tangga sebagai simpul.",
+    "note": "Grid terlalu besar; cukup gunakan ujung-ujung tangga sebagai simpul.",
     "via": {
       "label": "USACO Guide: Shortest Paths",
       "url": "https://usaco.guide/gold/shortest-paths"
@@ -61,7 +61,7 @@
     "url": "https://codeforces.com/contest/567/problem/E",
     "judge": "Codeforces",
     "level": 4,
-    "note": "Untuk tiap jalan: apakah ia pasti dilewati, dan kalau tidak, berapa biaya perbaikannya?",
+    "note": "Untuk tiap jalan: apakah ia pasti dilewati, dan jika tidak, berapa biaya perbaikannya?",
     "via": {
       "label": "cp-algorithms: Dijkstra",
       "url": "https://cp-algorithms.com/graph/dijkstra.html"

@@ -7,19 +7,19 @@ import { findCycles } from './steps.ts'
 const topic: Topic = {
   hook: 'Satu panah keluar dari tiap simpul, dan akhirnya pasti berputar.',
   idea: [
-    'Bayangkan tiap orang menunjuk tepat satu orang lain. Mulai dari siapa saja dan ikuti telunjuknya. Karena orangnya terbatas, suatu saat kamu kembali ke orang yang sudah pernah dilewati.',
+    'Bayangkan tiap orang menunjuk tepat satu orang lain. Mulai dari siapa saja dan ikuti telunjuknya. Karena orangnya terbatas, suatu saat Anda kembali ke orang yang sudah pernah dilewati.',
     'Bentuknya selalu sama: ekor yang masuk ke sebuah siklus, seperti huruf ρ. Tiap komponen punya tepat satu siklus, dan simpul lainnya adalah ekor yang mengalir ke sana.',
   ],
   cost: { time: 'O(n)', space: 'O(n)', why: 'Tiap simpul dilewati sekali. Perjalanan yang menabrak simpul lama langsung berhenti.' },
   when: [
-    'Tiap benda punya tepat satu tujuan: "dari ruangan i kamu pindah ke ruangan f(i)".',
+    'Tiap benda punya tepat satu tujuan: "dari ruangan i Anda pindah ke ruangan f(i)".',
     'Permutasi yang diterapkan berulang kali. Di permutasi, semua simpul berada di siklus.',
-    'Langkahnya sangat banyak, misalnya 10¹⁸: temukan siklusnya, lalu pakai sisa bagi.',
+    'Langkahnya sangat banyak, misalnya 10¹⁸: temukan siklusnya, lalu gunakan sisa bagi.',
   ],
   pitfalls: [
     { title: 'Siklus lama dikira baru', body: 'Menabrak simpul yang sudah dikunjungi belum berarti siklus baru. Periksa apakah simpul itu milik perjalanan yang sama.' },
     { title: 'Ekor ikut dihitung', body: 'Siklus dimulai dari simpul yang terulang, bukan dari titik awal perjalanan.' },
-    { title: 'Menunjuk diri sendiri', body: 'f(i) = i adalah siklus sepanjang 1. Kode di sini menanganinya, tapi panggungnya tidak bisa menggambarnya.' },
+    { title: 'Menunjuk diri sendiri', body: 'f(i) = i adalah siklus sepanjang 1. Kode di sini menanganinya, tetapi visualisasinya tidak bisa menggambarnya.' },
   ],
   sources: [
     { label: 'USACO Guide: Introduction to Functional Graphs', url: 'https://usaco.guide/silver/func-graphs' },

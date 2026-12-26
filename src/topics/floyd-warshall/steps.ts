@@ -34,10 +34,10 @@ export function* floydWarshall(n: number, edges: WeightedEdge[]): Generator<Step
     }
   }
 
-  yield show('start', 'Isi awal tabel: bobot sisi langsung, 0 di diagonal, dan ∞ kalau tidak ada sisi.')
+  yield show('start', 'Isi awal tabel: bobot sisi langsung, 0 di diagonal, dan ∞ jika tidak ada sisi.')
   for (const k of ids) {
     const better = ids.flatMap((i) => ids.filter((j) => i < j && at(i, k) + at(k, j) < at(i, j)).map((j): [number, number] => [i, j]))
-    yield show('middle', better.length ? `Sekarang boleh singgah di ${k}. Coba semua pasangan: lewat ${k}, atau tetap seperti sebelumnya?` : `Sekarang boleh singgah di ${k}, tapi tidak ada pasangan yang menjadi lebih dekat.`, k)
+    yield show('middle', better.length ? `Sekarang boleh singgah di ${k}. Coba semua pasangan: lewat ${k}, atau tetap seperti sebelumnya?` : `Sekarang boleh singgah di ${k}, tetapi tidak ada pasangan yang menjadi lebih dekat.`, k)
     for (const [i, j] of better) {
       const [old, x, y] = [at(i, j), at(i, k), at(k, j)]
       yield {

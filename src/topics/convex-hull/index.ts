@@ -9,7 +9,7 @@ const topic: Topic = {
   hook: 'Karet gelang yang melingkari semua titik.',
   idea: [
     'Tancapkan paku di tiap titik, regangkan karet di luar semuanya, lalu lepaskan. Paku yang menahan karet adalah sudut convex hull.',
-    'Jalan dari titik paling kiri ke paling kanan menyusuri sisi bawah. Kalau jalurnya hanya boleh berbelok ke kiri, setiap belokan ke kanan berarti titik tengahnya terlalu dalam: buang. Lakukan sekali lagi ke arah balik untuk sisi atas.',
+    'Jalan dari titik paling kiri ke paling kanan menyusuri sisi bawah. Jika jalurnya hanya boleh berbelok ke kiri, setiap belokan ke kanan berarti titik tengahnya terlalu dalam: buang. Lakukan sekali lagi ke arah balik untuk sisi atas.',
     'Arah belok dihitung dengan cross product, tanpa sudut dan tanpa pecahan.',
   ],
   cost: { time: 'O(n log n)', space: 'O(n)', why: 'Semuanya habis untuk mengurutkan. Setelah itu tiap titik masuk dan keluar rantai paling banyak sekali per bagian, jadi O(n).' },
@@ -19,7 +19,7 @@ const topic: Topic = {
     'Memaksimalkan a·x + b·y atas banyak titik: jawabannya selalu ada di selubung.',
   ],
   pitfalls: [
-    { title: 'Titik segaris', body: '≤ 0 membuang titik di tengah sisi. Kalau soal meminta semua titik di tepi, pakai < 0, dan tangani terpisah saat semua titik segaris.' },
+    { title: 'Titik segaris', body: '≤ 0 membuang titik di tengah sisi. Jika soal meminta semua titik di tepi, gunakan < 0, dan tangani terpisah saat semua titik segaris.' },
     { title: 'Cross product meluap', body: 'Koordinat 10⁹ menghasilkan perkalian sampai sekitar 8·10¹⁸, nyaris batas long long. int pasti meluap.' },
     { title: 'Titik kembar', body: 'Titik yang sama menghasilkan cross product 0 di tempat yang tidak terduga. Buang duplikat setelah mengurutkan.' },
   ],

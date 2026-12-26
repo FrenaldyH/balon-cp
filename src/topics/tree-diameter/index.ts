@@ -18,8 +18,8 @@ const topic: Topic = {
     'Memilih pusat tree supaya simpul terjauhnya sedekat mungkin: titik tengah diameter.',
   ],
   pitfalls: [
-    { title: 'Bobot negatif', body: 'Dua pencarian hanya benar kalau semua bobot sisi tidak negatif. Dengan bobot negatif, pakai DP di tree: dua lengan terdalam dari tiap simpul.' },
-    { title: 'Graf biasa, bukan tree', body: 'Kalau ada siklus, cara ini bisa salah. Diameter graf umum butuh BFS dari semua simpul.' },
+    { title: 'Bobot negatif', body: 'Dua pencarian hanya benar jika semua bobot sisi tidak negatif. Dengan bobot negatif, gunakan DP di tree: dua lengan terdalam dari tiap simpul.' },
+    { title: 'Graf biasa, bukan tree', body: 'Jika ada siklus, cara ini bisa salah. Diameter graf umum butuh BFS dari semua simpul.' },
     { title: 'Menghitung simpul atau sisi', body: 'Jalur dengan k sisi punya k + 1 simpul. Periksa mana yang diminta.' },
   ],
   sources: [

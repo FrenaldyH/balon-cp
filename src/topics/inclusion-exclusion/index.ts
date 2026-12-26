@@ -19,8 +19,8 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Tanda untuk himpunan kosong', body: 'Untuk "tidak memenuhi satu pun", mulai dari seluruhnya (himpunan kosong, tanda +), lalu ukuran ganjil dikurangi. Tandanya terbalik dari kode di sini.' },
-    { title: 'Hasil kali, bukan KPK', body: 'Habis dibagi 4 dan 6 berarti habis dibagi 12, bukan 24. Hasil kali hanya benar kalau semuanya saling prima.' },
-    { title: 'Terlalu banyak syarat', body: 'Untuk k besar, kelompokkan himpunan yang nilainya sama. Kalau hanya ukurannya yang berpengaruh, cukup k + 1 suku dengan koefisien binomial.' },
+    { title: 'Hasil kali, bukan KPK', body: 'Habis dibagi 4 dan 6 berarti habis dibagi 12, bukan 24. Hasil kali hanya benar jika semuanya saling prima.' },
+    { title: 'Terlalu banyak syarat', body: 'Untuk k besar, kelompokkan himpunan yang nilainya sama. Jika hanya ukurannya yang berpengaruh, cukup k + 1 suku dengan koefisien binomial.' },
   ],
   sources: [
     { label: 'cp-algorithms: The Inclusion-Exclusion Principle', url: 'https://cp-algorithms.com/combinatorics/inclusion-exclusion.html' },

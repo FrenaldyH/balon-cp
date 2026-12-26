@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1197",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis kode di halaman ini, tapi siklusnya boleh ada di mana saja: mulai semua jarak dari 0.",
+    "note": "Persis kode di halaman ini, tetapi siklusnya boleh ada di mana saja: mulai semua jarak dari 0.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/1197"
@@ -26,7 +26,7 @@
     "url": "https://cses.fi/problemset/task/1673",
     "judge": "CSES",
     "level": 2,
-    "note": "Skor terbesar, jadi tandanya dibalik. Siklusnya hanya berpengaruh kalau bisa mencapai tujuan.",
+    "note": "Skor terbesar, jadi tandanya dibalik. Siklusnya hanya berpengaruh jika bisa mencapai tujuan.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/1673"
@@ -81,7 +81,7 @@
     "url": "https://tlx.toki.id/problems/apio-2013/C",
     "judge": "APIO",
     "level": 4,
-    "note": "Terbalik: kamu yang membuat data supaya program orang lain terlalu lambat.",
+    "note": "Terbalik: Anda yang membuat data supaya program orang lain terlalu lambat.",
     "via": {
       "label": "USACO Guide: Shortest Paths with Negative Edge Weights",
       "url": "https://usaco.guide/adv/sp-neg"

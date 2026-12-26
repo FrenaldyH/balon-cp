@@ -48,7 +48,7 @@ export function* reachable(n: number, edges: WeightedEdge[], start: number, limi
         `Sisi ${a}-${b} berbobot ${w}. Apa yang terjadi di pohon?`,
         joins ? `Simpul baru ≤${w} di atas dua kelompok` : 'Tidak ada, keduanya sudah sekelompok',
         [`Simpul baru ≤${w} di atas dua kelompok`, 'Tidak ada, keduanya sudah sekelompok', `${a} menjadi induk dari ${b}`],
-        joins ? `${a} dan ${b} masih di kelompok berbeda. Simpul baru mencatat bahwa keduanya baru terhubung kalau sisi seberat ${w} boleh dipakai.` : `${a} dan ${b} sudah terhubung lewat sisi yang tidak lebih berat.`,
+        joins ? `${a} dan ${b} masih di kelompok berbeda. Simpul baru mencatat bahwa keduanya baru terhubung jika sisi seberat ${w} boleh dipakai.` : `${a} dan ${b} sudah terhubung lewat sisi yang tidak lebih berat.`,
       ),
     }
     if (!joins) {

@@ -7,19 +7,19 @@ import { distinctByMo } from './steps.ts'
 const topic: Topic = {
   hook: 'Jawab semua query dengan satu jendela yang digeser, dalam urutan yang cerdik.',
   idea: [
-    'Kalau jawaban untuk rentang 2..6 sudah ada, jawaban untuk 3..7 tinggal dua langkah lagi: buang satu, tambah satu. Tapi kalau query berikutnya jauh, jendelanya berjalan terus bolak-balik.',
+    'Jika jawaban untuk rentang 2..6 sudah ada, jawaban untuk 3..7 tinggal dua langkah lagi: buang satu, tambah satu. Namun, jika query berikutnya jauh, jendelanya berjalan terus bolak-balik.',
     'Semua query sudah diketahui di awal, jadi urutannya boleh kita pilih. Seperti kurir yang mengelompokkan alamat per wilayah: kelompokkan query menurut blok ujung kirinya, dan di dalam satu blok urutkan menurut ujung kanan.',
     'Di dalam satu blok, ujung kanan hanya berjalan maju, dan ujung kiri tidak pernah pergi jauh.',
   ],
   cost: { time: 'O((n + q) · √n)', space: 'O(n + q)', why: 'Ujung kiri bergeser paling banyak sekitar √n per query. Ujung kanan menyusuri array paling banyak sekali per blok, dan ada √n blok.' },
   when: [
     'Banyak query rentang tanpa perubahan, dan semuanya boleh dibaca dulu.',
-    'Menambah atau membuang satu elemen di ujung mudah, tapi dua jawaban sulit digabung.',
+    'Menambah atau membuang satu elemen di ujung mudah, tetapi dua jawaban sulit digabung.',
     'Banyak nilai berbeda, nilai yang muncul tepat k kali, atau pasangan dengan XOR tertentu.',
   ],
   pitfalls: [
-    { title: 'Mengecilkan sebelum membesarkan', body: 'Kalau jendela dikecilkan dulu, l bisa melewati r dan hitungannya menjadi negatif. Lakukan dua perulangan yang menambah lebih dulu.' },
-    { title: 'Tambah dan buang harus O(1)', body: 'Keduanya dipanggil sekitar n√n kali. Memakai map di dalamnya sering membuat solusi melewati batas waktu. Kompres nilainya, lalu pakai array.' },
+    { title: 'Mengecilkan sebelum membesarkan', body: 'Jika jendela dikecilkan dulu, l bisa melewati r dan hitungannya menjadi negatif. Lakukan dua perulangan yang menambah lebih dulu.' },
+    { title: 'Tambah dan buang harus O(1)', body: 'Keduanya dipanggil sekitar n√n kali. Memakai map di dalamnya sering membuat solusi melewati batas waktu. Kompres nilainya, lalu gunakan array.' },
     { title: 'Jawaban tertukar', body: 'Query dikerjakan dalam urutan lain. Simpan jawabannya di nomor query yang asli.' },
   ],
   sources: [

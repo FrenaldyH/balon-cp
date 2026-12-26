@@ -30,7 +30,7 @@ export function* twoSat(n: number, clauses: number[][]): Generator<Step, boolean
       {
         kind: 'graph',
         directed: true,
-        label: 'Panah = "kalau ini, maka itu". Angka kecil = kelompok SCC',
+        label: 'Panah = "jika ini, maka itu". Angka kecil = kelompok SCC',
         nodes: ids.map((id) => ({ id, ...pos.get(id)!, text: label(id), sub: comp[id - 1]?.toString(), tone: hot.includes(id) ? 'active' : settled(id) })),
         edges: arrows.map(([from, to]) => ({ from, to, tone: hotEdges.some(([a, b]) => a === from && b === to) || (hot.includes(from) && hot.includes(to) && comp[from - 1] === comp[to - 1]) ? 'active' : undefined })),
       },
@@ -48,14 +48,14 @@ export function* twoSat(n: number, clauses: number[][]): Generator<Step, boolean
     const both: Edge[] = [[node(-x), node(y)], [node(-y), node(x)]]
     const text = (list: Edge[]) => list.map(([a, b]) => `${label(a)} → ${label(b)}`).join(' dan ')
     const fresh = x === y ? both.slice(0, 1) : both
-    const step = show('clause', `Syarat berikutnya: ${name(x)} atau ${name(y)}. Kalau yang satu gagal, yang lain wajib.`)
+    const step = show('clause', `Syarat berikutnya: ${name(x)} atau ${name(y)}. Jika yang satu gagal, yang lain wajib.`)
     yield {
       ...step,
       ask: ask(
         `Syarat "${name(x)} atau ${name(y)}". Panah mana yang mewakilinya?`,
         text(fresh),
         x === y ? [text([[node(x), node(-x)]])] : [text([[node(x), node(y)], [node(y), node(x)]]), text([[node(x), node(-y)], [node(y), node(-x)]])],
-        x === y ? `Artinya ${name(x)} harus benar: kalau ${name(-x)} pun, dipaksa menjadi ${name(x)}.` : `Yang memaksa adalah kegagalan: ${name(-x)} memaksa ${name(y)}, dan ${name(-y)} memaksa ${name(x)}.`,
+        x === y ? `Artinya ${name(x)} harus benar: jika ${name(-x)} pun, dipaksa menjadi ${name(x)}.` : `Yang memaksa adalah kegagalan: ${name(-x)} memaksa ${name(y)}, dan ${name(-y)} memaksa ${name(x)}.`,
       ),
     }
     for (const [a, b] of fresh) if (!arrows.some(([p, q]) => p === a && q === b)) arrows.push([a, b])

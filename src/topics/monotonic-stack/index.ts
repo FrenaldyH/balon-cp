@@ -7,17 +7,17 @@ import { previousSmaller } from './steps.ts'
 const topic: Topic = {
   hook: 'Temukan elemen lebih kecil terdekat untuk semua posisi, dalam satu kali jalan.',
   idea: [
-    'Bayangkan antrean orang yang melihat ke kiri. Kalau orang yang baru datang lebih pendek dari orang di depannya, orang di depan itu tidak akan pernah terlihat lagi sebagai "yang lebih pendek terdekat": pendatang baru lebih dekat dan lebih pendek.',
+    'Bayangkan antrean orang yang melihat ke kiri. Jika orang yang baru datang lebih pendek dari orang di depannya, orang di depan itu tidak akan pernah terlihat lagi sebagai "yang lebih pendek terdekat": pendatang baru lebih dekat dan lebih pendek.',
     'Jadi kita boleh melupakan elemen itu untuk selamanya. Yang tersisa di stack selalu urut naik, dan jawaban untuk elemen baru adalah puncaknya setelah semua yang ≥ dibuang.',
   ],
-  cost: { time: 'O(n)', space: 'O(n)', why: 'Ada while di dalam for, tapi tiap elemen masuk sekali dan keluar paling banyak sekali. Jumlah semua putaran while paling banyak n.' },
+  cost: { time: 'O(n)', space: 'O(n)', why: 'Ada while di dalam for, tetapi tiap elemen masuk sekali dan keluar paling banyak sekali. Jumlah semua putaran while paling banyak n.' },
   when: [
     'Soal meminta elemen lebih kecil atau lebih besar terdekat di kiri atau kanan.',
     'Histogram: persegi panjang terbesar, atau seberapa jauh sebuah batang bisa melebar.',
     'Menghitung subarray menurut nilai minimum atau maksimumnya.',
   ],
   pitfalls: [
-    { title: '≥ atau >', body: 'Dengan ≥, elemen yang sama ikut dibuang dan jawabannya benar-benar lebih kecil. Untuk menghitung subarray, pakai ≥ di satu sisi dan > di sisi lain, supaya subarray dengan nilai kembar tidak terhitung dua kali.' },
+    { title: '≥ atau >', body: 'Dengan ≥, elemen yang sama ikut dibuang dan jawabannya benar-benar lebih kecil. Untuk menghitung subarray, gunakan ≥ di satu sisi dan > di sisi lain, supaya subarray dengan nilai kembar tidak terhitung dua kali.' },
     { title: 'Menyimpan nilai, bukan indeks', body: 'Hampir semua soal butuh jarak atau lebar. Simpan indeks; nilainya selalu bisa dilihat lewat a[indeks].' },
     { title: 'Lupa sisa stack', body: 'Pada versi histogram, batang yang masih di stack di akhir belum dihitung. Tambahkan batang setinggi 0 di ujung array.' },
   ],

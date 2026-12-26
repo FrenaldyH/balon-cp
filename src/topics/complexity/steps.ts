@@ -50,7 +50,7 @@ export function* countLoops(a: number[]): Generator<Step, [number, number]> {
   yield {
     ...show('slow', `Selesai, jawabannya ${best}. Totalnya ${n} + ${n - 1} + … + 1 = n(n + 1)/2 = ${inner} putaran.`, true),
     ask: ask(
-      'Kalau n menjadi 10 kali lebih besar, kira-kira berapa kali lipat putarannya?',
+      'Jika n menjadi 10 kali lebih besar, kira-kira berapa kali lipat putarannya?',
       '100 kali',
       ['10 kali', '20 kali', '1.000 kali'],
       'Bagian terbesarnya n²/2. n menjadi 10 kali, jadi n² menjadi 100 kali. Angka 1/2 tidak mengubah perbandingan itu, karena itu ditulis O(n²).',

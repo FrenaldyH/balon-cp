@@ -59,7 +59,7 @@
     "url": "https://codeforces.com/contest/768/problem/E",
     "judge": "Codeforces",
     "level": 3,
-    "note": "Nim, tapi jumlah yang sama tidak boleh diambil dua kali dari satu tumpukan.",
+    "note": "Nim, tetapi jumlah yang sama tidak boleh diambil dua kali dari satu tumpukan.",
     "via": {
       "label": "USACO Guide: Game Theory",
       "url": "https://usaco.guide/adv/game-theory"

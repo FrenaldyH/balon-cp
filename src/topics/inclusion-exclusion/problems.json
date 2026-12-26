@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2185",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung, dengan n sampai 10¹⁸ dan sampai 20 bilangan prima.",
+    "note": "Sama dengan soal pada visualisasi, dengan n sampai 10¹⁸ dan sampai 20 bilangan prima.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/2185"

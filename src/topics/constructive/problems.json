@@ -4,7 +4,7 @@
     "url": "https://codeforces.com/contest/899/problem/C",
     "judge": "Codeforces",
     "level": 1,
-    "note": "Persis soal di panggung, tapi yang ganjil juga harus dijawab: buat selisihnya 1.",
+    "note": "Sama dengan soal pada visualisasi, tetapi yang ganjil juga harus dijawab: buat selisihnya 1.",
     "via": {
       "label": "Codeforces, tag \"constructive algorithms\"",
       "url": "https://codeforces.com/problemset?tags=constructive+algorithms"

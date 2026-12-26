@@ -99,7 +99,7 @@ export function* pollard(n: number): Generator<Step, number> {
     panels: prime ? [test(seen, tone)] : [test(seen, tone), rho(now, !!now && now.d > 1), numbers(now)],
   })
 
-  yield show('twos', `Apakah ${n} prima? Tulis ${n} − 1 = ${d} × 2^${twos}. Kalau ${n} prima, deret kuadrat dari 2^${d} harus berakhir di 1, dan tepat sebelum 1 pasti ada −1 (atau semuanya 1).`, 0)
+  yield show('twos', `Apakah ${n} prima? Tulis ${n} − 1 = ${d} × 2^${twos}. Jika ${n} prima, deret kuadrat dari 2^${d} harus berakhir di 1, dan tepat sebelum 1 pasti ada −1 (atau semuanya 1).`, 0)
   for (let i = 1; i <= list.length; i++) {
     const x = list[i - 1]
     const last = i === list.length
@@ -119,7 +119,7 @@ export function* pollard(n: number): Generator<Step, number> {
   }
   yield show('composite', `${n} pasti bukan prima, walau kita belum tahu satu pun faktornya. Sekarang Pollard rho mencarinya.`, list.length, 'discard')
 
-  yield show('rho', `${c > 1 ? `Dengan c = 1 semua faktor bertemu bersamaan, jadi pakai c = ${c}. ` : ''}Deret v² + ${c} modulo ${p} hanya punya ${p} nilai, jadi pasti berputar, bentuknya seperti huruf ρ. x dan y mulai dari 2.`, list.length, 'discard')
+  yield show('rho', `${c > 1 ? `Dengan c = 1 semua faktor bertemu bersamaan, jadi gunakan c = ${c}. ` : ''}Deret v² + ${c} modulo ${p} hanya punya ${p} nilai, jadi pasti berputar, bentuknya seperti huruf ρ. x dan y mulai dari 2.`, list.length, 'discard')
   let g = 1
   for (const now of walk(n, c)) {
     g = now.d

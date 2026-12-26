@@ -16,7 +16,7 @@
     "url": "https://www.codechef.com/problems/TULIPS",
     "judge": "CodeChef",
     "level": 2,
-    "note": "Persis pertanyaan di panggung, tapi bunganya habis dipetik dan tumbuh lagi.",
+    "note": "Sama dengan pertanyaan pada visualisasi, tetapi bunganya habis dipetik dan tumbuh lagi.",
     "via": {
       "label": "USACO Guide: Kruskal Reconstruction Tree",
       "url": "https://usaco.guide/plat/kruskal-tree"

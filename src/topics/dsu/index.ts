@@ -7,7 +7,7 @@ import { unionFind } from './steps.ts'
 const topic: Topic = {
   hook: 'Gabungkan kelompok dan tanya "apakah mereka sekelompok?", nyaris tanpa biaya.',
   idea: [
-    'Tiap kelompok punya satu wakil. Setiap anggota cukup tahu satu orang di atasnya; ikuti terus ke atas dan kamu sampai di wakilnya. Dua anggota sekelompok jika wakilnya sama.',
+    'Tiap kelompok punya satu wakil. Setiap anggota cukup tahu satu orang di atasnya; ikuti terus ke atas dan Anda sampai di wakilnya. Dua anggota sekelompok jika wakilnya sama.',
     'Dua kebiasaan menjaga pohonnya tetap pendek: tempelkan kelompok kecil ke kelompok besar, dan setiap kali mencari wakil, arahkan semua yang dilewati langsung ke sana.',
   ],
   cost: { time: 'Hampir O(1) per operasi', space: 'O(n)', why: 'Dengan kedua kebiasaan itu, rata-ratanya O(α(n)). α adalah invers fungsi Ackermann, yang nilainya tidak lebih dari 4 untuk n yang masuk akal.' },
@@ -19,7 +19,7 @@ const topic: Topic = {
   pitfalls: [
     { title: 'Menggabungkan bukan akarnya', body: 'parent[b] = a memindahkan b saja dan memutus kelompoknya. Selalu cari akar keduanya dulu.' },
     { title: 'Membaca parent[v] sebagai wakil', body: 'Setelah beberapa penggabungan, parent[v] bisa basi. Panggil find(v) setiap kali butuh wakilnya.' },
-    { title: 'Kompresi dan undo', body: 'Kalau penggabungan harus bisa dibatalkan, jangan pakai kompresi jalur. Cukup gabung menurut ukuran, dengan biaya O(log n).' },
+    { title: 'Kompresi dan undo', body: 'Jika penggabungan harus bisa dibatalkan, jangan gunakan kompresi jalur. Cukup gabung menurut ukuran, dengan biaya O(log n).' },
   ],
   sources: [
     { label: 'cp-algorithms: Disjoint Set Union', url: 'https://cp-algorithms.com/data_structures/disjoint_set_union.html' },

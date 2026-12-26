@@ -9,18 +9,18 @@ const topic: Topic = {
   hook: 'Dari banyak garis lurus, simpan hanya yang pernah menjadi paling rendah.',
   idea: [
     'Beberapa taksi punya tarif buka b dan ongkos m per km. Untuk jarak x, ongkosnya m·x + b: sebuah garis. Pertanyaannya: untuk jarak tertentu, taksi mana yang termurah?',
-    'Jarak dekat dimenangkan tarif buka yang murah walau per km-nya mahal, jarak jauh dimenangkan garis yang landai. Kalau hanya melihat garis terbawah di tiap jarak, bentuknya melengkung seperti mangkuk terbalik.',
+    'Jarak dekat dimenangkan tarif buka yang murah walau per km-nya mahal, jarak jauh dimenangkan garis yang landai. Jika hanya melihat garis terbawah di tiap jarak, bentuknya melengkung seperti mangkuk terbalik.',
     'Garis yang tidak pernah menyentuh bagian bawah itu bisa dibuang selamanya. Sisanya menang bergantian menurut kemiringan, jadi pemenang untuk satu x dicari dengan binary search.',
     'Banyak DP berbentuk seperti ini: dp[i] = min dari m(j)·x(i) + b(j). Tiap j adalah satu taksi, tiap i satu perjalanan.',
   ],
-  cost: { time: 'O(n log n), lalu O(log n) per pertanyaan', space: 'O(n)', why: 'Setelah diurutkan, tiap garis masuk sekali dan dibuang paling banyak sekali. Kalau garis dan pertanyaan sudah datang terurut, semuanya menjadi O(n).' },
+  cost: { time: 'O(n log n), lalu O(log n) per pertanyaan', space: 'O(n)', why: 'Setelah diurutkan, tiap garis masuk sekali dan dibuang paling banyak sekali. Jika garis dan pertanyaan sudah datang terurut, semuanya menjadi O(n).' },
   when: [
     'dp[i] = min atau max dari sesuatu yang memuat perkalian (bagian dari j) × (bagian dari i).',
     'Biaya kuadrat seperti (p[i] − p[j])²: uraikan, dan −2·p[j]·p[i] menjadi bagian m·x.',
-    'Garis datang dalam urutan acak atau pertanyaan bercampur dengan penambahan: pakai Li Chao tree, ada di bagian bawah kode.',
+    'Garis datang dalam urutan acak atau pertanyaan bercampur dengan penambahan: gunakan Li Chao tree, ada di bagian bawah kode.',
   ],
   pitfalls: [
-    { title: 'Perkalian meluap', body: 'Membandingkan dua titik potong mengalikan dua selisih besar. Pakai __int128, jangan membagi dengan double.' },
+    { title: 'Perkalian meluap', body: 'Membandingkan dua titik potong mengalikan dua selisih besar. Gunakan __int128, jangan membagi dengan double.' },
     { title: 'Kemiringan sama', body: 'Garis sejajar tidak punya titik potong. Simpan yang lebih rendah saja sebelum menghitung apa pun.' },
     { title: 'Arah terbalik', body: 'Untuk maksimum, atau kemiringan yang naik, tandanya berubah. Cara aman: kalikan m dan b dengan −1, cari minimum, lalu balik lagi hasilnya.' },
   ],

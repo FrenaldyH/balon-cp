@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1652",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis algoritma di panggung, dengan pohon sebagai angka 1.",
+    "note": "Penerapan langsung algoritma pada visualisasi, dengan pohon sebagai angka 1.",
     "via": {
       "label": "USACO Guide: More on Prefix Sums",
       "url": "https://usaco.guide/silver/more-prefix-sums"
@@ -49,7 +49,7 @@
     "url": "https://usaco.org/index.php?page=viewproblem2&cpid=416",
     "judge": "USACO Old Silver",
     "level": 3,
-    "note": "Daerahnya belah ketupat. Putar grid 45 derajat, atau pakai prefix sum miring.",
+    "note": "Daerahnya belah ketupat. Putar grid 45 derajat, atau gunakan prefix sum miring.",
     "via": {
       "label": "USACO Guide: More on Prefix Sums",
       "url": "https://usaco.guide/silver/more-prefix-sums"

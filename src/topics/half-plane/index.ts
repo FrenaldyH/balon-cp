@@ -9,7 +9,7 @@ const topic: Topic = {
   hook: 'Potong kertas berkali-kali dengan garis lurus. Bentuk apa yang tersisa?',
   idea: [
     'Tiap syarat seperti 2x + 3y ≤ 12 membelah bidang menjadi dua dan hanya menyimpan satu sisi. Daerah yang memenuhi semua syarat selalu cembung, seperti kertas yang dipotong lurus berulang kali.',
-    'Memotong satu per satu butuh O(n²). Lebih cepat kalau garisnya diurutkan menurut arah, karena tepi poligon cembung juga berputar satu arah. Jadi garis baru selalu menempel di ujung belakang.',
+    'Memotong satu per satu butuh O(n²). Lebih cepat jika garisnya diurutkan menurut arah, karena tepi poligon cembung juga berputar satu arah. Jadi garis baru selalu menempel di ujung belakang.',
     'Garis baru bisa memotong habis pojok terakhir. Artinya garis terakhir tidak lagi menjadi tepi: buang. Karena bentuknya melingkar, pojok paling depan juga bisa terpotong. Itulah sebabnya dipakai deque.',
   ],
   cost: { time: 'O(n log n)', space: 'O(n)', why: 'Pengurutannya yang paling mahal. Setelah itu tiap garis masuk deque sekali dan dibuang paling banyak sekali.' },
@@ -21,7 +21,7 @@ const topic: Topic = {
   pitfalls: [
     { title: 'Daerah tidak terbatas', body: 'Tanpa kotak pembatas, garis bersebelahan bisa berputar lebih dari 180 derajat dan titik temunya salah. Selalu tambahkan empat sisi kotak besar.' },
     { title: 'Garis sejajar', body: 'Searah: simpan yang lebih ketat. Berlawanan dan bertemu di deque: hasilnya kosong. Keduanya harus diperiksa sebelum menghitung titik temu.' },
-    { title: 'Luas nol', body: 'Kode ini menganggap daerah berupa titik atau ruas sebagai kosong. Kalau soal menerimanya, ubah ≤ EPS menjadi < −EPS di fungsi out.' },
+    { title: 'Luas nol', body: 'Kode ini menganggap daerah berupa titik atau ruas sebagai kosong. Jika soal menerimanya, ubah ≤ EPS menjadi < −EPS di fungsi out.' },
   ],
   sources: [
     { label: 'cp-algorithms: Half-plane intersection', url: 'https://cp-algorithms.com/geometry/halfplane-intersection.html' },
@@ -47,6 +47,6 @@ const topic: Topic = {
     if (bad >= 0) throw new Error(`Garis, baris ${bad + 1}: kedua titiknya sama, jadi tidak ada arahnya.`)
     return toPlay(commonArea(lines), String)
   },
-  quiz: 'Berapa pojok daerah yang ada di kiri semua garis dan di dalam kotak 0 sampai 20? Tulis 0 kalau kosong.',
+  quiz: 'Berapa pojok daerah yang ada di kiri semua garis dan di dalam kotak 0 sampai 20? Tulis 0 jika kosong.',
 }
 export default topic

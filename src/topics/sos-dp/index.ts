@@ -18,7 +18,7 @@ const topic: Topic = {
     'Arah sebaliknya, yaitu semua himpunan yang memuat mask: balik syaratnya menjadi "bit b tidak ada".',
   ],
   pitfalls: [
-    { title: 'Urutan perulangan', body: 'Bit di luar, mask di dalam. Kalau dibalik, sebagian himpunan bagian dihitung lebih dari sekali.' },
+    { title: 'Urutan perulangan', body: 'Bit di luar, mask di dalam. Jika dibalik, sebagian himpunan bagian dihitung lebih dari sekali.' },
     { title: 'Membatalkan jumlah', body: 'Untuk kembali ke nilai awal, jalankan perulangan yang sama dengan pengurangan. Itu inklusi-eksklusi dalam bentuk lain.' },
     { title: 'Memori', body: 'Versi satu array seperti di kode cukup. Tabel dengan satu kolom per bit hanya untuk dilihat di sini.' },
   ],
@@ -29,7 +29,7 @@ const topic: Topic = {
   code,
   fields: [
     { name: 'f', label: 'Nilai awal', hint: 'Tepat 4 atau 8 bilangan 0 sampai 99, untuk mask 0, 1, 2, dan seterusnya.' },
-    { name: 'q', label: 'Mask yang ditanya', hint: 'Bilangan 0 sampai 7 (atau sampai 3 kalau nilainya hanya 4).' },
+    { name: 'q', label: 'Mask yang ditanya', hint: 'Bilangan 0 sampai 7 (atau sampai 3 jika nilainya hanya 4).' },
   ],
   sample: { f: '3 1 4 1 5 9 2 6', q: '6' },
   random: () => ({ f: Array.from({ length: 8 }, () => rand(0, 9)).join(' '), q: String([3, 5, 6, 7][rand(0, 3)]) }),

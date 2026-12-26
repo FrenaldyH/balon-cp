@@ -36,7 +36,7 @@ export function* bellmanFord(n: number, edges: WeightedEdge[]): Generator<Step, 
   /** The first edge in the list that makes something shorter now. */
   const useful = () => edges.find(([a, b, w]) => d.has(a) && d.get(a)! + w < (d.get(b) ?? Infinity))
 
-  yield show('init', 'Jarak ke simpul 1 adalah 0, yang lain belum diketahui. Dijkstra tidak bisa dipakai kalau ada bobot negatif, karena jalan yang mahal di depan bisa menjadi murah di belakang.')
+  yield show('init', 'Jarak ke simpul 1 adalah 0, yang lain belum diketahui. Dijkstra tidak bisa dipakai jika ada bobot negatif, karena jalan yang mahal di depan bisa menjadi murah di belakang.')
   for (let round = 1; round <= n; round++) {
     const next = useful()
     const text = `Babak ${round}: periksa semua sisi menurut urutan di daftar.`

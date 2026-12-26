@@ -83,7 +83,7 @@
     "url": "https://codeforces.com/contest/1307/problem/G",
     "judge": "Codeforces",
     "level": 4,
-    "note": "Banyak pertanyaan, tapi jaringannya sama. Pakai harga tiap jalur yang ditemukan.",
+    "note": "Banyak pertanyaan, tetapi jaringannya sama. Gunakan harga tiap jalur yang ditemukan.",
     "via": {
       "label": "USACO Guide: Minimum Cost Flow",
       "url": "https://usaco.guide/adv/min-cost-flow"

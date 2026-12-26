@@ -35,7 +35,7 @@ export function* lowLink(n: number, edges: Edge[]): Generator<Step, { bridges: E
             return { from: e[0], to: e[1], tone: bridge ? (over ? 'active' : 'discard') : over ? undefined : other && same(at, other, e) ? 'active' : tree ? 'done' : undefined }
           }),
         },
-        { kind: 'array', label: 'Titik rawan yang sudah ketemu', slots: n, cells: [...cuts].map((v) => ({ id: v, text: v, tone: 'active' })) },
+        { kind: 'array', label: 'Titik rawan yang sudah ditemukan', slots: n, cells: [...cuts].map((v) => ({ id: v, text: v, tone: 'active' })) },
       ],
     }
   }

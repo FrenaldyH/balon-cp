@@ -39,7 +39,7 @@ export function* combine(a: number, b: number): Generator<Step, [number, number,
         `Bitnya ${p} dan ${q}. Apa hasil AND, OR, XOR?`,
         triple(p, q),
         [triple(1, 1), triple(1, 0), triple(0, 0), '1, 0, 1'],
-        'AND bernilai 1 kalau keduanya 1. OR bernilai 1 kalau paling sedikit satu yang 1. XOR bernilai 1 kalau keduanya berbeda.',
+        'AND bernilai 1 jika keduanya 1. OR bernilai 1 jika paling sedikit satu yang 1. XOR bernilai 1 jika keduanya berbeda.',
       ),
     }
     done.push(i)

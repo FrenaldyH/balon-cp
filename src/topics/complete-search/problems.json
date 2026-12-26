@@ -4,7 +4,7 @@
     "url": "https://codeforces.com/gym/102951/problem/A",
     "judge": "CF",
     "level": 1,
-    "note": "Persis algoritma di panggung.",
+    "note": "Penerapan langsung algoritma pada visualisasi.",
     "via": {
       "label": "USACO Guide: Basic Complete Search",
       "url": "https://usaco.guide/bronze/intro-complete"
@@ -26,7 +26,7 @@
     "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1060",
     "judge": "USACO Bronze",
     "level": 2,
-    "note": "Coba semua subarray, lalu cek apakah ada bunga yang sama dengan rata-ratanya.",
+    "note": "Coba semua subarray, lalu periksa apakah ada bunga yang sama dengan rata-ratanya.",
     "via": {
       "label": "USACO Guide: Basic Complete Search",
       "url": "https://usaco.guide/bronze/intro-complete"

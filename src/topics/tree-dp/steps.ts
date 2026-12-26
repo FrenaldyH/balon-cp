@@ -38,7 +38,7 @@ export function* bestParty(parents: number[], w: number[]): Generator<Step, numb
       return
     }
     yield {
-      ...show('take', `Kalau ${w[u - 1]} diambil, semua anaknya harus dilewati: jumlahkan angka kanan mereka.`, tone),
+      ...show('take', `Jika ${w[u - 1]} diambil, semua anaknya harus dilewati: jumlahkan angka kanan mereka.`, tone),
       ask: ask(
         `Simpul bernilai ${w[u - 1]} diambil. Berapa total terbaik di subtree-nya?`,
         withU,

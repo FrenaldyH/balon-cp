@@ -7,7 +7,7 @@ import { rectangleSum } from './steps.ts'
 const topic: Topic = {
   hook: 'Jumlah persegi panjang di grid yang isinya terus berubah.',
   idea: [
-    'Prefix sum 2D menjawab jumlah persegi panjang dalam O(1), tapi satu perubahan memaksa hampir seluruh tabel dihitung ulang. Fenwick tree menyelesaikan masalah yang sama untuk satu dimensi.',
+    'Prefix sum 2D menjawab jumlah persegi panjang dalam O(1), tetapi satu perubahan memaksa hampir seluruh tabel dihitung ulang. Fenwick tree menyelesaikan masalah yang sama untuk satu dimensi.',
     'Untuk dua dimensi, pasang Fenwick tree di dalam Fenwick tree: baris memilih baris mana saja yang disentuh, lalu di tiap baris itu kolomnya bekerja seperti biasa. Kodenya hanya bertambah satu perulangan.',
     'Kotak t[i][j] menutup blok yang berakhir di (i, j), setinggi bit terkecil dari i dan selebar bit terkecil dari j. Persegi panjang bebas didapat dari empat jumlah yang mulai di pojok, sama seperti prefix sum 2D.',
   ],
@@ -18,9 +18,9 @@ const topic: Topic = {
     'DP yang mencari nilai terbaik dari semua keadaan dengan dua ukuran yang lebih kecil.',
   ],
   pitfalls: [
-    { title: 'Grid terlalu besar', body: 'Koordinat sampai 10⁵ di kedua arah berarti 10¹⁰ kotak. Kalau query boleh dibaca dulu, sapu satu dimensi dan pakai Fenwick biasa untuk yang lain.' },
+    { title: 'Grid terlalu besar', body: 'Koordinat sampai 10⁵ di kedua arah berarti 10¹⁰ kotak. Jika query boleh dibaca dulu, sapu satu dimensi dan gunakan Fenwick biasa untuk yang lain.' },
     { title: 'Indeks 0', body: 'Bit terkecil dari 0 adalah 0, jadi perulangan naik dari 0 tidak pernah selesai. Mulai dari 1 di kedua arah.' },
-    { title: 'Set, bukan add', body: 'Kalau soal meminta mengganti nilai, simpan nilai lamanya dan tambahkan selisihnya.' },
+    { title: 'Set, bukan add', body: 'Jika soal meminta mengganti nilai, simpan nilai lamanya dan tambahkan selisihnya.' },
   ],
   sources: [
     { label: 'cp-algorithms: Fenwick Tree, 2D', url: 'https://cp-algorithms.com/data_structures/fenwick.html' },

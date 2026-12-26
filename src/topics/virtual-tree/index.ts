@@ -6,13 +6,13 @@ import code from './code.cpp?raw'
 import { virtualTree } from './steps.ts'
 
 const topic: Topic = {
-  hook: 'Kalau hanya sedikit simpul yang ditanya, kecilkan dulu tree-nya.',
+  hook: 'Jika hanya sedikit simpul yang ditanya, kecilkan dulu tree-nya.',
   idea: [
-    'Tree-nya besar, tapi tiap pertanyaan hanya menyebut beberapa simpul. Menjalankan DP di seluruh tree untuk tiap pertanyaan terlalu lambat.',
-    'Bayangkan peta kereta. Kalau hanya peduli lima kota, cukup gambar kelimanya dan stasiun tempat jalurnya bercabang. Stasiun lain di tengah jalur lurus tidak perlu digambar.',
+    'Tree-nya besar, tetapi tiap pertanyaan hanya menyebut beberapa simpul. Menjalankan DP di seluruh tree untuk tiap pertanyaan terlalu lambat.',
+    'Bayangkan peta kereta. Jika hanya peduli lima kota, cukup gambar kelimanya dan stasiun tempat jalurnya bercabang. Stasiun lain di tengah jalur lurus tidak perlu digambar.',
     'Tempat bercabang itu selalu LCA dari dua simpul terpilih. Tidak perlu mencoba semua pasangan: urutkan menurut urutan DFS, dan LCA tetangga yang bersebelahan sudah mencakup semuanya. Jadi untuk k simpul, hasilnya paling banyak 2k − 1 simpul.',
   ],
-  cost: { time: 'O(n log n) sekali, lalu O(k log n) per pertanyaan', space: 'O(n log n)', why: 'Untuk k simpul terpilih kita mengurutkan paling banyak 2k simpul dan menghitung sekitar 3k LCA. Jadi kalau total k kecil, seluruh soal cepat walau pertanyaannya banyak.' },
+  cost: { time: 'O(n log n) sekali, lalu O(k log n) per pertanyaan', space: 'O(n log n)', why: 'Untuk k simpul terpilih kita mengurutkan paling banyak 2k simpul dan menghitung sekitar 3k LCA. Jadi jika total k kecil, seluruh soal cepat walau pertanyaannya banyak.' },
   when: [
     'Banyak pertanyaan, dan jumlah semua simpul yang disebut dibatasi, misalnya total 2·10⁵.',
     'Simpul dikelompokkan menurut warna, dan tiap warna butuh DP sendiri di tree.',

@@ -7,9 +7,9 @@ import { crt, type Rule } from './steps.ts'
 const topic: Topic = {
   hook: 'Satu bilangan dari beberapa sisa pembagian.',
   idea: [
-    'Sebuah bilangan bersisa 2 kalau dibagi 3, dan bersisa 3 kalau dibagi 5. Bilangan berapa? Yang terkecil 8, lalu 23, 38, dan seterusnya, berjarak 15.',
-    'Seperti dua lampu yang berkedip dengan periode berbeda: kapan keduanya menyala bersamaan? Sekali ketemu, kejadian itu berulang setiap KPK dari kedua periodenya.',
-    'Dua syarat selalu bisa digabung menjadi satu syarat dengan modulus KPK, kecuali kalau bentrok. Gabungkan satu per satu sampai habis. Banyaknya lompatan tidak perlu dicari satu-satu: ada rumusnya dengan invers modular.',
+    'Sebuah bilangan bersisa 2 jika dibagi 3, dan bersisa 3 jika dibagi 5. Bilangan berapa? Yang terkecil 8, lalu 23, 38, dan seterusnya, berjarak 15.',
+    'Seperti dua lampu yang berkedip dengan periode berbeda: kapan keduanya menyala bersamaan? Sekali ditemukan, kejadian itu berulang setiap KPK dari kedua periodenya.',
+    'Dua syarat selalu bisa digabung menjadi satu syarat dengan modulus KPK, kecuali jika bentrok. Gabungkan satu per satu sampai habis. Banyaknya lompatan tidak perlu dicari satu-satu: ada rumusnya dengan invers modular.',
   ],
   cost: { time: 'O(log m) per gabungan', space: 'O(1)', why: 'Yang dihitung hanya satu FPB dan satu invers modular dengan extended Euclid.' },
   when: [
@@ -19,7 +19,7 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Modulus tidak saling prima', body: 'Bisa tidak ada jawaban. Periksa apakah selisih sisanya habis dibagi FPB kedua modulus.' },
-    { title: 'KPK meluap', body: 'KPK dari sedikit saja modulus bisa melewati 10¹⁸. Kalau soal hanya meminta "ada atau tidak", periksa tiap pasangan syarat saja.' },
+    { title: 'KPK meluap', body: 'KPK dari sedikit saja modulus bisa melewati 10¹⁸. Jika soal hanya meminta "ada atau tidak", periksa tiap pasangan syarat saja.' },
     { title: 'Perkalian di tengah', body: 'Untuk modulus sampai 10¹⁸, hasil kali sebelum diambil sisanya butuh __int128.' },
   ],
   sources: [{ label: 'cp-algorithms: Chinese remainder theorem', url: 'https://cp-algorithms.com/algebra/chinese-remainder-theorem.html' }],
@@ -39,6 +39,6 @@ const topic: Topic = {
     }
     return toPlay(crt(rules), String)
   },
-  quiz: 'Berapa bilangan terkecil, mulai dari 0, yang memenuhi semua syarat? Tulis -1 kalau tidak ada.',
+  quiz: 'Berapa bilangan terkecil, mulai dari 0, yang memenuhi semua syarat? Tulis -1 jika tidak ada.',
 }
 export default topic

@@ -45,7 +45,7 @@ export function* findCycles(go: number[]): Generator<Step, number> {
       `Panah ${u} menuju ${v}. Apa artinya?`,
       again ? loop : old.has(v) ? joined : fresh,
       [fresh, loop, joined],
-      again ? `${v} sudah ada di perjalanan ini, jadi kita berputar.` : old.has(v) ? `${v} sudah diselesaikan perjalanan sebelumnya. Siklusnya, kalau ada, sudah ditandai.` : `${v} belum pernah dikunjungi.`,
+      again ? `${v} sudah ada di perjalanan ini, jadi kita berputar.` : old.has(v) ? `${v} sudah diselesaikan perjalanan sebelumnya. Siklusnya, jika ada, sudah ditandai.` : `${v} belum pernah dikunjungi.`,
     )
   }
 

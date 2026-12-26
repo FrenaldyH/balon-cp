@@ -15,7 +15,7 @@
     "url": "https://www.luogu.com.cn/problem/P3834",
     "judge": "Luogu P3834",
     "level": 1,
-    "note": "Angka terkecil ke-k di rentang. Kompres nilainya, lalu pakai kth.",
+    "note": "Angka terkecil ke-k di rentang. Kompres nilainya, lalu gunakan kth.",
     "via": {
       "label": "Luogu: naskah soal",
       "url": "https://www.luogu.com.cn/problem/P3834"

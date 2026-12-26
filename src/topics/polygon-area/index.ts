@@ -8,7 +8,7 @@ const topic: Topic = {
   hook: 'Jumlahkan segitiga yang boleh bernilai negatif, dan kelebihannya menghapus dirinya sendiri.',
   idea: [
     'Luas segitiga mudah: setengah dari cross product. Poligon apa pun bisa dibentangkan menjadi kipas segitiga dari satu titik sudut.',
-    'Kalau poligonnya melekuk, sebagian segitiga keluar dari bentuknya. Tidak masalah. Segitiga yang berbelok ke kiri bernilai positif dan yang ke kanan negatif, jadi daerah yang kelebihan ditambah sekali dan dikurangi sekali.',
+    'Jika poligonnya melekuk, sebagian segitiga keluar dari bentuknya. Tidak masalah. Segitiga yang berbelok ke kiri bernilai positif dan yang ke kanan negatif, jadi daerah yang kelebihan ditambah sekali dan dikurangi sekali.',
     'Teorema Pick menghubungkan luas dengan titik berkoordinat bulat: luas = dalam + tepi/2 − 1. Titik di tepi mudah dihitung dengan FPB, jadi banyak titik di dalam langsung didapat tanpa mencarinya satu per satu.',
   ],
   cost: { time: 'O(n), ditambah O(log C) per sisi untuk FPB', space: 'O(1)', why: 'Satu cross product per segitiga dan satu FPB per sisi, dengan C besar koordinatnya.' },

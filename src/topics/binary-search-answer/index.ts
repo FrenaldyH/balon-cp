@@ -5,21 +5,21 @@ import code from './code.cpp?raw'
 import { smallestLimit } from './steps.ts'
 
 const topic: Topic = {
-  hook: 'Tebak jawabannya, lalu cek apakah cukup.',
+  hook: 'Pilih satu calon jawaban, lalu periksa apakah cukup.',
   idea: [
-    'Mencari nilai terbaik secara langsung sering sulit, tapi memeriksa satu tebakan sering mudah. "Kalau tiap bagian boleh berjumlah paling banyak 20, apakah 3 bagian cukup?" bisa dijawab dengan sekali jalan.',
+    'Mencari nilai terbaik secara langsung sering sulit, tetapi memeriksa satu tebakan sering mudah. "Jika tiap bagian boleh berjumlah paling banyak 20, apakah 3 bagian cukup?" bisa dijawab dengan sekali jalan.',
     'Kuncinya jawaban ya dan tidak itu teratur: setelah satu batas cukup, semua batas yang lebih besar juga cukup. Deretnya tidak, tidak, tidak, ya, ya. Tinggal mencari ya yang pertama dengan binary search.',
   ],
   cost: { time: 'O(n log S)', space: 'O(1)', why: 'S adalah lebar rentang jawaban. Tiap tebakan diperiksa O(n), dan rentangnya terbagi dua tiap kali. Untuk S sebesar 10¹⁸ pun hanya sekitar 60 tebakan.' },
   when: [
     'Kalimatnya "minimalkan nilai maksimum" atau "maksimalkan nilai minimum".',
     'Bertanya "berapa waktu paling singkat sampai ...", dan lebih banyak waktu tidak pernah merugikan.',
-    'Diberi jawabannya, kamu bisa mengecek kebenarannya dengan cepat.',
+    'Diberi jawabannya, Anda bisa memeriksa kebenarannya dengan cepat.',
   ],
   pitfalls: [
-    { title: 'Tidak monoton', body: 'Sebelum menulis kode, pastikan: kalau x cukup, apakah x + 1 pasti cukup? Kalau tidak, cara ini memberi jawaban acak.' },
+    { title: 'Tidak monoton', body: 'Sebelum menulis kode, pastikan: jika x cukup, apakah x + 1 pasti cukup? Jika tidak, cara ini memberi jawaban acak.' },
     { title: 'Batas awal salah', body: 'lo harus tidak lebih besar dari jawaban, dan hi harus pasti cukup. Di soal ini lo tidak boleh di bawah elemen terbesar, karena elemen itu tidak muat di bagian mana pun.' },
-    { title: 'Loop tak berhenti', body: 'Pasangannya hi = mid dengan lo = mid + 1, dan mid dibulatkan ke bawah. Kalau memakai lo = mid, mid harus dibulatkan ke atas.' },
+    { title: 'Loop tak berhenti', body: 'Pasangannya hi = mid dengan lo = mid + 1, dan mid dibulatkan ke bawah. Jika memakai lo = mid, mid harus dibulatkan ke atas.' },
   ],
   sources: [
     { label: 'USACO Guide: Binary Search', url: 'https://usaco.guide/silver/binary-search' },

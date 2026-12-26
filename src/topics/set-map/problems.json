@@ -26,7 +26,7 @@
     "url": "https://cses.fi/problemset/task/1640",
     "judge": "CSES",
     "level": 2,
-    "note": "Persis algoritma di panggung, tapi cetak kedua indeksnya.",
+    "note": "Penerapan langsung algoritma pada visualisasi, tetapi cetak kedua indeksnya.",
     "via": {
       "label": "USACO Guide: Introduction to Sets & Maps",
       "url": "https://usaco.guide/bronze/intro-sets"
@@ -48,7 +48,7 @@
     "url": "https://codeforces.com/contest/831/problem/C",
     "judge": "Codeforces",
     "level": 3,
-    "note": "Coba nilai awal yang mungkin, lalu cek semua angka yang diingat dengan set.",
+    "note": "Coba nilai awal yang mungkin, lalu periksa semua angka yang diingat dengan set.",
     "via": {
       "label": "USACO Guide: Introduction to Sets & Maps",
       "url": "https://usaco.guide/bronze/intro-sets"

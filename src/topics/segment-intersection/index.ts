@@ -13,13 +13,13 @@ function segment([x1, y1, x2, y2]: number[], name: string): Segment {
 }
 
 const topic: Topic = {
-  hook: 'Dua ruas bersilangan kalau masing-masing memisahkan ujung yang lain.',
+  hook: 'Dua ruas bersilangan jika masing-masing memisahkan ujung yang lain.',
   idea: [
     'Cara sekolah: cari persamaan kedua garis, hitung titik potong, lalu periksa apakah ada di dalam kedua ruas. Banyak pembagian, dan garis tegak lurus sumbu membuatnya gagal.',
-    'Lihat dari sisi lain. Pagar AB memisahkan C dan D kalau satu ada di kiri dan satu di kanan. Itu saja belum cukup, karena pagarnya mungkin terlalu pendek. Jadi periksa juga sebaliknya: CD harus memisahkan A dan B.',
+    'Lihat dari sisi lain. Pagar AB memisahkan C dan D jika satu ada di kiri dan satu di kanan. Itu saja belum cukup, karena pagarnya mungkin terlalu pendek. Jadi periksa juga sebaliknya: CD harus memisahkan A dan B.',
     'Keempat jawaban kiri atau kanan itu masing-masing satu cross product. Tidak ada pembagian, jadi hasilnya persis.',
   ],
-  cost: { time: 'O(1) per pasangan', space: 'O(1)', why: 'Empat cross product dan beberapa perbandingan. Memeriksa semua pasangan dari n ruas tetap O(n²); untuk n besar pakai sweep line.' },
+  cost: { time: 'O(1) per pasangan', space: 'O(1)', why: 'Empat cross product dan beberapa perbandingan. Memeriksa semua pasangan dari n ruas tetap O(n²); untuk n besar gunakan sweep line.' },
   when: [
     'Apakah jalan, kabel, atau dinding saling memotong.',
     'Memeriksa apakah garis pandang terhalang sisi poligon.',
@@ -27,7 +27,7 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Semua titik segaris', body: 'Keempat tandanya nol, jadi syarat biasa selalu benar walau ruasnya berjauhan. Bandingkan rentangnya secara terpisah.' },
-    { title: 'Menempel di ujung', body: 'Baca soalnya: apakah bersentuhan di ujung dihitung? Kalau tidak, ganti ≤ 0 menjadi < 0.' },
+    { title: 'Menempel di ujung', body: 'Baca soalnya: apakah bersentuhan di ujung dihitung? Jika tidak, ganti ≤ 0 menjadi < 0.' },
     { title: 'Mengalikan cross product', body: 'Hasil kali dua cross product besar meluap. Ambil tandanya dulu, baru kalikan.' },
   ],
   sources: [

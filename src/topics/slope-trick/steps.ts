@@ -27,7 +27,7 @@ export function* slopeTrick(a: number[]): Generator<Step, number> {
     const tone = (p: number): Tone | undefined => (p === rise ? 'active' : p === x ? 'candidate' : undefined)
     return {
       kind: 'plane',
-      label: 'Ongkos tambahan (ke atas) kalau angka terakhir paling besar y (ke kanan)',
+      label: 'Ongkos tambahan (ke atas) jika angka terakhir paling besar y (ke kanan)',
       top: TOP,
       points: [...new Set(bends)].filter((p) => f(p) <= TOP).map((p) => ({ id: `b${p}`, x: p, y: f(p), text: bends.filter((q) => q === p).length > 1 ? `×${bends.filter((q) => q === p).length}` : undefined, tone: tone(p) })),
       lines,
@@ -53,7 +53,7 @@ export function* slopeTrick(a: number[]): Generator<Step, number> {
     ],
   })
 
-  yield show('add', 'Tanya: berapa ongkos termurah kalau angka terakhir tidak lebih dari y? Jawabannya sebuah kurva, dan sekarang masih datar di 0.')
+  yield show('add', 'Tanya: berapa ongkos termurah jika angka terakhir tidak lebih dari y? Jawabannya sebuah kurva, dan sekarang masih datar di 0.')
   for (const [i, x] of a.entries()) {
     bends = [...bends, x, x].sort((p, q) => q - p)
     const extra = bends[0] - x
@@ -72,6 +72,6 @@ export function* slopeTrick(a: number[]): Generator<Step, number> {
     yield show('cut', `${extra ? `Ongkos naik ${extra} menjadi ${cost}` : `Ongkos tetap ${cost}`}. Bagian yang naik dibuang: angka berikutnya selalu boleh lebih besar.`, i)
   }
   for (let i = a.length - 2; i >= 0; i--) best[i] = Math.min(best[i], best[i + 1])
-  yield show('back', `Total ongkos ${cost}. Hasilnya dibaca dari belakang: tiap angka memakai titik tekuk terbesarnya, tapi tidak lebih dari angka sesudahnya.`, -1, null, true)
+  yield show('back', `Total ongkos ${cost}. Hasilnya dibaca dari belakang: tiap angka memakai titik tekuk terbesarnya, tetapi tidak lebih dari angka sesudahnya.`, -1, null, true)
   return cost
 }

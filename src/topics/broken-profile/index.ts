@@ -7,11 +7,11 @@ import { countTilings } from './steps.ts'
 const topic: Topic = {
   hook: 'Mengisi papan sel demi sel, dan hanya mengingat garis depannya.',
   idea: [
-    'Berapa cara menutup papan dengan domino? Kalau diisi berurutan dari kiri atas, bagian yang sudah penuh tidak penting lagi. Yang penting hanya garis depannya: sel mana yang sudah terlanjur tertutup domino sebelumnya.',
+    'Berapa cara menutup papan dengan domino? Jika diisi berurutan dari kiri atas, bagian yang sudah penuh tidak penting lagi. Yang penting hanya garis depannya: sel mana yang sudah terlanjur tertutup domino sebelumnya.',
     'Domino hanya menjangkau satu sel ke kanan atau ke bawah, jadi garis depan itu tepat m sel. Tiap sel tertutup atau belum, jadi cukup satu bitmask berisi m bit.',
     'Garisnya patah di tengah baris, seperti salju di jalan yang baru dibersihkan separuh. Dari situ namanya: broken profile. Karena maju satu sel saja, tiap keadaan hanya punya dua pilihan.',
   ],
-  cost: { time: 'O(n · m · 2^m)', space: 'O(2^m)', why: 'Ada n × m sel, dan di tiap sel ada 2^m keadaan dengan paling banyak dua pilihan. Kalau satu baris diproses sekaligus, tiap keadaan harus mencoba banyak susunan.' },
+  cost: { time: 'O(n · m · 2^m)', space: 'O(2^m)', why: 'Ada n × m sel, dan di tiap sel ada 2^m keadaan dengan paling banyak dua pilihan. Jika satu baris diproses sekaligus, tiap keadaan harus mencoba banyak susunan.' },
   when: [
     'Papan dengan satu sisi pendek, sampai sekitar 10 sampai 15, dan sisi lain boleh panjang.',
     'Aturan hanya melibatkan sel yang bertetangga: menutup dengan ubin, menaruh benda yang tidak boleh bersebelahan.',

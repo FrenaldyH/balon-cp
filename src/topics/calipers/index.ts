@@ -19,8 +19,8 @@ const topic: Topic = {
     'Jarak terdekat antara dua poligon cembung yang terpisah.',
   ],
   pitfalls: [
-    { title: 'Selubung terlalu kecil', body: 'Kalau semua titik segaris atau sama, selubungnya hanya 1 atau 2 titik dan loop-nya tidak berhenti dengan benar. Tangani lebih dulu.' },
-    { title: 'Tiga sudut segaris', body: 'Selubung harus membuang titik di tengah sisi. Kalau tidak, luasnya bisa sama berturut-turut dan penunjuk berhenti terlalu awal.' },
+    { title: 'Selubung terlalu kecil', body: 'Jika semua titik segaris atau sama, selubungnya hanya 1 atau 2 titik dan loop-nya tidak berhenti dengan benar. Tangani lebih dulu.' },
+    { title: 'Tiga sudut segaris', body: 'Selubung harus membuang titik di tengah sisi. Jika tidak, luasnya bisa sama berturut-turut dan penunjuk berhenti terlalu awal.' },
     { title: 'Membandingkan jarak, bukan luas', body: 'Jarak dari satu sudut ke sudut-sudut lain bisa naik, turun, lalu naik lagi. Yang pasti naik lalu turun adalah jarak ke sebuah sisi.' },
   ],
   sources: [

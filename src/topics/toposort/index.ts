@@ -10,7 +10,7 @@ const topic: Topic = {
   idea: [
     'Panah u → v berarti u harus selesai sebelum v, seperti mata kuliah dan prasyaratnya. Kita mencari urutan yang tidak melanggar satu panah pun.',
     'Simpul tanpa panah masuk tidak menunggu siapa pun, jadi aman dikerjakan sekarang. Setelah selesai, hapus panah yang keluar darinya. Mungkin ada simpul lain yang sekarang bebas.',
-    'Kalau suatu saat tidak ada simpul yang bebas padahal masih ada sisa, sisanya saling menunggu: ada siklus, dan urutan apa pun mustahil.',
+    'Jika suatu saat tidak ada simpul yang bebas padahal masih ada sisa, sisanya saling menunggu: ada siklus, dan urutan apa pun mustahil.',
   ],
   cost: { time: 'O(n + m)', space: 'O(n)', why: 'Tiap simpul masuk queue sekali, dan tiap sisi mengurangi hitungan sekali.' },
   when: [
@@ -19,8 +19,8 @@ const topic: Topic = {
     'Memeriksa apakah graf berarah punya siklus.',
   ],
   pitfalls: [
-    { title: 'Urutannya tidak tunggal', body: 'Biasanya ada banyak jawaban. Kalau diminta yang terkecil secara leksikografis, ganti queue dengan priority_queue yang mengambil nomor terkecil.' },
-    { title: 'Lupa memeriksa siklus', body: 'Kalau panjang urutannya kurang dari n, graf punya siklus. Tanpa pemeriksaan ini, jawabannya diam-diam tidak lengkap.' },
+    { title: 'Urutannya tidak tunggal', body: 'Biasanya ada banyak jawaban. Jika diminta yang terkecil secara leksikografis, ganti queue dengan priority_queue yang mengambil nomor terkecil.' },
+    { title: 'Lupa memeriksa siklus', body: 'Jika panjang urutannya kurang dari n, graf punya siklus. Tanpa pemeriksaan ini, jawabannya diam-diam tidak lengkap.' },
     { title: 'Arah panah terbalik', body: '"A membutuhkan B" berarti panahnya dari B ke A. Baca kalimat soalnya dua kali.' },
   ],
   sources: [
@@ -45,6 +45,6 @@ const topic: Topic = {
     const n = parseInt1(raw.n, { name: 'Banyak simpul', min: 2, max: 8 })
     return toPlay(topoOrder(n, parsePairs(raw.edges, n, 12, true)), (order) => (order.length < n ? '0' : order.join(' ')))
   },
-  quiz: 'Tulis urutannya. Yang lebih dulu bebas dikerjakan dulu, dan yang bebas bersamaan diurutkan dari nomor kecil. Tulis 0 kalau ada siklus.',
+  quiz: 'Tulis urutannya. Yang lebih dulu bebas dikerjakan dulu, dan yang bebas bersamaan diurutkan dari nomor kecil. Tulis 0 jika ada siklus.',
 }
 export default topic

@@ -41,8 +41,8 @@ export function* countPairs(input: number[], x: number): Generator<Step, number>
         fits ? plus(r - l) : 'r mundur, tidak ada yang dihitung',
         [fits ? 'r mundur, tidak ada yang dihitung' : plus(r - l), plus(1)],
         fits
-          ? `Kalau dengan a[${r}] yang terbesar saja masih cukup, semua elemen di antara l dan r juga cukup. Itu ${r - l} pasangan sekaligus.`
-          : `a[${l}] adalah yang terkecil yang tersisa. Kalau dengannya saja sudah lebih dari ${x}, a[${r}] tidak punya pasangan lagi.`,
+          ? `Jika dengan a[${r}] yang terbesar saja masih cukup, semua elemen di antara l dan r juga cukup. Itu ${r - l} pasangan sekaligus.`
+          : `a[${l}] adalah yang terkecil yang tersisa. Jika dengannya saja sudah lebih dari ${x}, a[${r}] tidak punya pasangan lagi.`,
       ),
     }
     if (fits) {

@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1131",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: (Optional) Tree Diameter",
       "url": "https://usaco.guide/gold/tree-diameter"
@@ -38,7 +38,7 @@
     "url": "https://atcoder.jp/contests/abc267/tasks/abc267_f",
     "judge": "AtCoder",
     "level": 3,
-    "note": "Kalau simpul berjarak k ada, pasti ada juga di arah salah satu ujung diameter.",
+    "note": "Jika simpul berjarak k ada, pasti ada juga di arah salah satu ujung diameter.",
     "via": {
       "label": "USACO Guide: (Optional) Tree Diameter",
       "url": "https://usaco.guide/gold/tree-diameter"
@@ -49,7 +49,7 @@
     "url": "https://codeforces.com/gym/104536/problem/F",
     "judge": "CF",
     "level": 3,
-    "note": "Bagaimana diameternya berubah kalau tree-nya diubah?",
+    "note": "Bagaimana diameternya berubah jika tree-nya diubah?",
     "via": {
       "label": "USACO Guide: (Optional) Tree Diameter",
       "url": "https://usaco.guide/gold/tree-diameter"

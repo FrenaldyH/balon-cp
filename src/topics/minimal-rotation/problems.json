@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1110",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: String Searching",
       "url": "https://usaco.guide/adv/string-search"
@@ -26,7 +26,7 @@
     "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=660",
     "judge": "UVa 719",
     "level": 1,
-    "note": "Titik potong terbaik di kalung manik. Kalau seri, posisi paling kecil.",
+    "note": "Titik potong terbaik di kalung manik. Jika seri, posisi paling kecil.",
     "via": {
       "label": "cp-algorithms: Lyndon factorization",
       "url": "https://cp-algorithms.com/string/lyndon_factorization.html"

@@ -4,7 +4,7 @@
     "url": "https://atcoder.jp/contests/dp/tasks/dp_f",
     "judge": "AtCoder",
     "level": 1,
-    "note": "Persis soal di panggung: cetak satu subsequence bersama terpanjang.",
+    "note": "Sama dengan soal pada visualisasi: cetak satu subsequence bersama terpanjang.",
     "via": {
       "label": "AtCoder Educational DP",
       "url": "https://atcoder.jp/contests/dp/tasks/dp_f"

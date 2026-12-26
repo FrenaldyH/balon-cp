@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/3191",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/3191"
@@ -26,7 +26,7 @@
     "url": "https://www.luogu.com.cn/problem/P3812",
     "judge": "Luogu P3812",
     "level": 1,
-    "note": "XOR terbesar dengan angka sampai 2⁵⁰. Pakai long long.",
+    "note": "XOR terbesar dengan angka sampai 2⁵⁰. Gunakan long long.",
     "via": {
       "label": "OI Wiki: Linear basis",
       "url": "https://oi-wiki.org/math/linear-algebra/basis/"

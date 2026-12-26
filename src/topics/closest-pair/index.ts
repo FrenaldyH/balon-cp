@@ -8,7 +8,7 @@ import { closestPair } from './steps.ts'
 const topic: Topic = {
   hook: 'Setelah tahu jarak terbaik sementara, hanya sedikit titik yang masih layak diukur.',
   idea: [
-    'Mencari dua titik terdekat dengan mengukur semua pasangan butuh O(n²). Tapi kalau sudah ada dua titik berjarak 3, pasangan lain yang selisih x-nya 10 tidak perlu diukur.',
+    'Mencari dua titik terdekat dengan mengukur semua pasangan butuh O(n²). Namun, jika sudah ada dua titik berjarak 3, pasangan lain yang selisih x-nya 10 tidak perlu diukur.',
     'Sapu dari kiri ke kanan dan simpan jarak terbaik d. Untuk titik baru, calon pasangannya hanya di kotak selebar d ke kiri dan setinggi d ke atas dan ke bawah.',
     'Kotaknya tidak mungkin penuh sesak, karena titik di dalamnya sendiri saling berjarak paling sedikit d. Seperti orang yang menjaga jarak di lift: yang muat hanya beberapa. Jadi tiap titik cukup mengukur sedikit sekali.',
   ],

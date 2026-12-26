@@ -17,8 +17,8 @@ const topic: Topic = {
     'Sebagai mesin di dalam Dijkstra dan Prim.',
   ],
   pitfalls: [
-    { title: 'Arahnya terbalik', body: 'priority_queue<int> di C++ mengeluarkan yang terbesar dulu. Untuk yang terkecil, pakai greater<int>, atau masukkan nilai negatifnya.' },
-    { title: 'Menghapus dari tengah', body: 'priority_queue tidak bisa menghapus elemen sembarang. Biarkan saja di dalam, lalu buang saat ia muncul di puncak dan ternyata sudah tidak berlaku. Kalau itu merepotkan, pakai set.' },
+    { title: 'Arahnya terbalik', body: 'priority_queue<int> di C++ mengeluarkan yang terbesar dulu. Untuk yang terkecil, gunakan greater<int>, atau masukkan nilai negatifnya.' },
+    { title: 'Menghapus dari tengah', body: 'priority_queue tidak bisa menghapus elemen sembarang. Biarkan saja di dalam, lalu buang saat ia muncul di puncak dan ternyata sudah tidak berlaku. Jika itu merepotkan, gunakan set.' },
     { title: 'Mengira isinya urut', body: 'Array heap tidak urut. Yang dijamin hanya elemen pertamanya.' },
   ],
   sources: [

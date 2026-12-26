@@ -23,19 +23,19 @@ const topic: Topic = {
   hook: 'Cara termurah memisahkan dua titik.',
   idea: [
     'Polisi ingin menutup jalan supaya perampok di s tidak bisa mencapai pelabuhan t. Tiap jalan punya biaya penutupan. Jalan mana yang ditutup supaya totalnya paling murah?',
-    'Aliran memberi batas bawah: kalau 7 liter bisa mengalir dari s ke t, pipa yang ditutup harus sanggup menahan 7 liter itu. Jadi tidak ada potongan yang lebih murah dari aliran maksimum.',
+    'Aliran memberi batas bawah: jika 7 liter bisa mengalir dari s ke t, pipa yang ditutup harus sanggup menahan 7 liter itu. Jadi tidak ada potongan yang lebih murah dari aliran maksimum.',
     'Dan batas itu selalu tercapai. Setelah aliran maksimum, warnai semua simpul yang masih terjangkau dari s. Semua pipa yang keluar dari wilayah itu pasti penuh, dan totalnya tepat sebesar aliran. Itulah potongannya.',
   ],
   cost: { time: 'O(V² E)', space: 'O(V + E)', why: 'Hampir semuanya untuk mencari aliran maksimum dengan Dinic. Mencari potongannya hanya satu BFS tambahan.' },
   when: [
     'Memisahkan dua titik, atau menutup jalan sesedikit mungkin.',
     'Tiap benda memilih satu dari dua kubu, dan ada denda untuk pasangan yang berbeda kubu.',
-    'Memilih proyek yang untung tapi butuh alat yang mahal: proyek di sisi s, alat di sisi t, dan prasyarat berkapasitas tak hingga.',
+    'Memilih proyek yang untung tetapi butuh alat yang mahal: proyek di sisi s, alat di sisi t, dan prasyarat berkapasitas tak hingga.',
   ],
   pitfalls: [
     { title: 'Memotong semua pipa penuh', body: 'Pipa penuh belum tentu bagian potongan. Yang dipotong hanya yang berangkat dari simpul terjangkau ke simpul yang tidak terjangkau.' },
     { title: 'Pipa arah sebaliknya', body: 'Sisi dari wilayah t ke wilayah s tidak dihitung dan tidak perlu ditutup, karena tidak membantu s mencapai t.' },
-    { title: 'Tak hingga yang terlalu besar', body: 'Untuk sisi yang tidak boleh dipotong, pakai angka yang lebih besar dari jumlah semua kapasitas lain, tapi jangan LLONG_MAX: penjumlahannya bisa meluap.' },
+    { title: 'Tak hingga yang terlalu besar', body: 'Untuk sisi yang tidak boleh dipotong, gunakan angka yang lebih besar dari jumlah semua kapasitas lain, tetapi jangan LLONG_MAX: penjumlahannya bisa meluap.' },
   ],
   sources: [
     { label: 'USACO Guide: Minimum Cut', url: 'https://usaco.guide/adv/min-cut' },

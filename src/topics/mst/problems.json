@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1675",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: Minimum Spanning Trees",
       "url": "https://usaco.guide/gold/mst"
@@ -26,7 +26,7 @@
     "url": "https://codeforces.com/contest/472/problem/D",
     "judge": "Codeforces",
     "level": 2,
-    "note": "Kalau matriksnya memang jarak di tree, MST-nya adalah tree itu sendiri.",
+    "note": "Jika matriksnya memang jarak di tree, MST-nya adalah tree itu sendiri.",
     "via": {
       "label": "USACO Guide: Minimum Spanning Trees",
       "url": "https://usaco.guide/gold/mst"

@@ -4,7 +4,7 @@
     "url": "https://atcoder.jp/contests/dp/tasks/dp_o",
     "judge": "AtCoder",
     "level": 1,
-    "note": "Seperti di panggung, tapi menghitung banyaknya cara.",
+    "note": "Seperti pada visualisasi, tetapi menghitung banyaknya cara.",
     "via": {
       "label": "AtCoder Educational DP",
       "url": "https://atcoder.jp/contests/dp/tasks/dp_o"

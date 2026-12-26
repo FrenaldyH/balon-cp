@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/3154",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung, dengan modulus besar.",
+    "note": "Sama dengan soal pada visualisasi, dengan modulus besar.",
     "via": {
       "label": "CSES: naskah soal",
       "url": "https://cses.fi/problemset/task/3154"
@@ -15,7 +15,7 @@
     "url": "https://judge.yosupo.jp/problem/system_of_linear_equations",
     "judge": "Library Checker",
     "level": 1,
-    "note": "Tulis juga semua arah bebas kalau jawabannya tidak tunggal.",
+    "note": "Tulis juga semua arah bebas jika jawabannya tidak tunggal.",
     "via": {
       "label": "Library Checker: naskah soal",
       "url": "https://judge.yosupo.jp/problem/system_of_linear_equations"

@@ -119,7 +119,7 @@
     "url": "https://qoj.ac/contest/989#J",
     "judge": "ICPC Jakarta 2021 (QOJ)",
     "level": 5,
-    "note": "Berapa cara pelet terbagi kalau robotnya hanya bisa bergeser satu kandang. Stars and bars dengan batas bawah.",
+    "note": "Berapa cara pelet terbagi jika robotnya hanya bisa bergeser satu kandang. Stars and bars dengan batas bawah.",
     "via": {
       "label": "Pembahasan resmi ICPC Jakarta 2021",
       "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"

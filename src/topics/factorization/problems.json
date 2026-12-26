@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1713",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung, untuk banyak bilangan. Siapkan faktor prima terkecil.",
+    "note": "Sama dengan soal pada visualisasi, untuk banyak bilangan. Siapkan faktor prima terkecil.",
     "via": {
       "label": "USACO Guide: Divisibility",
       "url": "https://usaco.guide/gold/divisibility"

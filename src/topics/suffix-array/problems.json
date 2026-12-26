@@ -4,7 +4,7 @@
     "url": "https://judge.yosupo.jp/problem/suffixarray",
     "judge": "Library Checker",
     "level": 1,
-    "note": "Persis kode di halaman ini. Untuk panjang 500.000, pakai versi radix sort.",
+    "note": "Persis kode di halaman ini. Untuk panjang 500.000, gunakan versi radix sort.",
     "via": {
       "label": "USACO Guide: Suffix Array",
       "url": "https://usaco.guide/adv/suffix-array"

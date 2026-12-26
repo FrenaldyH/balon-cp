@@ -16,7 +16,7 @@ const letters = (n: number) => Array.from({ length: n }, () => (Math.random() < 
 const topic: Topic = {
   hook: 'Cari kata di dalam teks tanpa pernah membaca ulang.',
   idea: [
-    'Cara biasa: saat gagal, geser pola satu huruf dan mulai lagi dari awal. Padahal huruf-huruf yang barusan cocok sudah kita ketahui isinya: sama dengan awal pola.',
+    'Cara biasa: saat gagal, geser pola satu huruf dan mulai lagi dari awal. Padahal huruf-huruf yang baru saja cocok sudah kita ketahui isinya: sama dengan awal pola.',
     'Jadi pertanyaannya hanya tentang pola itu sendiri: dari j huruf yang cocok, berapa huruf terakhirnya yang juga menjadi awal pola? Jawabannya dihitung sekali untuk semua j, dan disimpan di tabel pi.',
     'Saat gagal, pola bergeser sejauh mungkin yang masih aman. Penunjuk di teks tidak pernah mundur.',
   ],
@@ -27,7 +27,7 @@ const topic: Topic = {
     'Periode string: n − pi[n−1] adalah periode terpendek.',
   ],
   pitfalls: [
-    { title: 'Kemunculan tumpang tindih', body: 'Setelah pola ditemukan, jangan kembali ke j = 0. Lanjutkan dari pi[m−1], kalau tidak "aa" di "aaa" hanya ketemu sekali.' },
+    { title: 'Kemunculan tumpang tindih', body: 'Setelah pola ditemukan, jangan kembali ke j = 0. Lanjutkan dari pi[m−1], jika tidak "aa" di "aaa" hanya ditemukan sekali.' },
     { title: 'Karakter pemisah', body: 'Cara lain: hitung pi dari p + "#" + t. Pemisahnya harus karakter yang tidak ada di p maupun t.' },
     { title: 'Panjang atau indeks', body: 'pi[i] adalah panjang. Huruf berikutnya yang dibandingkan adalah p[pi[i]], bukan p[pi[i] + 1].' },
   ],

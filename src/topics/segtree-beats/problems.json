@@ -4,7 +4,7 @@
     "url": "https://codeforces.com/contest/920/problem/F",
     "judge": "Codeforces",
     "level": 1,
-    "note": "Ganti angka dengan banyak pembaginya. Berhenti turun kalau semuanya sudah 1 atau 2.",
+    "note": "Ganti angka dengan banyak pembaginya. Berhenti turun jika semuanya sudah 1 atau 2.",
     "via": {
       "label": "cp-algorithms: Segment Tree",
       "url": "https://cp-algorithms.com/data_structures/segment_tree.html"
@@ -16,7 +16,7 @@
     "url": "https://codeforces.com/contest/438/problem/D",
     "judge": "Codeforces",
     "level": 1,
-    "note": "Sisa bagi di rentang. Turun hanya kalau yang terbesar masih ≥ x.",
+    "note": "Sisa bagi di rentang. Turun hanya jika yang terbesar masih ≥ x.",
     "via": {
       "label": "USACO Guide: Segment Tree Beats",
       "url": "https://usaco.guide/adv/segtree-beats"
@@ -50,7 +50,7 @@
     "url": "https://csacademy.com/contest/round-70/task/and-or-max",
     "judge": "CS Academy",
     "level": 3,
-    "note": "AND dan OR di rentang. Turun hanya kalau efeknya berbeda antar anggota.",
+    "note": "AND dan OR di rentang. Turun hanya jika efeknya berbeda antar anggota.",
     "via": {
       "label": "USACO Guide: Segment Tree Beats",
       "url": "https://usaco.guide/adv/segtree-beats"
@@ -72,7 +72,7 @@
     "url": "https://codeforces.com/contest/793/problem/F",
     "judge": "Codeforces",
     "level": 4,
-    "note": "Siput memanjat tali yang menutupi rentang. Baca offline, lalu \"naikkan ke r kalau sudah ≥ l\".",
+    "note": "Siput memanjat tali yang menutupi rentang. Baca offline, lalu \"naikkan ke r jika sudah ≥ l\".",
     "via": {
       "label": "USACO Guide: Segment Tree Beats",
       "url": "https://usaco.guide/adv/segtree-beats"

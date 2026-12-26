@@ -16,7 +16,7 @@
     "url": "https://usaco.org/index.php?page=viewproblem2&cpid=764",
     "judge": "USACO Silver",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: Introduction to Functional Graphs",
       "url": "https://usaco.guide/silver/func-graphs"
@@ -38,7 +38,7 @@
     "url": "https://usaco.org/index.php?page=viewproblem2&cpid=284",
     "judge": "USACO Old Silver",
     "level": 2,
-    "note": "Langkahnya terlalu banyak: temukan siklusnya, lalu pakai sisa bagi.",
+    "note": "Langkahnya terlalu banyak: temukan siklusnya, lalu gunakan sisa bagi.",
     "via": {
       "label": "USACO Guide: Introduction to Functional Graphs",
       "url": "https://usaco.guide/silver/func-graphs"

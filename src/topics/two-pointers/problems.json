@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/1640",
     "judge": "CSES",
     "level": 1,
-    "note": "Versi \"tepat x\" dari algoritma di panggung. Simpan indeks asalnya.",
+    "note": "Versi \"tepat x\" dari algoritma pada visualisasi. Simpan indeks asalnya.",
     "via": {
       "label": "USACO Guide: Two Pointers",
       "url": "https://usaco.guide/silver/two-pointers"

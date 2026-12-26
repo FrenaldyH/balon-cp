@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2129",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung, dengan 200 orang.",
+    "note": "Sama dengan soal pada visualisasi, dengan 200 orang.",
     "via": {
       "label": "USACO Guide: Minimum Cost Flow",
       "url": "https://usaco.guide/adv/min-cost-flow"

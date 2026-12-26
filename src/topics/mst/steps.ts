@@ -52,7 +52,7 @@ export function* kruskal(n: number, edges: WeightedEdge[]): Generator<Step, numb
     state.set(e, 'done')
     total += w
     group = new Map([...group].map(([x, g]) => [x, g === a || g === b ? Math.min(a, b) : g]))
-    yield show('join', `Pakai: kelompok ${a} dan ${b} bergabung. Total menjadi ${total}.`)
+    yield show('join', `Dipakai: kelompok ${a} dan ${b} bergabung. Total menjadi ${total}.`)
   }
   const whole = new Set(group.values()).size === 1
   yield show('end', whole ? `Semua simpul sekelompok dengan ${n - 1} sisi. Total terkecilnya ${total}.` : `Masih ada ${new Set(group.values()).size} kelompok terpisah, jadi tidak ada pohon yang menghubungkan semuanya.`)

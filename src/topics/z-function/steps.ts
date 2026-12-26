@@ -42,7 +42,7 @@ export function* zFunction(s: string): Generator<Step, number[]> {
           `Jendela masih memuat ${r - i} huruf dari posisi ${i}, dan z[${i - l}] = ${twin}. Tanpa membandingkan, berapa huruf yang pasti cocok?`,
           free,
           [twin, r - i, 0, free + 1],
-          twin > r - i ? `Kembarannya bilang ${twin}, tapi kita hanya tahu isi jendela: ${r - i} huruf.` : `Kembarannya cocok ${twin} huruf, dan semuanya masih di dalam jendela.`,
+          twin > r - i ? `Kembarannya bilang ${twin}, tetapi kita hanya tahu isi jendela: ${r - i} huruf.` : `Kembarannya cocok ${twin} huruf, dan semuanya masih di dalam jendela.`,
         ),
       }
     }

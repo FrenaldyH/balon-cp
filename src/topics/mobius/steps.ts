@@ -46,7 +46,7 @@ export function* coprime(n: number, m: number): Generator<Step, number> {
     ],
   })
 
-  yield show('prime', `Cari pasangan dengan FPB 1. Petak yang selesai bernilai 1 kalau FPB-nya 1, dan 0 kalau tidak.`, null)
+  yield show('prime', `Cari pasangan dengan FPB 1. Petak yang selesai bernilai 1 jika FPB-nya 1, dan 0 jika tidak.`, null)
   for (let d = 1; d <= Math.min(n, m); d++) {
     const primes = split(d)
     const value = mu(d)

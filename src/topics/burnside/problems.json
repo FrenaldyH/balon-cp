@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2209",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "cp-algorithms: Burnside's lemma",
       "url": "https://cp-algorithms.com/combinatorics/burnside.html"

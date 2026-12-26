@@ -5,10 +5,10 @@ import code from './code.cpp?raw'
 import { splitSquares } from './steps.ts'
 
 const topic: Topic = {
-  hook: 'Kalau batas terbaik tidak pernah mundur, sebagian besar percobaan bisa dilewati.',
+  hook: 'Jika batas terbaik tidak pernah mundur, sebagian besar percobaan bisa dilewati.',
   idea: [
     'Barisan dipotong menjadi k kelompok, dan biaya kelompok adalah jumlahnya dikuadratkan. DP biasa mengisi tabel baris demi baris, dan tiap kotak mencoba semua batas sebelumnya: O(k·n²).',
-    'Perhatikan batas terbaiknya. Kalau barisannya bertambah panjang, kelompok terakhir makin berat, jadi batasnya ikut maju atau tetap, tidak pernah mundur. Seperti menggeser pembatas buku: bukunya bertambah di kanan, pembatasnya tidak pindah ke kiri.',
+    'Perhatikan batas terbaiknya. Jika barisannya bertambah panjang, kelompok terakhir makin berat, jadi batasnya ikut maju atau tetap, tidak pernah mundur. Seperti menggeser pembatas buku: bukunya bertambah di kanan, pembatasnya tidak pindah ke kiri.',
     'Jadi hitung kolom tengah dulu. Batas terbaiknya menjadi pagar: kolom di kiri cukup mencari di sebelah kiri pagar, kolom di kanan cukup di sebelah kanannya. Ulangi untuk tiap separuh.',
     'Optimasi Knuth memakai sifat yang sama untuk DP rentang: batas terbaik l..r selalu terjepit di antara batas l..r−1 dan l+1..r.',
   ],
@@ -19,9 +19,9 @@ const topic: Topic = {
     'Knuth: menggabung atau memotong rentang, dengan n sampai beberapa ribu.',
   ],
   pitfalls: [
-    { title: 'Syaratnya belum diperiksa', body: 'Batas terbaik harus tidak pernah mundur. Kalau tidak bisa membuktikannya, cetak batas terbaik dari DP lambat pada banyak input acak dan lihat apakah urut.' },
-    { title: 'Memakai baris yang sama', body: 'Cara ini hanya untuk dp[g] yang bergantung pada dp[g−1]. Kalau dp[i] bergantung pada dp[j] di baris yang sama, urutan hitungnya rusak.' },
-    { title: 'Biaya yang sulit dihitung', body: 'Kalau biaya(j, i) tidak bisa O(1), geser dua penunjuk seperti Mo. Total gesernya tetap O(n log n) per baris.' },
+    { title: 'Syaratnya belum diperiksa', body: 'Batas terbaik harus tidak pernah mundur. Jika tidak bisa membuktikannya, cetak batas terbaik dari DP lambat pada banyak input acak dan lihat apakah urut.' },
+    { title: 'Memakai baris yang sama', body: 'Cara ini hanya untuk dp[g] yang bergantung pada dp[g−1]. Jika dp[i] bergantung pada dp[j] di baris yang sama, urutan hitungnya rusak.' },
+    { title: 'Biaya yang sulit dihitung', body: 'Jika biaya(j, i) tidak bisa O(1), geser dua penunjuk seperti Mo. Total gesernya tetap O(n log n) per baris.' },
   ],
   sources: [
     { label: 'cp-algorithms: Divide and Conquer DP', url: 'https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html' },

@@ -7,7 +7,7 @@ import { countSubsets } from './steps.ts'
 const topic: Topic = {
   hook: 'Dari 2⁴⁰ menjadi 2²⁰, dengan membelah dua.',
   idea: [
-    'Mencoba semua subset dari 40 angka berarti 2⁴⁰, sekitar satu triliun. Terlalu banyak. Tapi 20 angka hanya punya sekitar satu juta subset.',
+    'Mencoba semua subset dari 40 angka berarti 2⁴⁰, sekitar satu triliun. Terlalu banyak. Namun, 20 angka hanya punya sekitar satu juta subset.',
     'Belah arraynya, lalu tulis semua jumlah subset dari tiap separuh. Setiap subset utuh adalah satu pilihan dari kiri ditambah satu pilihan dari kanan.',
     'Untuk tiap jumlah s dari kiri, yang dibutuhkan dari kanan sudah pasti: x − s. Cari dengan binary search. Seperti dua tim yang menggali terowongan dari dua sisi gunung dan bertemu di tengah.',
   ],
@@ -18,9 +18,9 @@ const topic: Topic = {
     'Jawaban bisa dipecah menjadi dua bagian yang hanya terhubung lewat satu angka.',
   ],
   pitfalls: [
-    { title: 'Mencocokkan dengan semua pasangan', body: 'Dua daftar sejuta tidak boleh dipasangkan satu per satu. Pakai binary search, dua pointer, atau map.' },
-    { title: 'Jumlah kembar', body: 'Untuk menghitung banyaknya, pakai equal_range: jumlah yang sama bisa muncul berkali-kali.' },
-    { title: 'Memori', body: '2²⁰ long long hanya 8 MB, tapi 2²⁵ sudah 256 MB. Hitung sebelum membelah tidak seimbang.' },
+    { title: 'Mencocokkan dengan semua pasangan', body: 'Dua daftar sejuta tidak boleh dipasangkan satu per satu. Gunakan binary search, dua pointer, atau map.' },
+    { title: 'Jumlah kembar', body: 'Untuk menghitung banyaknya, gunakan equal_range: jumlah yang sama bisa muncul berkali-kali.' },
+    { title: 'Memori', body: '2²⁰ long long hanya 8 MB, tetapi 2²⁵ sudah 256 MB. Hitung sebelum membelah tidak seimbang.' },
   ],
   sources: [
     { label: 'USACO Guide: Meet In The Middle', url: 'https://usaco.guide/gold/meet-in-the-middle' },

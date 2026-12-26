@@ -70,6 +70,6 @@ export function* scc(n: number, edges: Edge[]): Generator<Step, number[]> {
     for (const v of group) comp.set(v, count)
     yield show('collect', group.length > 1 ? `Kelompok ${count}: ${text(group)}. Semuanya bisa saling mencapai.` : `Kelompok ${count} hanya berisi ${u}.`, group)
   }
-  yield show('end', `Ada ${count} kelompok. Kalau tiap kelompok dianggap satu simpul, tidak ada siklus lagi, dan nomornya sudah berupa urutan topologis.`)
+  yield show('end', `Ada ${count} kelompok. Jika tiap kelompok dianggap satu simpul, tidak ada siklus lagi, dan nomornya sudah berupa urutan topologis.`)
   return ids.map((v) => comp.get(v)!)
 }

@@ -8,7 +8,7 @@ import { sidesOfLine } from './steps.ts'
 const topic: Topic = {
   hook: 'Satu pengurangan cukup untuk tahu sebuah titik ada di kiri atau di kanan.',
   idea: [
-    'Berjalanlah dari A ke B. Titik P ada di sebelah kiri atau kanan? Mata langsung tahu, tapi program butuh rumus, dan hampir semua soal geometri dimulai dari pertanyaan ini.',
+    'Berjalanlah dari A ke B. Titik P ada di sebelah kiri atau kanan? Mata langsung tahu, tetapi program butuh rumus, dan hampir semua soal geometri dimulai dari pertanyaan ini.',
     'Bandingkan kemiringan AB dan AP. Kemiringan adalah naik dibagi kanan, jadi yang dibandingkan dua pecahan. Kalikan silang supaya tidak ada pembagian: kanan(AB) × naik(AP) lawan naik(AB) × kanan(AP).',
     'Selisih keduanya disebut cross product. Positif berarti kiri, negatif berarti kanan, nol berarti segaris. Besarnya pun berguna: itu dua kali luas segitiga ABP.',
   ],
@@ -19,7 +19,7 @@ const topic: Topic = {
     'Mengurutkan titik menurut sudut tanpa atan2: bandingkan dengan cross product di tiap setengah putaran.',
   ],
   pitfalls: [
-    { title: 'int meluap', body: 'Koordinat 10⁹ menghasilkan perkalian sampai 4·10¹⁸. Pakai long long, dan ubah tipenya sebelum mengalikan.' },
+    { title: 'int meluap', body: 'Koordinat 10⁹ menghasilkan perkalian sampai 4·10¹⁸. Gunakan long long, dan ubah tipenya sebelum mengalikan.' },
     { title: 'Memakai double', body: 'Dua titik yang nyaris segaris bisa salah tanda setelah dibulatkan. Selama masukannya bulat, hitung dengan bilangan bulat.' },
     { title: 'Urutan argumen', body: 'cross(A, B, P) dan cross(B, A, P) berlawanan tanda. Tulis di komentar titik mana yang menjadi asal.' },
   ],

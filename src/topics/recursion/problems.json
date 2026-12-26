@@ -26,7 +26,7 @@
     "url": "https://cses.fi/problemset/task/1624",
     "judge": "CSES",
     "level": 2,
-    "note": "Persis algoritma di panggung, di papan 8 × 8.",
+    "note": "Penerapan langsung algoritma pada visualisasi, di papan 8 × 8.",
     "via": {
       "label": "USACO Guide: Complete Search with Recursion",
       "url": "https://usaco.guide/bronze/complete-rec"

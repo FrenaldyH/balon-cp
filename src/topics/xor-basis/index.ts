@@ -7,9 +7,9 @@ import { xorBasis } from './steps.ts'
 const topic: Topic = {
   hook: 'Ringkas ribuan angka menjadi paling banyak 60, tanpa kehilangan satu pun hasil XOR.',
   idea: [
-    'Dari sekumpulan angka, pilih beberapa lalu XOR-kan. Ada 2^n pilihan, tapi banyak yang hasilnya sama. Contoh: dari 5, 3, dan 6, angka 6 tidak menambah apa pun, karena 5 ⊕ 3 = 6.',
-    'Simpan hanya angka yang benar-benar baru. Aturannya: tiap angka di basis punya bit terbesar yang berbeda. Angka baru dibersihkan dari bit terbesar ke bawah dengan XOR. Kalau habis menjadi 0, ia tidak baru. Kalau tersisa, simpan sisanya.',
-    'Ini eliminasi Gauss, hanya saja penjumlahannya XOR. Karena bit terbesarnya berbeda-beda, XOR terbesar bisa dicari secara serakah: dari bit tertinggi, ambil baris itu kalau membuat hasilnya lebih besar.',
+    'Dari sekumpulan angka, pilih beberapa lalu XOR-kan. Ada 2^n pilihan, tetapi banyak yang hasilnya sama. Contoh: dari 5, 3, dan 6, angka 6 tidak menambah apa pun, karena 5 ⊕ 3 = 6.',
+    'Simpan hanya angka yang benar-benar baru. Aturannya: tiap angka di basis punya bit terbesar yang berbeda. Angka baru dibersihkan dari bit terbesar ke bawah dengan XOR. Jika habis menjadi 0, ia tidak baru. Jika tersisa, simpan sisanya.',
+    'Ini eliminasi Gauss, hanya saja penjumlahannya XOR. Karena bit terbesarnya berbeda-beda, XOR terbesar bisa dicari secara serakah: dari bit tertinggi, ambil baris itu jika membuat hasilnya lebih besar.',
   ],
   cost: { time: 'O(b) per angka', space: 'O(b)', why: 'b adalah banyak bit, misalnya 60. Tiap angka melewati tiap bit paling banyak sekali.' },
   when: [
@@ -18,9 +18,9 @@ const topic: Topic = {
     'XOR jalur di graf: semua siklus masuk ke basis, lalu gabungkan dengan satu jalur mana saja.',
   ],
   pitfalls: [
-    { title: 'Potongan berurutan', body: 'Basis hanya untuk memilih angka secara bebas. Untuk XOR sebuah rentang, pakai prefix XOR dan trie biner.' },
-    { title: 'Himpunan kosong', body: 'Hasil 0 selalu bisa dari tidak memilih apa pun. Kalau soal mewajibkan paling sedikit satu angka, 0 hanya mungkin kalau ada angka yang gagal masuk.' },
-    { title: 'Isi basis bukan angka aslinya', body: 'Yang disimpan adalah sisa setelah dibersihkan. Kalau perlu tahu angka asli mana yang dipilih, simpan juga nomor-nomornya.' },
+    { title: 'Potongan berurutan', body: 'Basis hanya untuk memilih angka secara bebas. Untuk XOR sebuah rentang, gunakan prefix XOR dan trie biner.' },
+    { title: 'Himpunan kosong', body: 'Hasil 0 selalu bisa dari tidak memilih apa pun. Jika soal mewajibkan paling sedikit satu angka, 0 hanya mungkin jika ada angka yang gagal masuk.' },
+    { title: 'Isi basis bukan angka aslinya', body: 'Yang disimpan adalah sisa setelah dibersihkan. Jika perlu tahu angka asli mana yang dipilih, simpan juga nomor-nomornya.' },
   ],
   sources: [
     { label: 'USACO Guide: XOR Basis', url: 'https://usaco.guide/adv/xor-basis' },

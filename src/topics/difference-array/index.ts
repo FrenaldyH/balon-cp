@@ -28,8 +28,8 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Batas kanan', body: 'Pengurangannya di r + 1, bukan r. Sediakan n + 1 entri supaya rentang yang berakhir di ujung tidak menulis ke luar array.' },
-    { title: 'Bertanya di tengah', body: 'Nilai a baru benar setelah dijumlahkan. Kalau pertanyaan datang di antara update, pakai Fenwick tree di atas d.' },
-    { title: 'Koordinat besar', body: 'Kalau posisinya sampai 10⁹, d tidak muat. Simpan perubahannya di map, atau kompres koordinatnya dulu.' },
+    { title: 'Bertanya di tengah', body: 'Nilai a baru benar setelah dijumlahkan. Jika pertanyaan datang di antara update, gunakan Fenwick tree di atas d.' },
+    { title: 'Koordinat besar', body: 'Jika posisinya sampai 10⁹, d tidak muat. Simpan perubahannya di map, atau kompres koordinatnya dulu.' },
   ],
   sources: [{ label: 'USACO Guide: More on Prefix Sums', url: 'https://usaco.guide/silver/more-prefix-sums' }],
   code,

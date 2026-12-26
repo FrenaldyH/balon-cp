@@ -18,7 +18,7 @@ export function* centroids(parents: number[]): Generator<Step, { node: number; l
     panels: [
       {
         kind: 'tree',
-        label: 'Di bawah simpul: ukuran di potongan ini, atau tingkat (tk) kalau sudah diambil',
+        label: 'Di bawah simpul: ukuran di potongan ini, atau tingkat (tk) jika sudah diambil',
         nodes: ids.map((v) => ({
           id: v,
           parent: v === 1 ? null : parents[v - 2],
@@ -62,7 +62,7 @@ export function* centroids(parents: number[]): Generator<Step, { node: number; l
       yield {
         ...show('size', `Potongan berisi ${total} simpul. Hitung ukuran semuanya, dilihat dari ${start}.`, piece, start),
         ask: ask(
-          `Simpul mana yang kalau dibuang menyisakan potongan berukuran paling besar ${Math.floor(total / 2)}?`,
+          `Simpul mana yang jika dibuang menyisakan potongan berukuran paling besar ${Math.floor(total / 2)}?`,
           c,
           piece.filter((v) => 2 * worst(v) > total).sort((x, y) => worst(x) - worst(y)).slice(0, 3),
           `Membuang ${c} menyisakan potongan terbesar berukuran ${worst(c)}, tidak lebih dari setengah dari ${total}.`,
@@ -75,7 +75,7 @@ export function* centroids(parents: number[]): Generator<Step, { node: number; l
     yield show('remove', total === 1 ? `Tinggal simpul ${c} sendirian: ia centroid di tingkat ${level}.` : `${c} adalah centroid. Hitung semua jalur yang lewat ${c}, lalu buang ${c}.`, rest, c)
     for (const w of adj[c]) if (!gone(w)) yield* split(w, c, level + 1)
   }
-  yield show('size', 'Cari titik keseimbangan tree: simpul yang kalau dibuang, semua potongannya paling banyak setengah.')
+  yield show('size', 'Cari titik keseimbangan tree: simpul yang jika dibuang, semua potongannya paling banyak setengah.')
   yield* split(1, 0, 1)
   const levels = Math.max(...found.map((f) => f.level))
   yield show('split', `Selesai dalam ${levels} tingkat. Tiap tingkat paling banyak setengah ukuran tingkat sebelumnya.`)

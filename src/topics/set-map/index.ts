@@ -7,18 +7,18 @@ import { findPair } from './steps.ts'
 const topic: Topic = {
   hook: 'Bertanya "sudah pernah lihat ini?" tanpa mencari dari awal.',
   idea: [
-    'Set seperti daftar hadir: nama masuk sekali, dan mengecek hadir atau tidak itu cepat. Map menambah catatan di tiap nama, misalnya berapa kali muncul atau di indeks berapa.',
+    'Set seperti daftar hadir: nama masuk sekali, dan memeriksa hadir atau tidak itu cepat. Map menambah catatan di tiap nama, misalnya berapa kali muncul atau di indeks berapa.',
     'Untuk mencari pasangan, jangan bandingkan semua elemen dua-dua. Sambil berjalan, simpan yang sudah lewat, lalu tanyakan langsung nilai yang dibutuhkan.',
   ],
   cost: { time: 'O(n log n)', space: 'O(n)', why: 'Tiap elemen dicari sekali dan disimpan sekali, masing-masing O(log n) di map. Dengan unordered_map rata-rata O(1).' },
   when: [
     'Menghitung banyak nilai berbeda, atau berapa kali tiap nilai muncul.',
     'Nilainya terlalu besar untuk menjadi indeks array, atau berupa string.',
-    'Butuh nilai terdekat yang ≥ x sementara isinya terus berubah: pakai lower_bound pada set.',
+    'Butuh nilai terdekat yang ≥ x sementara isinya terus berubah: gunakan lower_bound pada set.',
   ],
   pitfalls: [
-    { title: 'mp[x] diam-diam menambah', body: 'Membaca mp[x] untuk kunci yang belum ada akan membuat kunci itu dengan nilai 0. Untuk sekadar mengecek, pakai mp.count(x) atau mp.find(x).' },
-    { title: 'lower_bound yang salah', body: 'lower_bound(s.begin(), s.end(), x) pada set berjalan O(n), karena iterator set tidak bisa melompat. Pakai s.lower_bound(x), yang O(log n).' },
+    { title: 'mp[x] diam-diam menambah', body: 'Membaca mp[x] untuk kunci yang belum ada akan membuat kunci itu dengan nilai 0. Untuk sekadar memeriksa, gunakan mp.count(x) atau mp.find(x).' },
+    { title: 'lower_bound yang salah', body: 'lower_bound(s.begin(), s.end(), x) pada set berjalan O(n), karena iterator set tidak bisa melompat. Gunakan s.lower_bound(x), yang O(log n).' },
     { title: 'Menghapus dari multiset', body: 'ms.erase(x) menghapus semua salinan x. Untuk satu salinan saja, tulis ms.erase(ms.find(x)).' },
   ],
   sources: [

@@ -40,7 +40,7 @@ export function* minCut(n: number, edges: WeightedEdge[]): Generator<Step, Weigh
   yield {
     ...show('reach', 'Aliran sudah maksimum: tidak ada jalur ke t. Sekarang telusuri dari s, hanya lewat pipa yang masih punya sisa.', [], 1),
     ask: ask(
-      'Simpul mana saja yang masih terjangkau dari s? Pipa penuh tidak bisa dilewati, tapi pipa yang terisi bisa dilewati mundur.',
+      'Simpul mana saja yang masih terjangkau dari s? Pipa penuh tidak bisa dilewati, tetapi pipa yang terisi bisa dilewati mundur.',
       list(via.keys()),
       [list([1]), list(all), list(all.filter((v) => v === 1 || !via.has(v))), list([...via.keys()].slice(0, -1))],
       `Sisi s berisi ${list(via.keys())}. Sisanya hanya bisa dicapai lewat pipa yang sudah penuh.`,
@@ -57,7 +57,7 @@ export function* minCut(n: number, edges: WeightedEdge[]): Generator<Step, Weigh
   const name = (es: number[][]) => es.map(([a, b]) => `${nodeName(a, n)} → ${nodeName(b, n)}`).join(', ')
   const full = edges.filter((_, k) => net.cap[2 * k] === 0)
   yield {
-    ...show('side', `Biru = sisi s. Semua pipa dari biru ke luar pasti penuh, karena kalau tidak, ujungnya ikut biru.`),
+    ...show('side', `Biru = sisi s. Semua pipa dari biru ke luar pasti penuh, karena jika tidak, ujungnya ikut biru.`),
     ask: ask(
       'Pipa mana yang ditutup?',
       name(cut) || 'Tidak perlu ada',

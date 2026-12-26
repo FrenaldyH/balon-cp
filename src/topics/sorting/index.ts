@@ -8,7 +8,7 @@ const topic: Topic = {
   hook: 'Setelah data urut, banyak soal sulit menjadi mudah.',
   idea: [
     'Data acak seperti tumpukan kartu di lantai. Setelah diurutkan, yang nilainya berdekatan jadi bersebelahan, sehingga pertanyaan seperti "ada yang kembar?" cukup dijawab dengan melihat tetangga.',
-    'Di panggung ini bubble sort, karena gerakannya mudah dilihat. Tiap pertukaran memperbaiki tepat satu inversi, yaitu pasangan yang urutannya terbalik. Di kontes, panggil sort() bawaan; yang perlu Anda kuasai adalah menulis aturan urutannya.',
+    'Pada visualisasi ini bubble sort, karena gerakannya mudah dilihat. Tiap pertukaran memperbaiki tepat satu inversi, yaitu pasangan yang urutannya terbalik. Di kontes, panggil sort() bawaan; yang perlu Anda kuasai adalah menulis aturan urutannya.',
   ],
   cost: { time: 'O(n²), sort() O(n log n)', space: 'O(1)', why: 'Bubble sort membandingkan sekitar n²/2 pasang tetangga. sort() bawaan C++ dijamin O(n log n), dan tidak ada cara berbasis perbandingan yang lebih cepat dari itu.' },
   when: [
@@ -19,7 +19,7 @@ const topic: Topic = {
   ],
   pitfalls: [
     { title: 'Pembanding dengan ≤', body: 'Fungsi pembanding harus mengembalikan false untuk dua elemen yang sama. Memakai <= melanggar syarat sort() dan bisa membuat program crash.' },
-    { title: 'Kehilangan posisi asal', body: 'Kalau jawaban harus dicetak menurut urutan masukan, urutkan pasangan (nilai, indeks), bukan nilainya saja.' },
+    { title: 'Kehilangan posisi asal', body: 'Jika jawaban harus dicetak menurut urutan masukan, urutkan pasangan (nilai, indeks), bukan nilainya saja.' },
     { title: 'Selisih yang meluap', body: 'Pembanding return a − b < 0 bisa meluap untuk nilai besar. Tulis a < b.' },
   ],
   sources: [

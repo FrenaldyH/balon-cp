@@ -66,7 +66,7 @@ export function* areaAndPoints(p: Point[]): Generator<Step, [number, number]> {
     const line = [{ id: 'now', from: a, to: b, tone: 'active' as const }]
     const name = `Sisi ${i + 1} ke ${((i + 1) % n) + 1}`
     const step = show('side', `${name}: selisih x ${dx}, selisih y ${dy}.`, [i, (i + 1) % n], line)
-    yield { ...step, ask: ask(`${name} berselisih ${dx} dan ${dy}. Berapa titik bulat di situ, kalau hanya satu ujungnya dihitung?`, g, [g + 1, Math.max(dx, dy), Math.min(dx, dy), 1], `FPB(${dx}, ${dy}) = ${g}: sisi ini terbagi menjadi ${g} langkah bulat yang sama.`) }
+    yield { ...step, ask: ask(`${name} berselisih ${dx} dan ${dy}. Berapa titik bulat di situ, jika hanya satu ujungnya dihitung?`, g, [g + 1, Math.max(dx, dy), Math.min(dx, dy), 1], `FPB(${dx}, ${dy}) = ${g}: sisi ini terbagi menjadi ${g} langkah bulat yang sama.`) }
     border += g
     yield show('side', `FPB(${dx}, ${dy}) = ${g}. Titik di tepi sejauh ini ${border}.`, [i, (i + 1) % n], line, dots)
   }

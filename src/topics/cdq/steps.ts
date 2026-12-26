@@ -36,7 +36,7 @@ export function* growingPairs(people: Person[]): Generator<Step, number> {
             return { id: i, text: here.length, sub: i + 1, tone: here.some((q) => counted.includes(q)) ? 'candidate' : now?.y === i + 1 ? 'active' : undefined }
           }),
         },
-        { kind: 'array', label: 'Pasangan yang sudah ketemu', slots: 1, cells: [{ id: 'total', text: total, tone: done ? 'done' : undefined }] },
+        { kind: 'array', label: 'Pasangan yang sudah ditemukan', slots: 1, cells: [{ id: 'total', text: total, tone: done ? 'done' : undefined }] },
       ],
     }
   }

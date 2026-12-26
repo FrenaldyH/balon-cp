@@ -14,13 +14,13 @@ const topic: Topic = {
   cost: { time: 'O(n)', space: 'O(n)', why: 'Patokannya: banyak keadaan × kerja per keadaan. Di sini ada n batu, dan tiap batu hanya membandingkan dua pilihan.' },
   when: [
     'Diminta nilai terbaik atau banyaknya cara, dan pilihan sekarang memengaruhi pilihan berikutnya.',
-    'Rekursi yang jelas benar, tapi memanggil masukan yang sama berulang kali.',
-    'Greedy terasa masuk akal, tapi ada contoh yang membuatnya salah.',
+    'Rekursi yang jelas benar, tetapi memanggil masukan yang sama berulang kali.',
+    'Greedy terasa masuk akal, tetapi ada contoh yang membuatnya salah.',
   ],
   pitfalls: [
-    { title: 'Keadaan kurang lengkap', body: 'Kalau dua situasi dengan keadaan sama bisa berlanjut berbeda, ada informasi yang hilang. Tambahkan ke keadaannya, misalnya "lompatan terakhir berapa".' },
-    { title: 'Urutan pengisian', body: 'Saat menghitung dp[i], semua nilai yang dipakainya harus sudah jadi. Kalau urutannya sulit ditentukan, tulis sebagai rekursi dengan memo.' },
-    { title: 'Memo tanpa penanda', body: 'Menganggap 0 sebagai "belum dihitung" salah kalau 0 bisa menjadi jawaban, karena keadaan itu akan dihitung ulang terus. Pakai −1 atau array penanda.' },
+    { title: 'Keadaan kurang lengkap', body: 'Jika dua situasi dengan keadaan sama bisa berlanjut berbeda, ada informasi yang hilang. Tambahkan ke keadaannya, misalnya "lompatan terakhir berapa".' },
+    { title: 'Urutan pengisian', body: 'Saat menghitung dp[i], semua nilai yang dipakainya harus sudah jadi. Jika urutannya sulit ditentukan, tulis sebagai rekursi dengan memo.' },
+    { title: 'Memo tanpa penanda', body: 'Menganggap 0 sebagai "belum dihitung" salah jika 0 bisa menjadi jawaban, karena keadaan itu akan dihitung ulang terus. Gunakan −1 atau array penanda.' },
   ],
   sources: [
     { label: 'cp-algorithms: Introduction to DP', url: 'https://cp-algorithms.com/dynamic_programming/intro-to-dp.html' },

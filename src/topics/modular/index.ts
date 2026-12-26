@@ -18,10 +18,10 @@ const topic: Topic = {
     'Operasi apa pun yang diulang sangat banyak kali dan boleh dikelompokkan: matriks, permutasi, komposisi fungsi.',
   ],
   pitfalls: [
-    { title: 'Perkalian meluap', body: 'Dua angka sampai 10⁹ dikalikan menjadi 10¹⁸, masih muat di long long tapi tidak di int. Untuk modulus sampai 10¹⁸ pakai __int128.' },
+    { title: 'Perkalian meluap', body: 'Dua angka sampai 10⁹ dikalikan menjadi 10¹⁸, masih muat di long long tetapi tidak di int. Untuk modulus sampai 10¹⁸ gunakan __int128.' },
     { title: 'Sisa negatif', body: 'Di C++, (3 − 5) % 7 hasilnya −2. Tulis ((x % m) + m) % m.' },
     { title: 'Pembagian', body: '(a / b) % m bukan (a % m) / (b % m). Pembagian butuh invers modular.' },
-    { title: 'Mengurangi pangkat', body: 'Pangkat tidak boleh diambil modulo m. Kalau m prima dan a tidak habis dibagi m, pangkat boleh diambil modulo m − 1.' },
+    { title: 'Mengurangi pangkat', body: 'Pangkat tidak boleh diambil modulo m. Jika m prima dan a tidak habis dibagi m, pangkat boleh diambil modulo m − 1.' },
   ],
   sources: [
     { label: 'USACO Guide: Modular Arithmetic', url: 'https://usaco.guide/gold/modular' },

@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/3221",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis algoritma di panggung, dengan minimum.",
+    "note": "Penerapan langsung algoritma pada visualisasi, dengan minimum.",
     "via": {
       "label": "cp-algorithms: Minimum stack and queue",
       "url": "https://cp-algorithms.com/data_structures/stack_queue_modification.html"
@@ -37,7 +37,7 @@
     "url": "https://codeforces.com/contest/616/problem/D",
     "judge": "Codeforces",
     "level": 2,
-    "note": "Sama, tapi yang dicari segmen terpanjang.",
+    "note": "Sama, tetapi yang dicari segmen terpanjang.",
     "via": {
       "label": "USACO Guide: Sliding Window",
       "url": "https://usaco.guide/gold/sliding-window"

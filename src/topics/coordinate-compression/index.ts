@@ -8,17 +8,17 @@ const topic: Topic = {
   hook: 'Nilai sampai miliaran menjadi indeks kecil, tanpa mengubah urutannya.',
   idea: [
     'Seperti mengganti nilai ujian dengan peringkat. Dari peringkat saja kita masih tahu siapa di atas siapa, dan peringkat paling besar tidak melebihi banyaknya peserta.',
-    'Banyak struktur data butuh nilai sebagai indeks array. Array sepanjang 10⁹ tidak muat di memori, tapi kalau elemennya hanya 2·10⁵, nilai yang berbeda juga paling banyak 2·10⁵.',
+    'Banyak struktur data butuh nilai sebagai indeks array. Array sepanjang 10⁹ tidak muat di memori, tetapi jika elemennya hanya 2·10⁵, nilai yang berbeda juga paling banyak 2·10⁵.',
   ],
   cost: { time: 'O(n log n)', space: 'O(n)', why: 'Sekali mengurutkan, lalu satu binary search untuk tiap elemen.' },
   when: [
-    'Nilai atau koordinat sampai 10⁹, tapi banyaknya hanya sampai sekitar 10⁵.',
+    'Nilai atau koordinat sampai 10⁹, tetapi banyaknya hanya sampai sekitar 10⁵.',
     'Hanya urutannya yang penting, bukan besarnya selisih.',
     'Sebelum Fenwick tree, segment tree, atau prefix sum 2D yang memakai nilai sebagai indeks.',
   ],
   pitfalls: [
-    { title: 'Jarak ikut hilang', body: 'Setelah dikompres, selisih 1 bisa berarti 1 atau sejuta. Kalau soal meminta panjang atau luas, simpan nilai aslinya: s[peringkat].' },
-    { title: 'Lupa titik dari pertanyaan', body: 'Kalau pertanyaan memakai nilai yang tidak ada di array, masukkan juga nilai itu ke s, atau cari posisinya dengan lower_bound dan upper_bound.' },
+    { title: 'Jarak ikut hilang', body: 'Setelah dikompres, selisih 1 bisa berarti 1 atau sejuta. Jika soal meminta panjang atau luas, simpan nilai aslinya: s[peringkat].' },
+    { title: 'Lupa titik dari pertanyaan', body: 'Jika pertanyaan memakai nilai yang tidak ada di array, masukkan juga nilai itu ke s, atau cari posisinya dengan lower_bound dan upper_bound.' },
     { title: 'Ujung rentang tertutup', body: 'Untuk rentang [l, r] yang ikut menghitung r, simpan l dan r + 1. Tanpa itu, celah di antara dua rentang bisa lenyap.' },
   ],
   sources: [

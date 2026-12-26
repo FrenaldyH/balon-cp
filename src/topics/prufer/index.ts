@@ -10,7 +10,7 @@ const topic: Topic = {
     'Cabut daun dengan nomor terkecil, lalu tulis nomor tetangganya. Ulangi sampai tersisa dua simpul. Hasilnya n − 2 angka, dan dari angka itu tree-nya bisa dibangun kembali dengan tepat satu cara.',
     'Artinya menghitung tree sama dengan menghitung barisan. Ada n pilihan untuk masing-masing dari n − 2 angka, jadi ada n^(n−2) tree dengan simpul bernomor. Itu rumus Cayley.',
     'Simpul berderajat d muncul tepat d − 1 kali di kodenya. Jadi syarat tentang derajat menjadi syarat tentang banyaknya kemunculan, yang mudah dihitung dengan kombinatorika.',
-    'Kalau tidak semua sisi boleh dipakai, pakai teorema Kirchhoff: buat matriks derajat dikurangi ketetanggaan, buang satu baris dan satu kolom, lalu determinannya adalah banyak spanning tree.',
+    'Jika tidak semua sisi boleh dipakai, gunakan teorema Kirchhoff: buat matriks derajat dikurangi ketetanggaan, buang satu baris dan satu kolom, lalu determinannya adalah banyak spanning tree.',
   ],
   cost: { time: 'O(n log n), Kirchhoff O(n³)', space: 'O(n)', why: 'Tiap simpul masuk dan keluar dari set daun paling banyak sekali. Determinan memakai eliminasi Gauss.' },
   when: [
@@ -20,9 +20,9 @@ const topic: Topic = {
     'Membuat tree acak yang benar-benar merata untuk stress test: acak kodenya, lalu bangun.',
   ],
   pitfalls: [
-    { title: 'n = 1 dan n = 2', body: 'Kodenya kosong. Keduanya punya tepat satu tree, jadi tangani terpisah kalau rumusnya memakai n − 2.' },
-    { title: 'Menulis daunnya', body: 'Yang ditulis tetangganya. Kalau daunnya yang ditulis, tree-nya tidak bisa dibangun kembali.' },
-    { title: 'Determinan besar', body: 'Banyak spanning tree cepat melewati 10¹⁸. Biasanya diminta modulo prima, jadi pakai eliminasi modulo.' },
+    { title: 'n = 1 dan n = 2', body: 'Kodenya kosong. Keduanya punya tepat satu tree, jadi tangani terpisah jika rumusnya memakai n − 2.' },
+    { title: 'Menulis daunnya', body: 'Yang ditulis tetangganya. Jika daunnya yang ditulis, tree-nya tidak bisa dibangun kembali.' },
+    { title: 'Determinan besar', body: 'Banyak spanning tree cepat melewati 10¹⁸. Biasanya diminta modulo prima, jadi gunakan eliminasi modulo.' },
   ],
   sources: [
     { label: 'cp-algorithms: Prüfer code', url: 'https://cp-algorithms.com/graph/pruefer_code.html' },

@@ -4,7 +4,7 @@
     "url": "https://cses.fi/problemset/task/2192",
     "judge": "CSES",
     "level": 1,
-    "note": "Persis soal di panggung.",
+    "note": "Sama dengan soal pada visualisasi.",
     "via": {
       "label": "USACO Guide: Geometry Primitives",
       "url": "https://usaco.guide/plat/geo-pri"
@@ -15,7 +15,7 @@
     "url": "https://atcoder.jp/contests/abc296/tasks/abc296_g",
     "judge": "AtCoder ABC 296",
     "level": 2,
-    "note": "Poligon cembung dan banyak pertanyaan: pakai versi O(log n).",
+    "note": "Poligon cembung dan banyak pertanyaan: gunakan versi O(log n).",
     "via": {
       "label": "Pembahasan ABC 296 G (bahasa Jepang)",
       "url": "https://atcoder.jp/contests/abc296/editorial/6109"
@@ -62,7 +62,7 @@
     "url": "https://codeforces.com/gym/102482#G",
     "judge": "World Finals 2018 (Codeforces Gym)",
     "level": 6,
-    "note": "Titik diagram Voronoi hanya dihitung kalau ada di dalam poligon.",
+    "note": "Titik diagram Voronoi hanya dihitung jika ada di dalam poligon.",
     "via": {
       "label": "Sketsa solusi juri World Finals 2018",
       "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"

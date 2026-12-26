@@ -9,9 +9,9 @@ const PRIMES = [5, 7, 11, 13]
 const topic: Topic = {
   hook: 'Cara membagi di dunia modulo.',
   idea: [
-    'Di bilangan biasa, membagi dengan 4 sama dengan mengalikan dengan ¼. Modulo m tidak ada pecahan, tapi ada pengganti ¼: bilangan yang kalau dikalikan 4 bersisa 1. Itulah invers dari 4.',
-    'Invers ada kalau dan hanya kalau a dan m tidak punya faktor bersama. Untuk m prima, semua bilangan kecuali kelipatan m punya invers.',
-    'Ada tiga cara. Untuk m prima: a pangkat m − 2. Untuk m apa pun: extended Euclid. Untuk 1 sampai n sekaligus: rumus di panggung, yang menurunkan invers i dari invers m mod i.',
+    'Di bilangan biasa, membagi dengan 4 sama dengan mengalikan dengan ¼. Modulo m tidak ada pecahan, tetapi ada pengganti ¼: bilangan yang jika dikalikan 4 bersisa 1. Itulah invers dari 4.',
+    'Invers ada jika dan hanya jika a dan m tidak punya faktor bersama. Untuk m prima, semua bilangan kecuali kelipatan m punya invers.',
+    'Ada tiga cara. Untuk m prima: a pangkat m − 2. Untuk m apa pun: extended Euclid. Untuk 1 sampai n sekaligus: rumus pada visualisasi, yang menurunkan invers i dari invers m mod i.',
   ],
   cost: { time: 'O(n) untuk semua, O(log m) untuk satu', space: 'O(n)', why: 'Tiap invers dihitung dengan satu perkalian dari invers yang sudah ada.' },
   when: [
@@ -20,8 +20,8 @@ const topic: Topic = {
     'Membatalkan perkalian di prefix product atau hash.',
   ],
   pitfalls: [
-    { title: 'Modulus bukan prima', body: 'a^(m − 2) hanya benar untuk m prima. Untuk modulus lain pakai extended Euclid, dan periksa dulu apakah inversnya ada.' },
-    { title: 'Membagi dengan kelipatan modulus', body: 'Invers dari 0 tidak ada. Hati-hati kalau n di faktorial melebihi modulusnya.' },
+    { title: 'Modulus bukan prima', body: 'a^(m − 2) hanya benar untuk m prima. Untuk modulus lain gunakan extended Euclid, dan periksa dulu apakah inversnya ada.' },
+    { title: 'Membagi dengan kelipatan modulus', body: 'Invers dari 0 tidak ada. Hati-hati jika n di faktorial melebihi modulusnya.' },
     { title: 'Menghitung invers di dalam perulangan', body: 'Tiap pemanggilan berbiaya O(log m). Untuk 10⁷ pembagian, siapkan tabelnya lebih dulu.' },
   ],
   sources: [{ label: 'cp-algorithms: Modular inverse', url: 'https://cp-algorithms.com/algebra/module-inverse.html' }],
@@ -41,6 +41,6 @@ const topic: Topic = {
     if (!PRIMES.includes(p)) throw new Error(`Modulus: ${p} bukan bilangan prima. Pilih ${PRIMES.join(', ')}.`)
     return toPlay(inverseTable(p, parseInt1(raw.a, { name: 'Bilangan', min: 1, max: p - 1 })), String)
   },
-  quiz: 'Bilangan berapa yang kalau dikalikan dengannya bersisa 1?',
+  quiz: 'Bilangan berapa yang jika dikalikan dengannya bersisa 1?',
 }
 export default topic
