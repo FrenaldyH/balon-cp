@@ -45,7 +45,7 @@ export function* twoColors(n: number, edges: Edge[]): Generator<Step, number> {
     const [mine, other] = [LETTER[color.get(u)!], LETTER[1 - color.get(u)!]]
     const free = !color.has(v)
     return ask(
-      `Berikutnya sisi ${u}–${v}. ${free ? `${v} belum punya kelompok.` : `${v} sudah di ${LETTER[color.get(v)!]}.`} Apa yang terjadi?`,
+      `Berikutnya sisi ${u}-${v}. ${free ? `${v} belum punya kelompok.` : `${v} sudah di ${LETTER[color.get(v)!]}.`} Apa yang terjadi?`,
       free ? `${v} masuk ${other}` : color.get(v) === color.get(u) ? 'Bentrok, graf ini tidak bipartit' : 'Aman, lanjut',
       free ? [`${v} masuk ${mine}`, 'Bebas memilih'] : ['Bentrok, graf ini tidak bipartit', 'Aman, lanjut'],
       free ? `${u} di ${mine}, jadi tetangganya wajib di ${other}. Tidak ada pilihan lain.` : `${u} di ${mine} dan ${v} di ${LETTER[color.get(v)!]}: ${color.get(v) === color.get(u) ? 'sama, padahal bertetangga.' : 'berbeda, sesuai aturan.'}`,
@@ -70,11 +70,11 @@ export function* twoColors(n: number, edges: Edge[]): Generator<Step, number> {
         if (!(yield* paint(v, 1 - c))) return false
       } else if (color.get(v) !== c) {
         // Seen from the deeper end only. The other end would repeat the same check.
-        if (!isBelow(v, u)) yield show('check', `Sisi ${u}–${v}: ${LETTER[c]} dan ${LETTER[1 - c]}, berbeda. Aman.`, u, [u, v])
+        if (!isBelow(v, u)) yield show('check', `Sisi ${u}-${v}: ${LETTER[c]} dan ${LETTER[1 - c]}, berbeda. Aman.`, u, [u, v])
       } else {
         const cycle = [u]
         while (cycle[cycle.length - 1] !== v) cycle.push(parent.get(cycle[cycle.length - 1])!)
-        yield show('clash', `${u} dan ${v} bertetangga tapi sama-sama di ${LETTER[c]}. Siklus ${[...cycle, u].join('–')} panjangnya ${cycle.length}, ganjil, jadi tidak mungkin dua kelompok.`, u, cycle)
+        yield show('clash', `${u} dan ${v} bertetangga tapi sama-sama di ${LETTER[c]}. Siklus ${[...cycle, u].join('-')} panjangnya ${cycle.length}, ganjil, jadi tidak mungkin dua kelompok.`, u, cycle)
         return false
       }
     }

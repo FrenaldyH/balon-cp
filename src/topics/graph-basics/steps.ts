@@ -46,9 +46,9 @@ export function* buildGraph(n: number, edges: Edge[]): Generator<Step, number> {
   for (const [i, [u, v]] of edges.entries()) {
     adj[u].push(v)
     yield {
-      ...show('there', `Sisi ${u}–${v}: tulis ${v} di daftar milik ${u}.`, i, u),
+      ...show('there', `Sisi ${u}-${v}: tulis ${v} di daftar milik ${u}.`, i, u),
       ask: ask(
-        `Sisi ${u}–${v} tidak berarah. Apa lagi yang harus dicatat?`,
+        `Sisi ${u}-${v} tidak berarah. Apa lagi yang harus dicatat?`,
         `${u} di daftar ${v}`,
         [`${v} di daftar ${v}`, 'Tidak ada'],
         `Dari ${v} kita juga harus bisa berjalan ke ${u}. Tanpa catatan ini, sisinya menjadi jalan satu arah.`,

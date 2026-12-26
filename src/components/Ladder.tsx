@@ -65,7 +65,7 @@ export function ProblemTable<P extends Problem>({ groups, topics }: Props<P>) {
               <tr key={p.url} data-ac={done || undefined}>
                 <td className="status">
                   <button type="button" aria-pressed={done} aria-label={`${p.name}: sudah AC`} title={done ? 'Batalkan tanda AC' : 'Tandai sudah AC'} onClick={() => toggleAc(p.url)}>
-                    {done ? 'AC' : '–'}
+                    {done ? 'AC' : '-'}
                   </button>
                 </td>
                 <td>
