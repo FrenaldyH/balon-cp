@@ -1,5 +1,7 @@
 /** Home: the list of topics, one table per chapter. */
 import { useState } from 'react'
+import { Dots, Frequency } from '../components/Frequency.tsx'
+import { CONTESTS, FREQUENCIES } from '../contests.ts'
 import { CHAPTER_NAMES, CURRICULUM, entry, LEVEL_RANKS, LEVELS, levelOf } from '../curriculum.ts'
 import { useProgress } from '../progress.ts'
 import { usePageReady } from '../router.ts'
@@ -34,6 +36,19 @@ export function Home() {
         ))}
       </div>
 
+      <div className="often-key">
+        <p>
+          Frekuensi di {CONTESTS.length} kontes ICPC (<a href="#/sumber">metode</a>):
+        </p>
+        <ul>
+          {FREQUENCIES.map((name, i) => (
+            <li key={name}>
+              <Dots level={i} /> <span aria-hidden="true">{name}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
       <div className="chapters">
         {CHAPTER_NAMES.map((chapter) => {
           const all = CURRICULUM.filter((e) => e.chapter === chapter)
@@ -48,6 +63,7 @@ export function Home() {
                       <h2>{chapter}</h2>
                     </th>
                     <th className="level">Tingkat</th>
+                    <th className="often">Frekuensi</th>
                     <th className="solved">AC</th>
                   </tr>
                 </thead>
@@ -62,6 +78,9 @@ export function Home() {
                         </td>
                         <td className="level" data-rank={LEVEL_RANKS[levelOf(e.id)]}>
                           {LEVELS[levelOf(e.id)]}
+                        </td>
+                        <td className="often">
+                          <Frequency id={e.id} />
                         </td>
                         <td className="solved" data-some={done > 0 || undefined}>
                           {total ? `${done}/${total}` : ''}

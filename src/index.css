@@ -276,6 +276,9 @@ footer a {
 .page > p {
   max-width: 76ch;
 }
+.page > section > ul {
+  padding-left: 1.3rem;
+}
 
 /* Tables of topics and problems */
 .list {
@@ -302,6 +305,32 @@ footer a {
 }
 .list .level {
   width: 6.2rem;
+}
+.list .often {
+  width: 5.6rem;
+}
+.dots {
+  display: inline-flex;
+  gap: 3px;
+}
+.dots i {
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--edge);
+  border-radius: 50%;
+}
+.dots i[data-on] {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.often-key,
+.often-key ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.1rem;
+  list-style: none;
+  font-size: 0.9rem;
+  color: var(--soft);
 }
 .list .solved {
   width: 3.6rem;
@@ -358,6 +387,30 @@ footer a {
 }
 .chapters tr > * {
   vertical-align: middle;
+}
+/* Four columns fit a phone only with less air around them. */
+@media (max-width: 560px) {
+  .chapters .list :is(th, td) {
+    width: auto;
+    padding-inline: 0.35rem;
+    font-size: 0.9rem;
+  }
+  .chapters td:first-child {
+    padding: 0 !important;
+  }
+  .chapters :is(th, td):first-child {
+    overflow-wrap: anywhere;
+  }
+  .chapters td:first-child a {
+    padding-inline: 0.35rem;
+  }
+  .chapters .dots {
+    gap: 2px;
+  }
+  .chapters .dots i {
+    width: 8px;
+    height: 8px;
+  }
 }
 
 /* Problems */

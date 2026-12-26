@@ -29,6 +29,7 @@ Butuh Node.js dan pnpm. `pnpm test:cpp` juga butuh `g++`.
 ```text
 src/
   curriculum.ts        133 topik: bab, tingkat, prasyarat
+  contests.ts          topik tiap soal di kontes ICPC, dasar kolom Frekuensi
   engine/              tipe data, pemutar langkah, pembaca input
   stage/               panggung: array, graf, tree, grid, bidang, teks, tabel
   topics/<id>/         satu folder per topik
@@ -67,6 +68,11 @@ Folder baru terbaca otomatis. Setelah itu jalankan `pnpm lint`, `pnpm test`, `pn
 - `level` 1 sampai 6: pengenalan, variasi, gabungan, sulit, ICPC Regional, ICPC World Finals. Tingkatnya relatif terhadap topik, bukan rating.
 - `via` adalah halaman yang menyatakan soal itu memakai topik tersebut. Tanpa halaman seperti itu, soalnya tidak dimasukkan.
 - Tingkat yang tidak punya soal terbukti dibiarkan kosong. Halaman akan menampilkan "Belum ada soal terverifikasi untuk tingkat ini."
+
+### Aturan frekuensi
+
+- `src/contests.ts` memuat setiap soal dari kontes yang punya pembahasan dari panitia atau juri, beserta topik yang dipakai pembahasannya. Frekuensi dihitung dari sana.
+- Untuk menambah kontes, masukkan semua soalnya, bukan hanya yang cocok dengan sebuah topik. Jika tidak, hitungannya condong.
 
 ## Menerbitkan
 

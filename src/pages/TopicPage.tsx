@@ -1,8 +1,10 @@
 /** One topic, laid out like a reference page: topic list on the left, stage first, then short sections. */
 import { useEffect, useRef, useState } from 'react'
+import { Frequency } from '../components/Frequency.tsx'
 import { Out, ProblemTable } from '../components/Ladder.tsx'
 import { Sidebar } from '../components/Sidebar.tsx'
 import { Warmup } from '../components/Warmup.tsx'
+import { appearances, CONTESTS, FREQUENCIES, frequencyOf } from '../contests.ts'
 import { CURRICULUM, entry, LEVEL_RANKS, LEVELS, levelOf, nextOf, PRACTICE_LEVELS, type Entry } from '../curriculum.ts'
 import type { Raw, Topic } from '../engine/types.ts'
 import { save } from '../progress.ts'
@@ -62,6 +64,25 @@ function Related({ list }: { list: Entry[] }) {
   ))
 }
 
+/** The contests behind the frequency, each linked to its analysis. */
+function Appearances({ id }: { id: string }) {
+  if (id === 'complexity') return <p>Berlaku untuk semua soal, karena setiap soal memiliki batas waktu.</p>
+  const list = appearances(id)
+  if (!list.length) return <p>Tidak tercatat di {CONTESTS.length} kontes yang dianalisis. Topik ini tetap dapat muncul di kontes lain.</p>
+  return (
+    <p>
+      Digunakan di {list.length} dari {CONTESTS.length} kontes yang dianalisis:{' '}
+      {list.map((c, i) => (
+        <span key={c.name}>
+          {i > 0 && ', '}
+          <Out href={c.url}>{c.name}</Out> ({c.letters.join(', ')})
+        </span>
+      ))}
+      .
+    </p>
+  )
+}
+
 function Body({ id, topic }: { id: string; topic: Topic }) {
   const [raw, setRaw] = useState<Raw>(() => startInput(topic))
   const stage = useRef<HTMLDivElement>(null)
@@ -83,6 +104,12 @@ function Body({ id, topic }: { id: string; topic: Topic }) {
         <div>
           <dt>Tingkat</dt>
           <dd data-rank={LEVEL_RANKS[levelOf(id)]}>{LEVELS[levelOf(id)]}</dd>
+        </div>
+        <div>
+          <dt>Frekuensi ICPC</dt>
+          <dd>
+            <Frequency id={id} /> <span aria-hidden="true">{FREQUENCIES[frequencyOf(id)]}</span>
+          </dd>
         </div>
         <div>
           <dt>Waktu</dt>
@@ -143,6 +170,11 @@ function Body({ id, topic }: { id: string; topic: Topic }) {
       <section>
         <h2>Latihan singkat</h2>
         <Warmup topic={topic} onShow={show} />
+      </section>
+
+      <section>
+        <h2>Kemunculan di kontes ICPC</h2>
+        <Appearances id={id} />
       </section>
 
       <section>

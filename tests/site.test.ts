@@ -1,6 +1,7 @@
 /** Checks that hold for every topic, so a new one is covered as soon as its folder exists. */
 import { readFileSync } from 'node:fs'
 import { describe, expect, test } from 'vitest'
+import { appearances, CONTESTS, FREQUENCIES, frequencyOf } from '../src/contests.ts'
 import { CURRICULUM, entry, levelOf } from '../src/curriculum.ts'
 import { parseCode } from '../src/engine/code.ts'
 import type { Problem, Step, Topic } from '../src/engine/types.ts'
@@ -80,5 +81,34 @@ describe.each(Object.entries(topics))('%s', (path, topic) => {
       // POJ has no https.
       for (const url of [p.url, p.via.url]) expect(url).toMatch(/^(https:\/\/|http:\/\/poj\.org\/)/)
     }
+  })
+})
+
+describe('contest frequency', () => {
+  test('contests only name topics that exist, once per problem', () => {
+    for (const c of CONTESTS)
+      for (const [letter, text] of Object.entries(c.problems)) {
+        const ids = text.split(' ').filter(Boolean)
+        for (const id of ids) expect(entry(id), `${c.name} ${letter}: ${id}`).toBeDefined()
+        expect(new Set(ids).size).toBe(ids.length)
+      }
+  })
+  test('every practice problem from a listed contest is counted for its topic', () => {
+    for (const [path, list] of Object.entries(problems)) {
+      const id = path.split('/').at(-2)!
+      if (id === 'complexity') continue
+      for (const p of list) {
+        const contest = CONTESTS.find((c) => p.judge.startsWith(c.name))
+        if (contest) expect(appearances(id).map((c) => c.name), `${id}: ${p.name}`).toContain(contest.name)
+      }
+    }
+  })
+  test('the label follows the number of contests', () => {
+    const at = (id: string) => [appearances(id).length, FREQUENCIES[frequencyOf(id)]]
+    expect(at('greedy')[1]).toBe('Sangat sering')
+    expect(at('wavelet')).toEqual([0, 'Tidak tercatat'])
+    expect(at('hld')).toEqual([1, 'Jarang'])
+    const sorted = CURRICULUM.filter((e) => e.id !== 'complexity').toSorted((a, b) => appearances(a.id).length - appearances(b.id).length)
+    expect(sorted.map((e) => frequencyOf(e.id))).toEqual(sorted.map((e) => frequencyOf(e.id)).toSorted())
   })
 })

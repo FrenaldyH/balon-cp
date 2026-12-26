@@ -1,5 +1,6 @@
 /** Where the facts and problems come from, and under which licence. */
 import { Out } from '../components/Ladder.tsx'
+import { CONTESTS } from '../contests.ts'
 import { usePageReady } from '../router.ts'
 
 const SOURCES = [
@@ -45,6 +46,25 @@ export function Sources() {
         {list(SOURCES)}
         <p className="soft">
           Setiap soal mencantumkan halaman yang mengaitkannya dengan topik itu. Nama dan rating Codeforces diperiksa pada 26 Desember 2026; rating dapat berubah.
+        </p>
+      </section>
+      <section>
+        <h2>Metode frekuensi</h2>
+        <p>
+          Frekuensi dihitung dari {CONTESTS.reduce((n, c) => n + Object.keys(c.problems).length, 0)} soal di {CONTESTS.length} kontes ICPC yang memiliki
+          pembahasan dari panitia atau juri: Jakarta 2021 sampai 2025, Asia Pacific Championship 2024 sampai 2026, dan {CONTESTS.filter((c) => c.name.startsWith('World')).length} World
+          Finals antara 2011 dan 2025. Topik dihitung sekali per kontes.
+        </p>
+        <ul>
+          <li>Sangat sering: lebih dari 40% kontes.</li>
+          <li>Sering: lebih dari 20% sampai 40%.</li>
+          <li>Kadang: lebih dari 10% sampai 20%.</li>
+          <li>Jarang: paling banyak 10%.</li>
+          <li>Tidak tercatat: tidak ditemukan di kontes tersebut, tetapi tetap dapat muncul di kontes lain.</li>
+        </ul>
+        <p className="soft">
+          Pengelompokan topik dilakukan oleh penyusun situs berdasarkan pembahasan tiap soal. Teknik pendukung yang tidak disebut dalam pembahasan tidak terhitung,
+          sehingga topik dasar dapat lebih sering muncul daripada yang tertulis.
         </p>
       </section>
       <section>
