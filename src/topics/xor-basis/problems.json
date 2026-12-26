@@ -1,0 +1,139 @@
+[
+  {
+    "name": "Maximum Xor Subset",
+    "url": "https://cses.fi/problemset/task/3191",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3191"
+    }
+  },
+  {
+    "name": "Number of Subset Xors",
+    "url": "https://cses.fi/problemset/task/3211",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Ada berapa hasil XOR yang berbeda?",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3211"
+    }
+  },
+  {
+    "name": "【模板】线性基",
+    "url": "https://www.luogu.com.cn/problem/P3812",
+    "judge": "Luogu P3812",
+    "level": 1,
+    "note": "XOR terbesar dengan angka sampai 2⁵⁰. Pakai long long.",
+    "via": {
+      "label": "OI Wiki: Linear basis",
+      "url": "https://oi-wiki.org/math/linear-algebra/basis/"
+    }
+  },
+  {
+    "name": "Xor Closure",
+    "url": "https://csacademy.com/contest/archive/task/xor-closure/statement",
+    "judge": "CS Academy",
+    "level": 1,
+    "note": "Berapa angka yang harus ditambah supaya XOR tiap pasangan ada di himpunan?",
+    "via": {
+      "label": "USACO Guide: XOR Basis",
+      "url": "https://usaco.guide/adv/xor-basis"
+    }
+  },
+  {
+    "name": "Xor Sum 3",
+    "url": "https://atcoder.jp/contests/abc141/tasks/abc141_f",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Bagi menjadi dua kelompok dengan jumlah XOR terbesar. Bit yang jumlahnya ganjil sudah pasti.",
+    "via": {
+      "label": "USACO Guide: XOR Basis",
+      "url": "https://usaco.guide/adv/xor-basis"
+    }
+  },
+  {
+    "name": "XOR Battle",
+    "url": "https://atcoder.jp/contests/agc045/tasks/agc045_a",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Permainan yang dibaca dari belakang, sambil mengisi basis.",
+    "via": {
+      "label": "USACO Guide: XOR Basis",
+      "url": "https://usaco.guide/adv/xor-basis"
+    }
+  },
+  {
+    "name": "K Subset Xors",
+    "url": "https://cses.fi/problemset/task/3192",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Hasil XOR terkecil ke-1 sampai ke-k. Bersihkan basis dulu supaya bisa dihitung seperti biner.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3192"
+    }
+  },
+  {
+    "name": "(Zero XOR Subset)-less",
+    "url": "https://codeforces.com/contest/1101/problem/G",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Potong menjadi bagian sebanyak mungkin tanpa XOR nol. Prefix XOR masuk ke basis.",
+    "via": {
+      "label": "USACO Guide: XOR Basis",
+      "url": "https://usaco.guide/adv/xor-basis"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "The Tree Has Fallen!",
+    "url": "https://codeforces.com/contest/1778/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "XOR terbesar di dalam subtree, untuk akar yang bisa berganti.",
+    "via": {
+      "label": "USACO Guide: XOR Basis",
+      "url": "https://usaco.guide/adv/xor-basis"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "Ivan and Burgers",
+    "url": "https://codeforces.com/contest/1100/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "XOR terbesar di sebuah rentang. Simpan basis yang isinya paling baru.",
+    "via": {
+      "label": "USACO Guide: XOR Basis",
+      "url": "https://usaco.guide/adv/xor-basis"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "Chiori and Doll Picking (easy version)",
+    "url": "https://codeforces.com/contest/1336/problem/E1",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Hitung hasil menurut banyak bit yang menyala. Basis kecil dan basis besar dikerjakan berbeda.",
+    "via": {
+      "label": "USACO Guide: XOR Basis",
+      "url": "https://usaco.guide/adv/xor-basis"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "XOR Operations",
+    "url": "https://codeforces.com/contest/1938/problem/L",
+    "judge": "ICPC Asia Pacific Championship 2024",
+    "level": 5,
+    "note": "Banyak hasil akhir setelah operasi XOR berpasangan. Jawabannya 2 pangkat rank.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2024",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2024-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2800
+  }
+]

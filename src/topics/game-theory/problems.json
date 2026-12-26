@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Stick Game",
+    "url": "https://cses.fi/problemset/task/1729",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Satu tumpukan dan daftar langkah. Cukup menang atau kalah.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1729"
+    }
+  },
+  {
+    "name": "Nim Game I",
+    "url": "https://cses.fi/problemset/task/1730",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Nim biasa.",
+    "via": {
+      "label": "USACO Guide: Game Theory",
+      "url": "https://usaco.guide/adv/game-theory"
+    }
+  },
+  {
+    "name": "Stair Game",
+    "url": "https://cses.fi/problemset/task/1099",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Batu turun tangga. Hanya anak tangga tertentu yang berpengaruh.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1099"
+    }
+  },
+  {
+    "name": "Grundy's Game",
+    "url": "https://cses.fi/problemset/task/2207",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Satu tumpukan dipecah menjadi dua yang tidak sama. Angka Grundy, dan pola untuk n besar.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2207"
+    }
+  },
+  {
+    "name": "Interval Game 2",
+    "url": "https://atcoder.jp/contests/abc206/tasks/abc206_f",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Memilih selang yang tidak bertumpuk. Tiap langkah memecah permainan menjadi dua.",
+    "via": {
+      "label": "USACO Guide: Game Theory",
+      "url": "https://usaco.guide/adv/game-theory"
+    }
+  },
+  {
+    "name": "Game of Stones",
+    "url": "https://codeforces.com/contest/768/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Nim, tapi jumlah yang sama tidak boleh diambil dua kali dari satu tumpukan.",
+    "via": {
+      "label": "USACO Guide: Game Theory",
+      "url": "https://usaco.guide/adv/game-theory"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Game on Tree",
+    "url": "https://atcoder.jp/contests/agc017/tasks/agc017_d",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Memotong sisi pohon. Angka Grundy sebuah simpul dihitung dari anak-anaknya.",
+    "via": {
+      "label": "USACO Guide: Game Theory",
+      "url": "https://usaco.guide/adv/game-theory"
+    }
+  },
+  {
+    "name": "Arpa and a game with Mojtaba",
+    "url": "https://codeforces.com/contest/850/problem/C",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Pangkat prima dibagi bersama-sama. Tiap prima adalah permainan sendiri, dengan keadaan berupa bitmask.",
+    "via": {
+      "label": "USACO Guide: Game Theory",
+      "url": "https://usaco.guide/adv/game-theory"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "K. White-Black Tree",
+    "url": "https://qoj.ac/contest/989#K",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Kelompokkan simpul putih menurut tingginya. Semua genap berarti kalah.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "H. Grid Game",
+    "url": "https://qoj.ac/contest/1109#H",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Hanya sel buntu yang berpengaruh, dan jawabannya Nim.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "Grid Game 2",
+    "url": "https://codeforces.com/contest/1906/problem/G",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Membalik warna adalah permainan yang terpisah untuk tiap sel hitam. Cari pola angka Grundy-nya.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "Grid Game 3-angle",
+    "url": "https://codeforces.com/contest/2045/problem/F",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Nim dengan batas K, dikelompokkan menurut sisa baris.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 3000
+  },
+  {
+    "name": "B. Blackboard Game",
+    "url": "https://github.com/icpcarchive/icpcarchive.github.io/blob/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-problems.pdf#B",
+    "judge": "World Finals 2025 (naskah soal, PDF)",
+    "level": 6,
+    "note": "Permainan di graf: yang menang ditentukan oleh pasangan terbanyak (maximum matching).",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-ICPC-Solutions.pdf"
+    }
+  }
+]

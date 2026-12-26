@@ -1,0 +1,115 @@
+[
+  {
+    "name": "ETF - Euler Totient Function",
+    "url": "https://www.spoj.com/problems/ETF",
+    "judge": "SPOJ",
+    "level": 1,
+    "note": "Persis kode di halaman ini, untuk banyak n.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    }
+  },
+  {
+    "name": "Irreducable Basic Fractions",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1120",
+    "judge": "UVa 10179",
+    "level": 1,
+    "note": "Banyak pecahan sederhana dengan penyebut n.",
+    "via": {
+      "label": "cp-algorithms: Euler's totient function",
+      "url": "https://cp-algorithms.com/algebra/phi-function.html"
+    }
+  },
+  {
+    "name": "Relatives",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1240",
+    "judge": "UVa 10299",
+    "level": 1,
+    "note": "Soal yang sama, dengan n sampai 10⁹. Perhatikan n = 1.",
+    "via": {
+      "label": "cp-algorithms: Euler's totient function",
+      "url": "https://cp-algorithms.com/algebra/phi-function.html"
+    }
+  },
+  {
+    "name": "Enumerating Rational Numbers",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2302",
+    "judge": "UVa 11327",
+    "level": 2,
+    "note": "Pecahan ke-k. Prefix sum dari φ, lalu cari di dalam satu penyebut.",
+    "via": {
+      "label": "cp-algorithms: Euler's totient function",
+      "url": "https://cp-algorithms.com/algebra/phi-function.html"
+    }
+  },
+  {
+    "name": "GCD",
+    "url": "https://www.luogu.com.cn/problem/P2568",
+    "judge": "Luogu P2568",
+    "level": 2,
+    "note": "Pasangan yang FPB-nya prima. Kelompokkan menurut FPB.",
+    "via": {
+      "label": "OI Wiki: Euler totient",
+      "url": "https://oi-wiki.org/math/number-theory/euler-totient/"
+    }
+  },
+  {
+    "name": "GCDEX - GCD Extreme",
+    "url": "https://www.spoj.com/problems/GCDEX",
+    "judge": "SPOJ",
+    "level": 3,
+    "note": "Jumlah FPB semua pasangan, untuk banyak n. Saring dulu, jawab kemudian.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    }
+  },
+  {
+    "name": "Small GCD",
+    "url": "https://codeforces.com/contest/1900/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Jumlah FPB dari tiga angka. Urutkan, lalu pecah FPB menjadi jumlah φ dari pembaginya.",
+    "via": {
+      "label": "cp-algorithms: Euler's totient function",
+      "url": "https://cp-algorithms.com/algebra/phi-function.html"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "LCM Sum",
+    "url": "https://www.spoj.com/problems/LCMSUM",
+    "judge": "SPOJ",
+    "level": 3,
+    "note": "Jumlah KPK(i, n). Kelompokkan i menurut FPB-nya dengan n.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    }
+  },
+  {
+    "name": "The Holmes Children",
+    "url": "https://codeforces.com/contest/776/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Soal cerita yang ternyata φ diulang berkali-kali. Berapa kali sampai menjadi 1?",
+    "via": {
+      "label": "cp-algorithms: Euler's totient function",
+      "url": "https://cp-algorithms.com/algebra/phi-function.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Power Tower",
+    "url": "https://codeforces.com/contest/906/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Menara pangkat dengan modulus: turunkan modulus menjadi φ di tiap tingkat.",
+    "via": {
+      "label": "cp-algorithms: Euler's totient function",
+      "url": "https://cp-algorithms.com/algebra/phi-function.html"
+    },
+    "rating": 2700
+  }
+]

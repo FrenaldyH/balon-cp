@@ -1,0 +1,69 @@
+[
+  {
+    "name": "最小圆覆盖",
+    "url": "https://www.luogu.com.cn/problem/P1742",
+    "judge": "Luogu P1742",
+    "level": 1,
+    "note": "Persis kode di halaman ini.",
+    "via": {
+      "label": "OI Wiki: Smallest enclosing circle",
+      "url": "https://oi-wiki.org/geometry/smallest-enclosing-circle/"
+    }
+  },
+  {
+    "name": "Minimum Enclosing Circle",
+    "url": "https://judge.yosupo.jp/problem/minimum_enclosing_circle",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Tentukan titik mana yang tepat di tepi. Butuh hitungan tanpa pembulatan.",
+    "via": {
+      "label": "cp-algorithms: Minimum enclosing circle",
+      "url": "https://cp-algorithms.com/geometry/enclosing-circle.html"
+    }
+  },
+  {
+    "name": "Aliens",
+    "url": "https://www.spoj.com/problems/ALIENS/",
+    "judge": "SPOJ (BOI 2002)",
+    "level": 2,
+    "note": "Satu lingkaran untuk banyak titik, sampai 100.000.",
+    "via": {
+      "label": "cp-algorithms: Minimum enclosing circle",
+      "url": "https://cp-algorithms.com/geometry/enclosing-circle.html"
+    }
+  },
+  {
+    "name": "Enclose All",
+    "url": "https://atcoder.jp/contests/abc151/tasks/abc151_f",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Paling banyak 50 titik. Pembahasannya memakai binary search jari-jari dan titik potong lingkaran.",
+    "via": {
+      "label": "Pembahasan ABC 151 F",
+      "url": "https://img.atcoder.jp/abc151/editorial.pdf"
+    }
+  },
+  {
+    "name": "[POI 2011] WYK-Plot",
+    "url": "https://www.luogu.com.cn/problem/P3517",
+    "judge": "Luogu P3517",
+    "level": 3,
+    "note": "Bagi titik yang berurutan menjadi m kelompok, dan kecilkan jari-jari terbesarnya.",
+    "via": {
+      "label": "OI Wiki: Smallest enclosing circle",
+      "url": "https://oi-wiki.org/geometry/smallest-enclosing-circle/"
+    }
+  },
+  {
+    "name": "Gena and Second Distance",
+    "url": "https://codeforces.com/contest/442/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Lingkaran terbesar yang boleh memuat paling banyak k titik. Urutan acak juga kuncinya di sini.",
+    "via": {
+      "label": "OI Wiki: Random incremental",
+      "url": "https://oi-wiki.org/geometry/random-incremental/"
+    },
+    "rating": 3100
+  }
+]

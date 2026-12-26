@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Distributing Apples",
+    "url": "https://cses.fi/problemset/task/1716",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Stars and bars persis seperti di penjelasan.",
+    "via": {
+      "label": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    }
+  },
+  {
+    "name": "Bracket Sequences I",
+    "url": "https://cses.fi/problemset/task/2064",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Bilangan Catalan ke-n/2.",
+    "via": {
+      "label": "USACO Guide: Catalan Numbers",
+      "url": "https://usaco.guide/adv/catalan"
+    }
+  },
+  {
+    "name": "Safe Salutations",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=932",
+    "judge": "UVa 991",
+    "level": 1,
+    "note": "Berjabat tangan di meja bundar tanpa ada yang bersilangan.",
+    "via": {
+      "label": "cp-algorithms: Catalan numbers",
+      "url": "https://cp-algorithms.com/combinatorics/catalan-numbers.html"
+    }
+  },
+  {
+    "name": "Kyoya and Colored Balls",
+    "url": "https://codeforces.com/contest/553/problem/A",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Bola terakhir tiap warna harus berurutan. Kombinasi satu warna demi satu warna.",
+    "via": {
+      "label": "cp-algorithms: Stars and bars",
+      "url": "https://cp-algorithms.com/combinatorics/stars_and_bars.html"
+    },
+    "rating": 1500
+  },
+  {
+    "name": "Two Arrays",
+    "url": "https://codeforces.com/contest/1288/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Dua barisan naik dan turun digabung menjadi satu barisan. Lalu stars and bars.",
+    "via": {
+      "label": "cp-algorithms: Stars and bars",
+      "url": "https://cp-algorithms.com/combinatorics/stars_and_bars.html"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Skyline",
+    "url": "https://www.spoj.com/problems/SKYLINE/",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Banyak bentuk deretan gedung. Tetap Catalan, dengan cerita lain.",
+    "via": {
+      "label": "cp-algorithms: Catalan numbers",
+      "url": "https://cp-algorithms.com/combinatorics/catalan-numbers.html"
+    }
+  },
+  {
+    "name": "Bracket Sequences II",
+    "url": "https://cses.fi/problemset/task/2187",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Sebagian kurung sudah ditulis. Refleksi yang sama, dengan titik awal yang lain.",
+    "via": {
+      "label": "USACO Guide: Catalan Numbers",
+      "url": "https://usaco.guide/adv/catalan"
+    }
+  },
+  {
+    "name": "Array",
+    "url": "https://codeforces.com/contest/57/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Barisan yang hanya naik atau hanya turun. Awas menghitung yang rata dua kali.",
+    "via": {
+      "label": "cp-algorithms: Stars and bars",
+      "url": "https://cp-algorithms.com/combinatorics/stars_and_bars.html"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "One-Dimensional Puzzle",
+    "url": "https://codeforces.com/contest/1931/problem/G",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Potongan puzzle dalam satu baris. Dua jenis disisipkan dengan stars and bars.",
+    "via": {
+      "label": "cp-algorithms: Stars and bars",
+      "url": "https://cp-algorithms.com/combinatorics/stars_and_bars.html"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Balanced Subsequences",
+    "url": "https://codeforces.com/contest/1924/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Banyak barisan dengan potongan sah terpanjang tepat k pasang. Refleksi terhadap garis lain.",
+    "via": {
+      "label": "USACO Guide: Catalan Numbers",
+      "url": "https://usaco.guide/adv/catalan"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "J. Feeder Robot",
+    "url": "https://qoj.ac/contest/989#J",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Berapa cara pelet terbagi kalau robotnya hanya bisa bergeser satu kandang. Stars and bars dengan batas bawah.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  }
+]
