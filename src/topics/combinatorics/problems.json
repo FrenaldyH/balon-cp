@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Binomial Coefficients",
+    "url": "https://cses.fi/problemset/task/1079",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    }
+  },
+  {
+    "name": "Creating Strings II",
+    "url": "https://cses.fi/problemset/task/1715",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Susunan huruf dengan huruf kembar.",
+    "via": {
+      "label": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    }
+  },
+  {
+    "name": "Distributing Apples",
+    "url": "https://cses.fi/problemset/task/1716",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Stars and bars: C(n + m − 1, m − 1).",
+    "via": {
+      "label": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    }
+  },
+  {
+    "name": "Close Tuples (hard version)",
+    "url": "https://codeforces.com/contest/1462/problem/E2",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Urutkan, tentukan yang terkecil, lalu pilih sisanya dari yang masih dekat.",
+    "via": {
+      "label": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Strivore",
+    "url": "https://atcoder.jp/contests/abc171/tasks/abc171_f",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Hitung menurut kemunculan paling kiri supaya tidak ada yang terhitung dua kali.",
+    "via": {
+      "label": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    }
+  },
+  {
+    "name": "Placing Jinas",
+    "url": "https://codeforces.com/contest/1696/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Banyak langkah ke tiap sel adalah sel segitiga Pascal, dan jumlahnya bisa dirapatkan.",
+    "via": {
+      "label": "cp-algorithms: Binomial coefficients",
+      "url": "https://cp-algorithms.com/combinatorics/binomial-coefficients.html"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Help Yourself",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1018",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Untuk tiap ruas, berapa subset yang membuat ruas itu mengawali bagian baru?",
+    "via": {
+      "label": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    }
+  },
+  {
+    "name": "J. Feeder Robot",
+    "url": "https://qoj.ac/contest/989#J",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Deret kombinasi dengan bawah yang sama dirapatkan menjadi selisih dua suku.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "D. Gem Island",
+    "url": "https://codeforces.com/gym/102482#D",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Semua pembagian akhir sama mungkin, jadi tinggal menghitung banyaknya.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]

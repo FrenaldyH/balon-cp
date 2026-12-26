@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Counting Divisors",
+    "url": "https://cses.fi/problemset/task/1713",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, untuk banyak bilangan. Siapkan faktor prima terkecil.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    }
+  },
+  {
+    "name": "Div Game",
+    "url": "https://atcoder.jp/contests/abc169/tasks/abc169_d",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Tiap pangkat e dipecah menjadi 1 + 2 + 3 + …",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    }
+  },
+  {
+    "name": "Common Divisors",
+    "url": "https://cses.fi/problemset/task/1081",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Jangan faktorkan: hitung untuk tiap d, berapa kelipatannya yang ada.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    }
+  },
+  {
+    "name": "Orac and LCM",
+    "url": "https://codeforces.com/contest/1349/problem/A",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Untuk tiap prima, yang menentukan hanya pangkat terkecil kedua.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Power Products",
+    "url": "https://codeforces.com/contest/1225/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Simpan pangkat modulo k. Tiap bilangan punya tepat satu pasangan bentuk.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "The Number of Pairs",
+    "url": "https://codeforces.com/contest/1499/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Ubah persamaannya menjadi syarat pada FPB, lalu hitung faktor prima berbeda.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "F. Not One",
+    "url": "https://qoj.ac/contest/989#F",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Untuk tiap prima, cari komponen terbesar yang semua nilainya habis dibagi prima itu.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "Forming Groups",
+    "url": "https://codeforces.com/contest/1938/problem/F",
+    "judge": "ICPC Asia Pacific Championship 2024",
+    "level": 5,
+    "note": "Banyak kelompok yang perlu dicoba hanya faktor prima dari n.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2024",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2024-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "D. Factors",
+    "url": "https://codeforces.com/gym/101208#D",
+    "judge": "World Finals 2013 (Codeforces Gym)",
+    "level": 6,
+    "note": "Banyak susunan faktor prima = koefisien multinomial. Cari bilangan terkecil yang memberi hasil itu.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2013",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2013-ICPC-World-Finals/finals2013solutions.pdf"
+    }
+  }
+]

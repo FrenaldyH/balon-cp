@@ -1,0 +1,81 @@
+[
+  {
+    "name": "Greatest Common Divisor",
+    "url": "https://csacademy.com/contest/archive/task/gcd/",
+    "judge": "CS Academy",
+    "level": 1,
+    "note": "Hanya FPB dari dua bilangan.",
+    "via": {
+      "label": "cp-algorithms: Euclidean algorithm",
+      "url": "https://cp-algorithms.com/algebra/euclid-algorithm.html"
+    }
+  },
+  {
+    "name": "Two Divisors",
+    "url": "https://codeforces.com/contest/1916/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Diketahui dua pembagi terbesar. Kapan jawabannya KPK, dan kapan tidak?",
+    "via": {
+      "label": "cp-algorithms: Euclidean algorithm",
+      "url": "https://cp-algorithms.com/algebra/euclid-algorithm.html"
+    },
+    "rating": 1000
+  },
+  {
+    "name": "S = 1",
+    "url": "https://atcoder.jp/contests/abc340/tasks/abc340_f",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Luas segitiga menjadi persamaan a·x + b·y = c. Extended Euclid langsung.",
+    "via": {
+      "label": "USACO Guide: Extended Euclidean Algorithm",
+      "url": "https://usaco.guide/adv/extend-euclid"
+    }
+  },
+  {
+    "name": "Crucial Equation",
+    "url": "https://www.spoj.com/problems/CEQU",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Hanya ditanya apakah a·x + b·y = c punya jawaban.",
+    "via": {
+      "label": "USACO Guide: Extended Euclidean Algorithm",
+      "url": "https://usaco.guide/adv/extend-euclid"
+    }
+  },
+  {
+    "name": "Euclid Problem",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1045",
+    "judge": "UVa 10104",
+    "level": 3,
+    "note": "Cari x dan y, dengan syarat pasangan yang paling kecil.",
+    "via": {
+      "label": "cp-algorithms: Extended Euclidean algorithm",
+      "url": "https://cp-algorithms.com/algebra/extended-euclid-algorithm.html"
+    }
+  },
+  {
+    "name": "F. Doubled GCD",
+    "url": "https://qoj.ac/contest/1109#F",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "FPB semua kartu, ditambah faktor 2 yang bisa dikumpulkan.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "Grid Game 2",
+    "url": "https://codeforces.com/contest/1906/problem/G",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Yang dihitung ganjil atau genapnya banyak persegi, dengan rekursi seperti Euclid.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2900
+  }
+]

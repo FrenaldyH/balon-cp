@@ -1,0 +1,82 @@
+[
+  {
+    "name": "System of Linear Equations",
+    "url": "https://cses.fi/problemset/task/3154",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, dengan modulus besar.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3154"
+    }
+  },
+  {
+    "name": "System of Linear Equations",
+    "url": "https://judge.yosupo.jp/problem/system_of_linear_equations",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Tulis juga semua arah bebas kalau jawabannya tidak tunggal.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/system_of_linear_equations"
+    }
+  },
+  {
+    "name": "Determinant of Matrix",
+    "url": "https://judge.yosupo.jp/problem/matrix_det",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Kalikan semua pivot. Tukar baris membalik tandanya.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/matrix_det"
+    }
+  },
+  {
+    "name": "Central Heating",
+    "url": "https://acm.timus.ru/problem.aspx?space=1&num=1042",
+    "judge": "Timus 1042",
+    "level": 2,
+    "note": "Persamaan modulo 2: tiap katup dibuka atau tidak.",
+    "via": {
+      "label": "cp-algorithms: Gauss method",
+      "url": "https://cp-algorithms.com/linear_algebra/linear-system-gauss.html"
+    }
+  },
+  {
+    "name": "Vasya and Shifts",
+    "url": "https://codeforces.com/contest/832/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Modulo 5, dengan banyak pertanyaan. Eliminasinya dikerjakan sekali.",
+    "via": {
+      "label": "Codeforces, tag \"matrices\"",
+      "url": "https://codeforces.com/problemset?tags=matrices"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Museum",
+    "url": "https://codeforces.com/contest/113/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Dua orang berjalan acak: satu persamaan untuk tiap pasangan ruangan.",
+    "via": {
+      "label": "Codeforces, tag \"matrices\"",
+      "url": "https://codeforces.com/problemset?tags=matrices"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "No Game No Life",
+    "url": "https://codeforces.com/contest/1411/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Peluang tiap nilai nimber, dari sistem persamaan.",
+    "via": {
+      "label": "cp-algorithms: Gauss method",
+      "url": "https://cp-algorithms.com/linear_algebra/linear-system-gauss.html"
+    },
+    "rating": 2700
+  }
+]

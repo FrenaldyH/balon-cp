@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Discrete Logarithm",
+    "url": "https://judge.yosupo.jp/problem/discrete_logarithm_mod",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Persis soal di panggung, tapi a dan m boleh punya faktor bersama.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/discrete_logarithm_mod"
+    }
+  },
+  {
+    "name": "Power Modulo Inverted",
+    "url": "https://www.spoj.com/problems/MOD/",
+    "judge": "SPOJ",
+    "level": 1,
+    "note": "Soal yang sama, dengan modulus apa pun.",
+    "via": {
+      "label": "cp-algorithms: Discrete logarithm",
+      "url": "https://cp-algorithms.com/algebra/discrete-log.html"
+    }
+  },
+  {
+    "name": "G - Sequence in mod P",
+    "url": "https://atcoder.jp/contests/abc270/tasks/abc270_g",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Barisan x → a·x + b. Langkah besarnya komposisi fungsi, bukan pangkat.",
+    "via": {
+      "label": "AtCoder ABC 270 G: pembahasan resmi",
+      "url": "https://atcoder.jp/contests/abc270/editorial/4847"
+    }
+  },
+  {
+    "name": "G. Hard Equation",
+    "url": "https://codeforces.com/gym/101853/problem/G",
+    "judge": "Codeforces Gym",
+    "level": 3,
+    "note": "a dan m tidak saling prima. Keluarkan faktor bersamanya dulu.",
+    "via": {
+      "label": "cp-algorithms: Discrete logarithm",
+      "url": "https://cp-algorithms.com/algebra/discrete-log.html"
+    }
+  },
+  {
+    "name": "K-th Root (Mod)",
+    "url": "https://judge.yosupo.jp/problem/kth_root_mod",
+    "judge": "Library Checker",
+    "level": 4,
+    "note": "Tulis semuanya sebagai pangkat akar primitif, lalu yang dicari menjadi persamaan pada pangkat.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/kth_root_mod"
+    }
+  }
+]

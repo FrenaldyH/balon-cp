@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Counting Necklaces",
+    "url": "https://cses.fi/problemset/task/2209",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "cp-algorithms: Burnside's lemma",
+      "url": "https://cp-algorithms.com/combinatorics/burnside.html"
+    }
+  },
+  {
+    "name": "Necklace",
+    "url": "https://vjudge.net/problem/LightOJ-1419",
+    "judge": "LightOJ 1419",
+    "level": 1,
+    "note": "Soal yang sama, untuk berlatih menulis ulang tanpa melihat.",
+    "via": {
+      "label": "cp-algorithms: Burnside's lemma",
+      "url": "https://cp-algorithms.com/combinatorics/burnside.html"
+    }
+  },
+  {
+    "name": "Counting Grids",
+    "url": "https://cses.fi/problemset/task/2210",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Papan persegi dengan empat putaran.",
+    "via": {
+      "label": "cp-algorithms: Burnside's lemma",
+      "url": "https://cp-algorithms.com/combinatorics/burnside.html"
+    }
+  },
+  {
+    "name": "Cube Coloring",
+    "url": "https://csacademy.com/contest/beta-round-8/task/cube-coloring/",
+    "judge": "CS Academy",
+    "level": 2,
+    "note": "Kubus punya 24 putaran. Hitung siklus sisinya untuk tiap jenis.",
+    "via": {
+      "label": "cp-algorithms: Burnside's lemma",
+      "url": "https://cp-algorithms.com/combinatorics/burnside.html"
+    }
+  },
+  {
+    "name": "B. Buildings",
+    "url": "https://codeforces.com/gym/101873/problem/B",
+    "judge": "GCPC 2017 (Codeforces Gym)",
+    "level": 3,
+    "note": "Tiap sisi gedung punya banyak pilihan pola, lalu kalungnya terdiri dari sisi-sisi itu.",
+    "via": {
+      "label": "cp-algorithms: Burnside's lemma",
+      "url": "https://cp-algorithms.com/combinatorics/burnside.html"
+    }
+  },
+  {
+    "name": "Side Transmutations",
+    "url": "https://codeforces.com/contest/1065/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Simetrinya bukan putaran, melainkan membalik dan menukar ujung.",
+    "via": {
+      "label": "cp-algorithms: Burnside's lemma",
+      "url": "https://cp-algorithms.com/combinatorics/burnside.html"
+    },
+    "rating": 2300
+  }
+]

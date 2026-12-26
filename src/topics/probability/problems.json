@@ -1,0 +1,126 @@
+[
+  {
+    "name": "Dice Probability",
+    "url": "https://cses.fi/problemset/task/1725",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Tabel seperti di panggung, dengan enam cabang.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1725"
+    }
+  },
+  {
+    "name": "I - Coins",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_i",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Persis tabel di panggung.",
+    "via": {
+      "label": "AtCoder: naskah soal",
+      "url": "https://atcoder.jp/contests/dp/tasks/dp_i"
+    }
+  },
+  {
+    "name": "Little Pony and Expected Maximum",
+    "url": "https://codeforces.com/contest/453/problem/A",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Harapan dari maksimum: hitung dulu peluang maksimumnya paling besar k.",
+    "via": {
+      "label": "Codeforces, tag \"probabilities\"",
+      "url": "https://codeforces.com/problemset?tags=probabilities"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Candy Lottery",
+    "url": "https://cses.fi/problemset/task/1727",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Sama, dengan pembulatan yang ketat.",
+    "via": {
+      "label": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    }
+  },
+  {
+    "name": "Inversion Probability",
+    "url": "https://cses.fi/problemset/task/1728",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Harapan banyak inversi = jumlah peluang tiap pasangan terbalik.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1728"
+    }
+  },
+  {
+    "name": "Bag of mice",
+    "url": "https://codeforces.com/contest/148/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Keadaannya banyak tikus putih dan hitam yang tersisa.",
+    "via": {
+      "label": "Codeforces, tag \"probabilities\"",
+      "url": "https://codeforces.com/problemset?tags=probabilities"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "J - Sushi",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_j",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Bisa tetap di keadaan yang sama. Pindahkan suku itu ke kiri dulu.",
+    "via": {
+      "label": "AtCoder: naskah soal",
+      "url": "https://atcoder.jp/contests/dp/tasks/dp_j"
+    }
+  },
+  {
+    "name": "Cow Camp",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1210",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Kapan sebaiknya berhenti mencoba? Keputusannya bergantung pada harapan sisa percobaan.",
+    "via": {
+      "label": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    }
+  },
+  {
+    "name": "Narrower Passageway",
+    "url": "https://codeforces.com/contest/2045/problem/E",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Sumbangan tiap sel: peluang ia ikut terhitung.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "B. Hey, Better Bettor",
+    "url": "https://codeforces.com/gym/101208#B",
+    "judge": "World Finals 2013 (Codeforces Gym)",
+    "level": 6,
+    "note": "Strateginya hanya dua angka: berhenti saat kalah berapa, dan saat menang berapa.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2013",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2013-ICPC-World-Finals/finals2013solutions.pdf"
+    }
+  },
+  {
+    "name": "A. Catch the Plane",
+    "url": "https://codeforces.com/gym/102482#A",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Proses semua bus dari yang paling akhir, dan simpan peluang terbaik tiap halte.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]

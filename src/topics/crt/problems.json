@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Golf Gophers",
+    "url": "https://github.com/google/coding-competitions-archive/blob/main/codejam/2019/round_1a/golf_gophers/statement.pdf",
+    "judge": "Google Code Jam 2019 (naskah soal, PDF)",
+    "level": 1,
+    "note": "Pilih modulus yang saling prima, lalu susun kembali bilangannya.",
+    "via": {
+      "label": "cp-algorithms: Chinese remainder theorem",
+      "url": "https://cp-algorithms.com/algebra/chinese-remainder-theorem.html"
+    }
+  },
+  {
+    "name": "Remainders Game",
+    "url": "https://codeforces.com/contest/687/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Bukan mencari x, tapi memeriksa apakah semua sisa sudah cukup menentukannya.",
+    "via": {
+      "label": "cp-algorithms: Chinese remainder theorem",
+      "url": "https://cp-algorithms.com/algebra/chinese-remainder-theorem.html"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Congruence Equation",
+    "url": "https://codeforces.com/contest/919/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "n · aⁿ berulang dengan periode p dan p − 1. Gabungkan keduanya.",
+    "via": {
+      "label": "Codeforces, tag \"chinese remainder theorem\"",
+      "url": "https://codeforces.com/problemset?tags=chinese+remainder+theorem"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Decypher the String",
+    "url": "https://codeforces.com/contest/1117/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Interaktif: tiga pertanyaan memberi posisi asal modulo 26.",
+    "via": {
+      "label": "Codeforces, tag \"chinese remainder theorem\"",
+      "url": "https://codeforces.com/problemset?tags=chinese+remainder+theorem"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "Two chandeliers",
+    "url": "https://codeforces.com/contest/1500/problem/B",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Untuk tiap warna, cari saat kedua lampu sama, lalu binary search harinya.",
+    "via": {
+      "label": "Codeforces, tag \"chinese remainder theorem\"",
+      "url": "https://codeforces.com/problemset?tags=chinese+remainder+theorem"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "K. Traffic Blights",
+    "url": "https://codeforces.com/gym/102511#K",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Periode yang saling prima bisa dihitung terpisah. Bagian sulitnya membuat semua periode begitu.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  },
+  {
+    "name": "F. Tilting Tiles",
+    "url": "https://codeforces.com/gym/105255#F",
+    "judge": "World Finals 2023 (Codeforces Gym)",
+    "level": 6,
+    "note": "Tiap siklus permutasi memberi satu syarat sisa. Cukup periksa apakah semuanya cocok.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2023",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2023-ICPC-World-Finals/finals2023solutions.pdf"
+    }
+  }
+]

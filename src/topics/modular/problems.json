@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Exponentiation",
+    "url": "https://cses.fi/problemset/task/1095",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Modular Arithmetic",
+      "url": "https://usaco.guide/gold/modular"
+    }
+  },
+  {
+    "name": "Parking Lot",
+    "url": "https://codeforces.com/contest/630/problem/I",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Susun rumusnya dulu. Pangkatnya kecil.",
+    "via": {
+      "label": "cp-algorithms: Binary exponentiation",
+      "url": "https://cp-algorithms.com/algebra/binary-exp.html"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Exponentiation II",
+    "url": "https://cses.fi/problemset/task/1712",
+    "judge": "CSES",
+    "level": 2,
+    "note": "a pangkat (b pangkat c). Pangkatnya diambil modulo 10⁹ + 6.",
+    "via": {
+      "label": "USACO Guide: Modular Arithmetic",
+      "url": "https://usaco.guide/gold/modular"
+    }
+  },
+  {
+    "name": "Sumdiv",
+    "url": "https://kilonova.ro/problems/127",
+    "judge": "Kilonova",
+    "level": 3,
+    "note": "Jumlah pembagi a pangkat b: deret geometri modulo prima kecil.",
+    "via": {
+      "label": "USACO Guide: Modular Arithmetic",
+      "url": "https://usaco.guide/gold/modular"
+    }
+  },
+  {
+    "name": "Divisor Analysis",
+    "url": "https://cses.fi/problemset/task/2182",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Hasil kali semua pembagi. Hati-hati, pangkatnya diambil modulo p − 1.",
+    "via": {
+      "label": "USACO Guide: Modular Arithmetic",
+      "url": "https://usaco.guide/gold/modular"
+    }
+  },
+  {
+    "name": "K. Short Function",
+    "url": "https://qoj.ac/contest/1109#K",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Pangkat besar yang harus dibagi dan dibulatkan ke bawah, dengan modulus yang bukan prima.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  }
+]

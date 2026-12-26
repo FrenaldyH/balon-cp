@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Binomial Coefficient (Prime Mod)",
+    "url": "https://judge.yosupo.jp/problem/binomial_coefficient_prime_mod",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Siapkan invers semua faktorial dalam O(n).",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/binomial_coefficient_prime_mod"
+    }
+  },
+  {
+    "name": "One Unit Machine",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3055",
+    "judge": "UVa 11904",
+    "level": 1,
+    "note": "Hasil kali beberapa kombinasi. Pembagiannya memakai invers.",
+    "via": {
+      "label": "cp-algorithms: Modular inverse",
+      "url": "https://cp-algorithms.com/algebra/module-inverse.html"
+    }
+  },
+  {
+    "name": "Santa's Bot",
+    "url": "https://codeforces.com/contest/1279/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Jumlah pecahan yang ditulis modulo prima.",
+    "via": {
+      "label": "USACO Guide: Modular Arithmetic",
+      "url": "https://usaco.guide/gold/modular"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Beautiful Numbers",
+    "url": "https://codeforces.com/contest/300/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Coba banyak digit pertama, lalu periksa jumlahnya. Tiap percobaan butuh satu kombinasi.",
+    "via": {
+      "label": "cp-algorithms: Modular inverse",
+      "url": "https://cp-algorithms.com/algebra/module-inverse.html"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "The Sum of the k-th Powers",
+    "url": "https://codeforces.com/contest/622/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Jawabannya polinom berderajat k + 1. Interpolasi dengan invers faktorial.",
+    "via": {
+      "label": "cp-algorithms: Modular inverse",
+      "url": "https://cp-algorithms.com/algebra/module-inverse.html"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Nephren Runs a Cinema",
+    "url": "https://codeforces.com/contest/896/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Modulusnya bukan prima, jadi faktor bersamanya harus dipisahkan dulu.",
+    "via": {
+      "label": "cp-algorithms: Modular inverse",
+      "url": "https://cp-algorithms.com/algebra/module-inverse.html"
+    },
+    "rating": 2900
+  }
+]

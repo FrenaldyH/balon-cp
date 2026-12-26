@@ -1,0 +1,116 @@
+[
+  {
+    "name": "Finding Periods",
+    "url": "https://cses.fi/problemset/task/1733",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Periode p berlaku kalau awalan dan akhiran sepanjang n − p sama.",
+    "via": {
+      "label": "USACO Guide: Hashing",
+      "url": "https://usaco.guide/gold/hashing"
+    }
+  },
+  {
+    "name": "Censoring",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=529",
+    "judge": "USACO Silver",
+    "level": 1,
+    "note": "Hash dari isi tumpukan: hapus potongan dengan mundur sebanyak panjang katanya.",
+    "via": {
+      "label": "USACO Guide: Hashing",
+      "url": "https://usaco.guide/gold/hashing"
+    }
+  },
+  {
+    "name": "Prefix Equality",
+    "url": "https://atcoder.jp/contests/abc250/tasks/abc250_e",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Yang dibandingkan himpunan, bukan urutan. Beri tiap nilai angka acak.",
+    "via": {
+      "label": "USACO Guide: Hashing",
+      "url": "https://usaco.guide/gold/hashing"
+    }
+  },
+  {
+    "name": "Good Substrings",
+    "url": "https://codeforces.com/contest/271/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Simpan hash semua potongan yang baik dalam satu set.",
+    "via": {
+      "label": "cp-algorithms: String hashing",
+      "url": "https://cp-algorithms.com/string/string-hashing.html"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Bovine Genomics",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=741",
+    "judge": "USACO Gold",
+    "level": 2,
+    "note": "Binary search panjangnya, lalu bandingkan dua himpunan hash.",
+    "via": {
+      "label": "USACO Guide: Hashing",
+      "url": "https://usaco.guide/gold/hashing"
+    }
+  },
+  {
+    "name": "Palindromic characteristics",
+    "url": "https://codeforces.com/contest/835/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Hash dari depan dan belakang untuk memeriksa palindrom.",
+    "via": {
+      "label": "cp-algorithms: String hashing",
+      "url": "https://cp-algorithms.com/string/string-hashing.html"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Check Transcription",
+    "url": "https://codeforces.com/contest/1056/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Panjang kedua kata saling menentukan. Tiap pasangan panjang diperiksa dengan hash.",
+    "via": {
+      "label": "USACO Guide: Hashing",
+      "url": "https://usaco.guide/gold/hashing"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Three Occurrences",
+    "url": "https://codeforces.com/contest/1418/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Hash acak untuk banyaknya kemunculan modulo 3, ditambah dua pointer.",
+    "via": {
+      "label": "USACO Guide: Hashing",
+      "url": "https://usaco.guide/gold/hashing"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "E. Mugen E",
+    "url": "https://qoj.ac/contest/2755#E",
+    "judge": "ICPC Jakarta 2025 (QOJ)",
+    "level": 5,
+    "note": "Mencocokkan akhiran dan awalan disiapkan dengan hash, sisanya DP.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2025",
+      "url": "https://competition.binus.ac.id/icpc2025/icpc_analysis.pdf"
+    }
+  },
+  {
+    "name": "K. Tarot Sham Boast",
+    "url": "https://codeforces.com/gym/101471#K",
+    "judge": "World Finals 2017 (Codeforces Gym)",
+    "level": 6,
+    "note": "Bandingkan daftar tumpang tindih tiap barisan dengan dirinya sendiri.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2017",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2017-ICPC-World-Finals/finals2017solutions.pdf"
+    }
+  }
+]

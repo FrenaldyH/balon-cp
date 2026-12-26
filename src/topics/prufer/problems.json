@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Prufer Code",
+    "url": "https://acm.timus.ru/problem.aspx?space=1&num=1069",
+    "judge": "Timus 1069",
+    "level": 1,
+    "note": "Membangun kembali tree dari kodenya.",
+    "via": {
+      "label": "cp-algorithms: Prüfer code",
+      "url": "https://cp-algorithms.com/graph/pruefer_code.html"
+    }
+  },
+  {
+    "name": "Anne's game",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=20&page=show_problem&problem=1784",
+    "judge": "UVa 10843",
+    "level": 1,
+    "note": "Rumus Cayley langsung.",
+    "via": {
+      "label": "cp-algorithms: Prüfer code",
+      "url": "https://cp-algorithms.com/graph/pruefer_code.html"
+    }
+  },
+  {
+    "name": "Counting Spanning Trees (Undirected)",
+    "url": "https://judge.yosupo.jp/problem/counting_spanning_tree_undirected",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Teorema Kirchhoff modulo prima.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/counting_spanning_tree_undirected"
+    }
+  },
+  {
+    "name": "Maze",
+    "url": "https://www.spoj.com/problems/KPMAZE/",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Ruangan adalah simpul, dinding yang boleh dibongkar adalah sisi.",
+    "via": {
+      "label": "cp-algorithms: Kirchhoff's theorem",
+      "url": "https://cp-algorithms.com/graph/kirchhoff-theorem.html"
+    }
+  },
+  {
+    "name": "Clues",
+    "url": "https://codeforces.com/contest/156/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Tiap komponen dianggap satu simpul. Ukurannya ikut mengalikan.",
+    "via": {
+      "label": "cp-algorithms: Prüfer code",
+      "url": "https://cp-algorithms.com/graph/pruefer_code.html"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "Stranger Trees",
+    "url": "https://codeforces.com/contest/917/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Banyak tree yang berbagi tepat k sisi dengan tree tertentu.",
+    "via": {
+      "label": "Codeforces, tag \"matrices\"",
+      "url": "https://codeforces.com/problemset?tags=matrices"
+    },
+    "rating": 2600
+  }
+]
