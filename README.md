@@ -72,6 +72,10 @@ Folder baru terbaca otomatis. Setelah itu jalankan `pnpm lint`, `pnpm test`, `pn
 
 Setiap push ke `main` menjalankan lint, tes, dan build, lalu menerbitkan `dist/` ke GitHub Pages. Pengaturan yang perlu diaktifkan sekali di repository: Settings, Pages, Source, GitHub Actions.
 
+## Melaporkan bug
+
+Klik **Laporkan bug** di bagian bawah situs, atau buka [Issues](https://github.com/FrenaldyH/balon-cp/issues). Sebutkan halamannya, dan kalau soal visual, input serta nomor langkahnya.
+
 ## Sumber dan lisensi
 
 Teks, gambar, dan kode ditulis sendiri. Faktanya diperiksa ke [USACO Guide](https://usaco.guide/) (CC BY-NC-SA 4.0), [cp-algorithms](https://cp-algorithms.com/) (CC BY-SA 4.0), dan pembahasan resmi ICPC. Soal hanya ditautkan, tidak disalin. Daftar lengkapnya ada di halaman Sumber.
