@@ -4,14 +4,14 @@ import { at } from '../engine/layout.ts'
 import { Drawing, Scroller } from './Scroller.tsx'
 
 const SIZE = 48
-const STEP = 54
+const STEP = 51
 const PAD = 6
 
 /** One cell. Its position comes from the parent, so moving it is a transform. */
 function Box({ cell, x, y, wall }: { cell: Cell; x: number; y: number; wall?: boolean }) {
   return (
     <g className="cell" data-tone={cell.tone} data-wall={wall || undefined} style={at(x, y)}>
-      <rect width={SIZE} height={SIZE} rx={9} />
+      <rect width={SIZE} height={SIZE} rx={2} />
       <text x={SIZE / 2} y={SIZE / 2} className={String(cell.text).length > 4 ? 'tiny' : String(cell.text).length > 3 ? 'small' : undefined}>
         {cell.text}
       </text>

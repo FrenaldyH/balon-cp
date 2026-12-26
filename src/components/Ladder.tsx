@@ -1,11 +1,10 @@
-/** Practice problems of one topic, from the first try up to the World Finals. */
-import { PRACTICE_LEVELS } from '../curriculum.ts'
+/** Table of practice problems, in the way judges show them: status, name, judge, rating. */
+import type { ReactNode } from 'react'
 import type { Problem } from '../engine/types.ts'
 import { toggleAc, useProgress } from '../progress.ts'
-import { Balloon } from './Balloon.tsx'
 
 /** Link that opens a judge in a new tab. */
-export function Out({ href, children }: { href: string; children: React.ReactNode }) {
+export function Out({ href, children }: { href: string; children: ReactNode }) {
   return (
     <a href={href} target="_blank" rel="noreferrer">
       {children}
@@ -13,50 +12,82 @@ export function Out({ href, children }: { href: string; children: React.ReactNod
   )
 }
 
-function Row({ p }: { p: Problem }) {
-  const done = Boolean(useProgress().ac[p.url])
-  return (
-    <li>
-      <button type="button" className="ac" aria-pressed={done} aria-label={`${p.name}: sudah AC`} title={done ? 'Batalkan tanda AC' : 'Tandai sudah AC'} onClick={() => toggleAc(p.url)}>
-        <Balloon filled={done} size={36} />
-      </button>
-      <div>
-        <p className="problem">
-          <Out href={p.url}>{p.name}</Out>{' '}
-          <span>
-            {p.judge}
-            {p.rating ? `, rating ${p.rating}` : ''}
-          </span>
-        </p>
-        <p>{p.note}</p>
-        <p className="via">
-          Rujukan: <Out href={p.via.url}>{p.via.label}</Out>
-        </p>
-      </div>
-    </li>
-  )
+/** Codeforces rank of a rating. Its colour is one that people on judges already know. */
+const RANKS: [from: number, name: string][] = [
+  [2400, 'red'],
+  [2100, 'orange'],
+  [1900, 'violet'],
+  [1600, 'blue'],
+  [1400, 'cyan'],
+  [1200, 'green'],
+  [0, 'gray'],
+]
+const rank = (rating: number) => RANKS.find(([from]) => rating >= from)![1]
+
+interface Props<P extends Problem> {
+  groups: { title: string; list: P[] }[]
+  /** Adds a column with the topics of a problem. */
+  topics?: (p: P) => ReactNode
 }
 
-export function Ladder({ problems }: { problems: Problem[] }) {
+export function ProblemTable<P extends Problem>({ groups, topics }: Props<P>) {
+  const { ac } = useProgress()
+  const columns = topics ? 6 : 5
   return (
-    <ol className="ladder">
-      {PRACTICE_LEVELS.map((name, i) => {
-        const list = problems.filter((p) => p.level === i + 1)
-        return (
-          <li key={name}>
-            <h3>{name}</h3>
-            {list.length ? (
-              <ul>
-                {list.map((p) => (
-                  <Row key={p.url} p={p} />
-                ))}
-              </ul>
-            ) : (
-              <p className="none">Belum ada soal yang terbukti memakai topik ini.</p>
-            )}
-          </li>
-        )
-      })}
-    </ol>
+    <table className="list problems">
+      <thead>
+        <tr>
+          <th className="status">Status</th>
+          <th>Soal</th>
+          <th className="judge">Judge</th>
+          <th className="rating">Rating</th>
+          {topics && <th className="tags">Topik</th>}
+          <th className="hint">Petunjuk</th>
+        </tr>
+      </thead>
+      {groups.map(({ title, list }) => (
+        <tbody key={title}>
+          <tr className="group">
+            <th colSpan={columns} scope="rowgroup">
+              {title}
+            </th>
+          </tr>
+          {!list.length && (
+            <tr>
+              <td colSpan={columns} className="none">
+                Belum ada soal yang terbukti memakai topik ini.
+              </td>
+            </tr>
+          )}
+          {list.map((p) => {
+            const done = Boolean(ac[p.url])
+            return (
+              <tr key={p.url} data-ac={done || undefined}>
+                <td className="status">
+                  <button type="button" aria-pressed={done} aria-label={`${p.name}: sudah AC`} title={done ? 'Batalkan tanda AC' : 'Tandai sudah AC'} onClick={() => toggleAc(p.url)}>
+                    {done ? 'AC' : '–'}
+                  </button>
+                </td>
+                <td>
+                  <Out href={p.url}>{p.name}</Out>
+                  <small>{p.judge}</small>
+                </td>
+                <td className="judge">{p.judge}</td>
+                <td className="rating">{p.rating && <span data-rank={rank(p.rating)}>{p.rating}</span>}</td>
+                {topics && <td className="tags">{topics(p)}</td>}
+                <td className="hint">
+                  <details>
+                    <summary>Petunjuk</summary>
+                    <p>
+                      {p.note} <Out href={p.via.url}>[{p.via.label}]</Out>
+                    </p>
+                  </details>
+                </td>
+              </tr>
+            )
+          })}
+        </tbody>
+      ))}
+    </table>
   )
 }

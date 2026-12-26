@@ -1,43 +1,62 @@
-/** Mixed practice. The topic stays hidden, because recognising it is half of every contest problem. */
-import { useRef, useState } from 'react'
-import { Out } from '../components/Ladder.tsx'
+/**
+ * All practice problems in one table. Topics stay hidden until asked for, because recognising the
+ * topic is half of every contest problem.
+ */
+import { useMemo, useRef, useState } from 'react'
+import { ProblemTable } from '../components/Ladder.tsx'
 import { entry, PRACTICE_LEVELS } from '../curriculum.ts'
 import type { Problem } from '../engine/types.ts'
-import { exportFile, importFile, toggleAc, useProgress } from '../progress.ts'
+import { exportFile, importFile, useProgress } from '../progress.ts'
 import { usePageReady } from '../router.ts'
 import { useProblems } from './hooks.ts'
 
-interface Pick extends Problem {
+interface Pooled extends Problem {
   topics: string[]
 }
 
+/** Judges with many names, such as "World Finals 2015 (Codeforces Gym)", are filtered as one. */
+const JUDGES = ['CSES', 'Codeforces', 'USACO', 'AtCoder', 'ICPC', 'World Finals', 'Lainnya']
+const judgeOf = (p: Problem) => JUDGES.find((j) => p.judge.startsWith(j)) ?? 'Lainnya'
+
 export function Gym() {
-  usePageReady('Gym | Balon')
+  usePageReady('Soal | Balon')
   const all = useProblems()
   const { ac } = useProgress()
-  const [level, setLevel] = useState(1)
-  const [pick, setPick] = useState<Pick>()
-  const [open, setOpen] = useState(false)
+  const [level, setLevel] = useState(0)
+  const [judge, setJudge] = useState('')
+  const [status, setStatus] = useState('')
+  const [tags, setTags] = useState(false)
+  const [picked, setPicked] = useState('')
   const [message, setMessage] = useState('')
   const file = useRef<HTMLInputElement>(null)
 
-  // One problem can belong to several topics. It is drawn once and then names all of them.
-  const pool = new Map<string, Pick>()
-  for (const [topic, list] of Object.entries(all ?? {})) {
-    for (const p of list) {
-      const old = pool.get(p.url)
-      if (old) old.topics.push(topic)
-      else pool.set(p.url, { ...p, topics: [topic] })
+  // One problem can belong to several topics. It is listed once and then names all of them.
+  const pool = useMemo(() => {
+    const found = new Map<string, Pooled>()
+    for (const [topic, list] of Object.entries(all ?? {})) {
+      for (const p of list) {
+        const old = found.get(p.url)
+        if (old) old.topics.push(topic)
+        else found.set(p.url, { ...p, topics: [topic] })
+      }
     }
-  }
-  const left = [...pool.values()].filter((p) => p.level === level && !ac[p.url])
+    return [...found.values()].sort((a, b) => a.level - b.level || (a.rating ?? 0) - (b.rating ?? 0) || a.name.localeCompare(b.name))
+  }, [all])
 
-  /** Draws another problem, and never the one already on screen unless it is the only one. */
+  const matching = pool.filter((p) => (!level || p.level === level) && (!judge || judgeOf(p) === judge) && (!status || (status === 'ac') === Boolean(ac[p.url])))
+  const shown = picked ? matching.filter((p) => p.url === picked) : matching
+  const groups = PRACTICE_LEVELS.map((title, i) => ({ title, list: shown.filter((p) => p.level === i + 1) })).filter((g) => g.list.length)
+
+  /** Leaves one random problem in the table, and never the same one twice in a row. */
   const draw = () => {
-    const others = left.filter((p) => p.url !== pick?.url)
-    const from = others.length ? others : left
-    setPick(from[Math.floor(Math.random() * from.length)])
-    setOpen(false)
+    const others = matching.filter((p) => p.url !== picked)
+    const from = others.length ? others : matching
+    setPicked(from[Math.floor(Math.random() * from.length)].url)
+  }
+  /** A changed filter shows the whole list again. */
+  const filter = (set: () => void) => {
+    set()
+    setPicked('')
   }
 
   const onImport = async (f?: File) => {
@@ -51,71 +70,71 @@ export function Gym() {
 
   return (
     <div className="page">
-      <h1 tabIndex={-1}>Gym</h1>
-      <p className="lead">Di kontes, tidak ada yang memberi tahu topiknya. Ambil satu soal, dan coba kenali sendiri.</p>
-
-      <fieldset className="levels">
-        <legend>Tingkat</legend>
-        {PRACTICE_LEVELS.map((name, i) => (
-          <label key={name}>
-            <input
-              type="radio"
-              name="level"
-              checked={level === i + 1}
-              onChange={() => {
-                setLevel(i + 1)
-                setPick(undefined)
-              }}
-            />
-            <span>{name}</span>
-          </label>
-        ))}
-      </fieldset>
-      <button type="button" className="main" onClick={draw} disabled={!left.length}>
-        {pick ? 'Ambil soal lain' : 'Ambil soal'}
-      </button>
-      <p className="soft">{all && (left.length ? `${left.length} soal belum AC di tingkat ini.` : 'Semua soal di tingkat ini sudah AC. Pilih tingkat lain.')}</p>
-
-      <div aria-live="polite">
-        {pick && (
-          <section className="drawn">
-            <h2>
-              <Out href={pick.url}>{pick.name}</Out>
-            </h2>
-            <p>
-              {pick.judge}
-              {pick.rating ? `, rating ${pick.rating}` : ''}
-            </p>
-            {open ? (
-              <>
-                <p>
-                  Topiknya:{' '}
-                  {pick.topics.map((t, i) => (
-                    <span key={t}>
-                      {i > 0 && ' dan '}
-                      <a href={`#/t/${t}`}>{entry(t)?.title}</a>
-                    </span>
-                  ))}
-                  . {pick.note}
-                </p>
-                <p className="via">
-                  Rujukan: <Out href={pick.via.url}>{pick.via.label}</Out>
-                </p>
-              </>
-            ) : (
-              <button type="button" onClick={() => setOpen(true)}>
-                Tunjukkan topiknya
-              </button>
-            )}
-            <button type="button" aria-pressed={Boolean(ac[pick.url])} onClick={() => toggleAc(pick.url)}>
-              {ac[pick.url] ? 'Sudah AC' : 'Tandai sudah AC'}
-            </button>
-          </section>
+      <h1 tabIndex={-1}>Soal</h1>
+      <div className="filters">
+        <label>
+          Tingkat
+          <select value={level} onChange={(e) => filter(() => setLevel(Number(e.target.value)))}>
+            <option value={0}>Semua</option>
+            {PRACTICE_LEVELS.map((name, i) => (
+              <option key={name} value={i + 1}>
+                {name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Judge
+          <select value={judge} onChange={(e) => filter(() => setJudge(e.target.value))}>
+            <option value="">Semua</option>
+            {JUDGES.map((j) => (
+              <option key={j}>{j}</option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Status
+          <select value={status} onChange={(e) => filter(() => setStatus(e.target.value))}>
+            <option value="">Semua</option>
+            <option value="open">Belum AC</option>
+            <option value="ac">AC</option>
+          </select>
+        </label>
+        <label>
+          <input type="checkbox" checked={tags} onChange={(e) => setTags(e.target.checked)} />
+          Tampilkan topik
+        </label>
+        <button type="button" onClick={draw} disabled={!matching.length}>
+          {picked ? 'Acak lagi' : 'Ambil satu acak'}
+        </button>
+        {picked && (
+          <button type="button" onClick={() => setPicked('')}>
+            Tampilkan semua
+          </button>
         )}
       </div>
+      <p className="soft" role="status">
+        {all && (picked ? 'Satu soal acak. Coba kenali topiknya sebelum membuka petunjuk.' : `${matching.length} soal.`)}
+      </p>
+      {groups.length > 0 && (
+        <ProblemTable
+          groups={groups}
+          topics={
+            tags
+              ? (p) =>
+                  p.topics.map((t, i) => (
+                    <span key={t}>
+                      {i > 0 && ', '}
+                      <a href={`#/t/${t}`}>{entry(t)?.title}</a>
+                    </span>
+                  ))
+              : undefined
+          }
+        />
+      )}
 
       <section>
-        <h2>Kemajuanmu</h2>
+        <h2>Kemajuan</h2>
         <p>
           {Object.keys(ac).length} soal AC. Tandanya hanya tersimpan di browser ini. Ekspor dulu sebelum pindah perangkat atau membersihkan data browser.
         </p>

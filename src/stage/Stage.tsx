@@ -1,9 +1,9 @@
 /**
- * Stage: drawing, controls, and one sentence per step.
+ * Stage: drawing, controls, one sentence per step, and the code.
  *
- * The controls sit right under the drawing, and the sentence comes after them (or beside them on a
- * wide screen), because the sentence and the question change height. Buttons that move while you
- * press them are the fastest way to annoy someone.
+ * The controls sit right under the drawing, and the sentence comes after them, because the sentence
+ * and the question change height. Buttons that move while you press them are the fastest way to
+ * annoy someone. On a wide screen the code stands beside all of it.
  */
 import { useEffect, useId, useMemo, useState, type SyntheticEvent } from 'react'
 import { Code } from '../components/Code.tsx'
@@ -29,25 +29,17 @@ function Icon({ name }: { name: keyof typeof ICONS }) {
 
 interface Props {
   topic: Topic
-  /** Start at this fraction of the run, to show something interesting right away. */
-  startAt?: number
-  /** Hides everything except the drawing, the player, and the sentence. */
-  compact?: boolean
   raw: Raw
   onRaw: (raw: Raw) => void
-  /** Reports the marked line of the current step, so the page can highlight it too. */
-  onLine?: (line: string) => void
 }
 
-export function Stage({ topic, raw, onRaw, onLine, startAt = 0, compact = false }: Props) {
+export function Stage({ topic, raw, onRaw }: Props) {
   const play = useMemo(() => topic.play(raw), [topic, raw])
-  const { guess, showCode } = useProgress()
+  const { guess, code } = useProgress()
   const [speed, setSpeed] = useState(1)
   const [editing, setEditing] = useState(false)
-  const p = usePlayer(play.steps, guess && !compact, speed, Math.round(startAt * (play.steps.length - 1)))
+  const p = usePlayer(play.steps, guess, speed)
   const { at, last, step, go, toggle } = p
-
-  useEffect(() => onLine?.(step.line), [onLine, step.line])
 
   // Arrow keys and space work anywhere on the page, except while typing or using another control.
   useEffect(() => {
@@ -66,73 +58,78 @@ export function Stage({ topic, raw, onRaw, onLine, startAt = 0, compact = false 
   }, [at, go, toggle])
 
   return (
-    <section className="stage" aria-label="Panggung visual">
-      <div className="stage-body" data-wide={!compact || undefined} data-code={(showCode && !compact) || undefined}>
-        <Panels panels={step.panels} />
-        <div className="controls">
-          <button type="button" onClick={() => go(at - 1)} disabled={at === 0} aria-label="Mundur satu langkah">
-            <Icon name="back" />
-          </button>
-          <button type="button" className="play" onClick={toggle} aria-label={p.playing ? 'Jeda' : at >= last ? 'Putar dari awal' : 'Putar'}>
-            <Icon name={p.playing ? 'pause' : 'play'} />
-          </button>
-          <button type="button" onClick={() => go(at + 1)} disabled={at === last} aria-label="Maju satu langkah">
-            <Icon name="forward" />
-          </button>
-          <input
-            type="range"
-            min={0}
-            max={last}
-            value={at}
-            onChange={(e) => go(Number(e.target.value))}
-            aria-label="Langkah"
-            aria-valuetext={`Langkah ${at + 1} dari ${last + 1}`}
-          />
-          <span className="count">
-            {at + 1}/{last + 1}
-          </span>
-        </div>
+    <section className="stage" aria-label="Visual">
+      <div className="toolbar">
+        <button type="button" onClick={() => onRaw(topic.random())}>
+          Acak
+        </button>
+        <button type="button" aria-expanded={editing} onClick={() => setEditing(!editing)}>
+          Input sendiri
+        </button>
+        <span className="gap" />
+        <label>
+          <input type="checkbox" checked={guess} onChange={(e) => save({ guess: e.target.checked })} />
+          Tebak
+        </label>
+        <label>
+          <input type="checkbox" checked={code} onChange={(e) => save({ code: e.target.checked })} />
+          Kode
+        </label>
+        <select value={speed} onChange={(e) => setSpeed(Number(e.target.value))} aria-label="Kecepatan">
+          <option value={0.5}>0,5×</option>
+          <option value={1}>1×</option>
+          <option value={2}>2×</option>
+        </select>
+      </div>
+      {editing && <InputForm topic={topic} raw={raw} onRaw={onRaw} />}
 
+      <div className="stage-body" data-code={code || undefined}>
+        <div className="draw">
+          <Panels panels={step.panels} />
+          <div className="controls">
+            <button type="button" onClick={() => go(at - 1)} disabled={at === 0} aria-label="Mundur satu langkah">
+              <Icon name="back" />
+            </button>
+            <button type="button" className="play" onClick={toggle} aria-label={p.playing ? 'Jeda' : at >= last ? 'Putar dari awal' : 'Putar'}>
+              <Icon name={p.playing ? 'pause' : 'play'} />
+            </button>
+            <button type="button" onClick={() => go(at + 1)} disabled={at === last} aria-label="Maju satu langkah">
+              <Icon name="forward" />
+            </button>
+            <input
+              type="range"
+              min={0}
+              max={last}
+              value={at}
+              onChange={(e) => go(Number(e.target.value))}
+              aria-label="Langkah"
+              aria-valuetext={`Langkah ${at + 1} dari ${last + 1}`}
+            />
+            <span className="count">
+              {at + 1}/{last + 1}
+            </span>
+          </div>
+        </div>
         <div className="says">
           <p className="note" aria-live={p.manual ? 'polite' : 'off'}>
             {step.note}
           </p>
           {p.question && <Ask key={at} q={p.question} chosen={p.chosen} onPick={p.answer} onNext={toggle} />}
-          {showCode && !compact && <Code code={topic.code} line={step.line} />}
         </div>
+        {code && <Code code={topic.code} line={step.line} />}
       </div>
 
-      {!compact && (
-        <div className="extras">
-          <button type="button" onClick={() => onRaw(topic.random())}>
-            Acak
-          </button>
-          <button type="button" aria-expanded={editing} onClick={() => setEditing(!editing)}>
-            Input sendiri
-          </button>
-          <button type="button" aria-pressed={showCode} onClick={() => save({ showCode: !showCode })}>
-            Kode
-          </button>
-          <button type="button" aria-pressed={guess} onClick={() => save({ guess: !guess })}>
-            Tebak
-          </button>
-          <label>
-            Kecepatan
-            <select value={speed} onChange={(e) => setSpeed(Number(e.target.value))}>
-              <option value={0.5}>0,5×</option>
-              <option value={1}>1×</option>
-              <option value={2}>2×</option>
-            </select>
-          </label>
-          <ul className="legend" aria-label="Arti warna">
-            <li data-tone="active">diproses</li>
-            <li data-tone="candidate">kandidat</li>
-            <li data-tone="done">pasti</li>
-            <li data-tone="discard">dibuang</li>
-          </ul>
-        </div>
-      )}
-      {editing && <InputForm topic={topic} raw={raw} onRaw={onRaw} />}
+      <div className="stage-foot">
+        <ul className="legend" aria-label="Arti warna">
+          <li data-tone="active">diproses</li>
+          <li data-tone="candidate">kandidat</li>
+          <li data-tone="done">pasti</li>
+          <li data-tone="discard">dibuang</li>
+        </ul>
+        <p className="keys">
+          <kbd>←</kbd> <kbd>→</kbd> langkah, <kbd>spasi</kbd> putar
+        </p>
+      </div>
     </section>
   )
 }

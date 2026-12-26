@@ -39,7 +39,7 @@ export function Sources() {
   return (
     <div className="page">
       <h1 tabIndex={-1}>Sumber</h1>
-      <p className="lead">Teks, gambar, dan kode di situs ini ditulis sendiri. Faktanya diperiksa ke sumber berikut.</p>
+      <p>Teks, gambar, dan kode di situs ini ditulis sendiri. Faktanya diperiksa ke sumber berikut.</p>
       <section>
         <h2>Dipakai di situs ini</h2>
         {list(SOURCES)}

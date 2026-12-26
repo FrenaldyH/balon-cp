@@ -19,8 +19,6 @@ export function Warmup({ topic, onShow }: { topic: Topic; onShow: (raw: Raw) => 
 
   return (
     <div className="warmup">
-      <h3>Pemanasan</h3>
-      <p>Hitung dengan tangan dulu. Tidak perlu akun atau judge.</p>
       <dl>
         {topic.fields.map((f) => (
           <div key={f.name}>
@@ -33,7 +31,7 @@ export function Warmup({ topic, onShow }: { topic: Topic; onShow: (raw: Raw) => 
         <label htmlFor={id}>{topic.quiz}</label>
         <div className="row">
           <input id={id} name="answer" autoComplete="off" spellCheck={false} onChange={() => setVerdict(undefined)} />
-          <button type="submit" className="main">
+          <button type="submit" className="primary">
             Periksa
           </button>
         </div>

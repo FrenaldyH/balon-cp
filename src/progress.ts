@@ -13,10 +13,11 @@ export interface Saved {
   ac: Record<string, string>
   lastTopic?: string
   guess: boolean
-  showCode: boolean
+  /** Whether the code stands beside the drawing. */
+  code: boolean
 }
 
-const EMPTY: Saved = { ac: {}, guess: true, showCode: false }
+const EMPTY: Saved = { ac: {}, guess: true, code: true }
 
 /** Accepts only the known shape, so a broken or foreign file cannot damage the state. */
 function clean(data: unknown): Saved {
@@ -26,7 +27,7 @@ function clean(data: unknown): Saved {
     ac: Object.fromEntries(ac),
     lastTopic: typeof d.lastTopic === 'string' ? d.lastTopic : undefined,
     guess: d.guess !== false,
-    showCode: d.showCode === true,
+    code: d.code !== false,
   }
 }
 

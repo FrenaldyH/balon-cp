@@ -10,8 +10,8 @@ import type { Step } from './types.ts'
 /** Time per step at speed 1. Transitions take 260 ms, so even speed 2 finishes each move. */
 const STEP_MS = 1100
 
-export function usePlayer(steps: Step[], guess: boolean, speed: number, startAt = 0) {
-  const [index, setIndex] = useState(startAt)
+export function usePlayer(steps: Step[], guess: boolean, speed: number) {
+  const [index, setIndex] = useState(0)
   const [playing, setPlaying] = useState(false)
   /** Chosen option per step index. */
   const [answers, setAnswers] = useState<Record<number, number>>({})

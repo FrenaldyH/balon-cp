@@ -1,5 +1,4 @@
 /** From the limits and the wording of a problem to a technique. */
-import { useState } from 'react'
 import { Out } from '../components/Ladder.tsx'
 import { entry } from '../curriculum.ts'
 import { usePageReady } from '../router.ts'
@@ -46,34 +45,43 @@ const SIGNS = [
 
 export function Recognize() {
   usePageReady('Kenali teknik | Balon')
-  const [at, setAt] = useState(6)
-  const limit = LIMITS[at]
   return (
     <div className="page">
       <h1 tabIndex={-1}>Kenali tekniknya</h1>
-      <p className="lead">Batasan soal adalah petunjuk pertama. Kalimatnya adalah petunjuk kedua.</p>
 
       <section>
         <h2>Dari batasan n</h2>
-        <label className="slider">
-          Geser nilai n terbesar di soal
-          <input type="range" min={0} max={LIMITS.length - 1} value={at} onChange={(e) => setAt(Number(e.target.value))} aria-valuetext={`n sampai ${limit.n}`} />
-        </label>
-        <div className="limit" aria-live="polite">
-          <p className="big">n ≤ {limit.n}</p>
-          <p className="big">{limit.cost}</p>
-          <p>{limit.means}</p>
-          <p>
-            Contoh:{' '}
-            {limit.topics.map((t, i) => (
-              <span key={t}>
-                {i > 0 && ', '}
-                {built.has(t) ? <a href={`#/t/${t}`}>{entry(t)!.title}</a> : entry(t)!.title}
-              </span>
+        <table className="list limits">
+          <thead>
+            <tr>
+              <th>n sampai</th>
+              <th>Cukup cepat</th>
+              <th>Artinya</th>
+              <th>Contoh</th>
+            </tr>
+          </thead>
+          <tbody>
+            {LIMITS.map((l) => (
+              <tr key={l.n}>
+                <td>
+                  <code>{l.n}</code>
+                </td>
+                <td>
+                  <code>{l.cost}</code>
+                </td>
+                <td>{l.means}</td>
+                <td>
+                  {l.topics.map((t, i) => (
+                    <span key={t}>
+                      {i > 0 && ', '}
+                      {built.has(t) ? <a href={`#/t/${t}`}>{entry(t)!.title}</a> : entry(t)!.title}
+                    </span>
+                  ))}
+                </td>
+              </tr>
             ))}
-            .
-          </p>
-        </div>
+          </tbody>
+        </table>
         <p className="soft">
           Angka ini patokan, bukan aturan: soal mudah sering memberi n kecil padahal solusinya O(n). Acuan: <Out href={GUIDE}>USACO Guide</Out> dan{' '}
           <Out href={BOOK}>Competitive Programmer&apos;s Handbook, bab 2</Out>, yang angkanya sedikit berbeda.

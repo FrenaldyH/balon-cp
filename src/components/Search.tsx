@@ -40,11 +40,11 @@ export function Search() {
   return (
     <>
       <button type="button" className="search-open" onClick={open}>
-        Cari <kbd>/</kbd>
+        <span>Cari topik</span> <kbd>/</kbd>
       </button>
       <dialog ref={dialog} aria-label="Cari topik" onClick={(e) => e.target === dialog.current && dialog.current.close()}>
         <form onSubmit={goFirst}>
-          <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Contoh: lintasan terpendek" aria-label="Nama topik" autoFocus />
+          <input type="text" enterKeyHint="go" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Contoh: lintasan terpendek" aria-label="Nama topik" autoFocus />
           <button type="button" onClick={() => dialog.current?.close()}>
             Tutup
           </button>

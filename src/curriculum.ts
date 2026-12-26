@@ -193,6 +193,9 @@ export const CURRICULUM: Entry[] = Object.entries(CHAPTERS).flatMap(([chapter, r
   })),
 )
 
+/** Chapters in reading order. */
+export const CHAPTER_NAMES = Object.keys(CHAPTERS)
+
 const byId = new Map(CURRICULUM.map((e) => [e.id, e]))
 export const entry = (id: string) => byId.get(id)
 

@@ -5,7 +5,7 @@
 import { useEffect, useRef, type ReactNode } from 'react'
 
 /** SVG drawings never shrink below this scale, so their text stays readable. */
-const MIN_SCALE = 0.68
+const MIN_SCALE = 0.66
 const MAX_SCALE = 1.1
 
 export function Scroller({ label, children }: { label: string; children: ReactNode }) {

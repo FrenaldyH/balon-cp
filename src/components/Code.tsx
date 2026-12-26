@@ -2,17 +2,17 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { parseCode } from '../engine/code.ts'
 
-/** Comments are dimmed and keywords are bold. Anything more needs a real highlighter. */
+/** Comments, strings, and keywords. Anything more needs a real highlighter. */
 const TOKEN =
-  /(\/\/.*$|\b(?:auto|bool|break|char|const|constexpr|continue|else|false|for|if|int|long|namespace|return|size_t|string|struct|true|using|vector|void|while)\b)/
+  /(\/\/.*$|"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|\b(?:auto|bool|break|char|const|constexpr|continue|else|false|for|if|int|long|namespace|return|size_t|string|struct|true|using|vector|void|while)\b)/
 
 function Line({ text }: { text: string }) {
   return text.split(TOKEN).map((part, i) =>
-    i % 2 === 0 ? <Fragment key={i}>{part}</Fragment> : part.startsWith('//') ? <i key={i}>{part}</i> : <b key={i}>{part}</b>,
+    i % 2 === 0 ? <Fragment key={i}>{part}</Fragment> : part.startsWith('//') ? <i key={i}>{part}</i> : /^["']/.test(part) ? <s key={i}>{part}</s> : <b key={i}>{part}</b>,
   )
 }
 
-export function Code({ code, line, copy }: { code: string; line?: string; copy?: boolean }) {
+export function Code({ code, line }: { code: string; line?: string }) {
   const lines = useMemo(() => parseCode(code), [code])
   const box = useRef<HTMLPreElement>(null)
   const [copied, setCopied] = useState('')
@@ -39,14 +39,12 @@ export function Code({ code, line, copy }: { code: string; line?: string; copy?:
 
   return (
     <div className="code">
-      {copy && (
-        <p className="code-bar">
-          <span role="status">{copied}</span>
-          <button type="button" onClick={onCopy}>
-            Salin kode
-          </button>
-        </p>
-      )}
+      <p className="code-bar">
+        <span role="status">{copied || 'C++17'}</span>
+        <button type="button" onClick={onCopy}>
+          Salin
+        </button>
+      </p>
       <pre ref={box} tabIndex={0} aria-label="Kode C++">
         <code>
           {lines.map((l, i) => (

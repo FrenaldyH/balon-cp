@@ -1,4 +1,5 @@
-/** Page frame and routes. The bar holds only what is needed everywhere: home, gym, and search. */
+/** Page frame and routes. */
+import { Balloon } from './components/Balloon.tsx'
 import { Search } from './components/Search.tsx'
 import { Gym } from './pages/Gym.tsx'
 import { Home } from './pages/Home.tsx'
@@ -8,13 +9,19 @@ import { TopicPage } from './pages/TopicPage.tsx'
 import { usePageReady, useRoute } from './router.ts'
 import { built } from './topics.ts'
 
+const NAV = [
+  { to: '', name: 'Materi' },
+  { to: 'gym', name: 'Soal' },
+  { to: 'kenali', name: 'Kenali' },
+]
+
 function NotFound() {
   usePageReady('Halaman tidak ada | Balon')
   return (
     <div className="page">
       <h1 tabIndex={-1}>Halaman ini tidak ada</h1>
-      <p className="lead">
-        Mungkin topiknya belum dibuat. <a href="#/">Lihat peta materi</a>.
+      <p>
+        Mungkin topiknya belum dibuat. <a href="#/">Lihat daftar materi</a>.
       </p>
     </div>
   )
@@ -35,17 +42,16 @@ export function App() {
     <>
       <header className="topbar">
         <a className="brand" href="#/">
-          Balon
+          <Balloon /> Balon
         </a>
         <nav aria-label="Utama">
-          <a href="#/kenali" aria-current={route === 'kenali' ? 'page' : undefined}>
-            Kenali
-          </a>
-          <a href="#/gym" aria-current={route === 'gym' ? 'page' : undefined}>
-            Gym
-          </a>
-          <Search />
+          {NAV.map(({ to, name }) => (
+            <a key={to} href={`#/${to}`} aria-current={route === to ? 'page' : undefined}>
+              {name}
+            </a>
+          ))}
         </nav>
+        <Search />
       </header>
       <main>
         <Page route={route} />
