@@ -67,9 +67,10 @@ function ThemeButton() {
     DARK.addEventListener('change', onChange)
     return () => DARK.removeEventListener('change', onChange)
   }, [])
-  // Every colour in the stylesheet follows this one property.
+  // The stylesheet picks every colour from this attribute.
   useEffect(() => {
-    document.documentElement.style.colorScheme = theme ?? ''
+    if (theme) document.documentElement.dataset.theme = theme
+    else delete document.documentElement.dataset.theme
   }, [theme])
   const label = dark ? 'Pakai tema terang' : 'Pakai tema gelap'
   // Choosing what the device already uses goes back to following it.

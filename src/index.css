@@ -31,6 +31,16 @@
   /* Height of anything that can be pressed. Fingers need more room than a mouse. */
   --tap: 32px;
 }
+/*
+ * The reader's own choice. It has to be written here: the build replaces light-dark() with variables
+ * and only sees color-scheme in this file, not when a script sets it.
+ */
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
 @media (pointer: coarse) {
   :root {
     --tap: 44px;

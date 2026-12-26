@@ -1,4 +1,5 @@
 /** Checks that hold for every topic, so a new one is covered as soon as its folder exists. */
+import { readFileSync } from 'node:fs'
 import { describe, expect, test } from 'vitest'
 import { CURRICULUM, entry, levelOf } from '../src/curriculum.ts'
 import { parseCode } from '../src/engine/code.ts'
@@ -6,6 +7,13 @@ import type { Problem, Step, Topic } from '../src/engine/types.ts'
 
 const topics = import.meta.glob<Topic>('../src/topics/*/index.ts', { eager: true, import: 'default' })
 const problems = import.meta.glob<Problem[]>('../src/topics/*/problems.json', { eager: true, import: 'default' })
+
+test('the theme is set by rules in the stylesheet, because the build cannot see it in a script', () => {
+  const read = (file: string) => readFileSync(new URL(`../src/${file}`, import.meta.url), 'utf8')
+  for (const theme of ['light', 'dark']) expect(read('index.css')).toMatch(new RegExp(`\\[data-theme='${theme}'\\] \\{\\s*color-scheme: ${theme};`))
+  expect(read('App.tsx')).toContain('dataset.theme')
+  expect(read('App.tsx')).not.toContain('colorScheme')
+})
 
 describe('curriculum', () => {
   test('ids are unique and prerequisites exist', () => {
