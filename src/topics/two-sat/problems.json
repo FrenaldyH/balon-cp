@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Giant Pizza",
+    "url": "https://cses.fi/problemset/task/1684",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Tiap orang punya dua keinginan, dan satu harus dituruti. Persis bentuk 2-SAT.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    }
+  },
+  {
+    "name": "The Door Problem",
+    "url": "https://codeforces.com/contest/776/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Tiap pintu diatur tepat dua saklar. Bisa juga diselesaikan dengan DSU.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "±1",
+    "url": "https://codeforces.com/contest/1971/problem/H",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Papan 3 × n berisi tanda plus dan minus. Terjemahkan \"baris tengah semuanya 1\" menjadi syarat per kolom.",
+    "via": {
+      "label": "cp-algorithms: 2-SAT",
+      "url": "https://cp-algorithms.com/graph/2SAT.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Unusual Matrix",
+    "url": "https://codeforces.com/contest/1475/problem/F",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Membalik baris dan kolom. Bisa 2-SAT, bisa juga mencoba dua kemungkinan.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Coprime Solitaire",
+    "url": "https://atcoder.jp/contests/abc210/tasks/abc210_f",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Kartu yang terlihat harus saling prima. Butuh \"paling banyak satu\" untuk tiap faktor prima.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    }
+  },
+  {
+    "name": "Radio Stations",
+    "url": "https://codeforces.com/contest/1215/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "2-SAT ditambah memilih satu angka kekuatan sinyal. Angka itu juga bisa menjadi variabel.",
+    "via": {
+      "label": "cp-algorithms: 2-SAT",
+      "url": "https://cp-algorithms.com/graph/2SAT.html"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "Babysitting",
+    "url": "https://codeforces.com/contest/1903/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Binary search jawaban, lalu 2-SAT dengan syarat per rentang yang harus diringkas.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "Harder Satisfiability",
+    "url": "https://codeforces.com/contest/1089/problem/H",
+    "judge": "ICPC Northern Eurasia 2018",
+    "level": 5,
+    "note": "Beberapa variabel berlaku \"untuk semua nilai\". Kemungkinannya dilihat dari graf implikasi.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    },
+    "rating": 3400
+  },
+  {
+    "name": "H. The Ministers' Major Mess",
+    "url": "https://github.com/icpcarchive/icpcarchive.github.io/blob/main/ICPC-World-Finals/2009-ICPC-World-Finals/2009WorldFinalProblemSet.pdf#H",
+    "judge": "World Finals 2009 (naskah soal, PDF)",
+    "level": 6,
+    "note": "Tiap menteri memberi suara, dan lebih dari separuh suaranya harus dituruti. Cari juga keputusan yang sudah pasti.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2009",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2009-ICPC-World-Finals/finals2009solutions.pdf"
+    }
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Necessary Roads",
+    "url": "https://cses.fi/problemset/task/2076",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Cetak semua jembatan.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2076"
+    }
+  },
+  {
+    "name": "Necessary Cities",
+    "url": "https://cses.fi/problemset/task/2077",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Cetak semua titik rawan.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2077"
+    }
+  },
+  {
+    "name": "Critical Links",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=737",
+    "judge": "UVa 796",
+    "level": 1,
+    "note": "Jembatan lagi, dengan keluaran yang harus terurut.",
+    "via": {
+      "label": "cp-algorithms: Finding bridges",
+      "url": "https://cp-algorithms.com/graph/bridge-searching.html"
+    }
+  },
+  {
+    "name": "Two-Edge-Connected Components",
+    "url": "https://judge.yosupo.jp/problem/two_edge_connected_components",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Kelompokkan simpul yang tetap terhubung walaupun satu sisi hilang.",
+    "via": {
+      "label": "USACO Guide: BCCs and 2CCs",
+      "url": "https://usaco.guide/adv/BCC-2CC"
+    }
+  },
+  {
+    "name": "Strongly Connected Edges",
+    "url": "https://cses.fi/problemset/task/2177",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Beri arah pada tiap sisi supaya semuanya bisa saling mencapai. Kapan mustahil?",
+    "via": {
+      "label": "USACO Guide: BCCs and 2CCs",
+      "url": "https://usaco.guide/adv/BCC-2CC"
+    }
+  },
+  {
+    "name": "Non-academic Problem",
+    "url": "https://codeforces.com/contest/1986/problem/F",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Buang tepat satu sisi supaya pasangan yang masih terhubung sesedikit mungkin.",
+    "via": {
+      "label": "cp-algorithms: Finding bridges",
+      "url": "https://cp-algorithms.com/graph/bridge-searching.html"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Tourist Reform",
+    "url": "https://codeforces.com/contest/732/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Beri arah supaya simpul yang paling sial pun bisa mencapai sebanyak mungkin simpul.",
+    "via": {
+      "label": "cp-algorithms: Finding bridges",
+      "url": "https://cp-algorithms.com/graph/bridge-searching.html"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "2017 - One-Way Streets",
+    "url": "https://qoj.ac/contest/193/problem/789",
+    "judge": "CEOI",
+    "level": 3,
+    "note": "Jalan satu arah mana yang arahnya sudah pasti? Ciutkan dulu bagian tanpa jembatan.",
+    "via": {
+      "label": "USACO Guide: BCCs and 2CCs",
+      "url": "https://usaco.guide/adv/BCC-2CC"
+    }
+  },
+  {
+    "name": "Break Up",
+    "url": "https://codeforces.com/contest/700/problem/C",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Pisahkan dua kota dengan membuang paling banyak dua jalan, semurah mungkin.",
+    "via": {
+      "label": "cp-algorithms: Finding bridges",
+      "url": "https://cp-algorithms.com/graph/bridge-searching.html"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Case of Computer Network",
+    "url": "https://codeforces.com/contest/555/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Tiap pesan punya asal dan tujuan. Bisakah semua kabel diberi satu arah?",
+    "via": {
+      "label": "cp-algorithms: Finding bridges",
+      "url": "https://cp-algorithms.com/graph/bridge-searching.html"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "K. Tours",
+    "url": "https://codeforces.com/gym/101239#K",
+    "judge": "World Finals 2015 (Codeforces Gym)",
+    "level": 6,
+    "note": "Mewarnai jalan supaya tiap siklus berimbang. Sketsa juri mulai dengan membuang semua jembatan.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2015",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2015-ICPC-World-Finals/finals2015solutions.pdf"
+    }
+  },
+  {
+    "name": "R. Zoo Management",
+    "url": "https://codeforces.com/gym/105254#R",
+    "judge": "World Finals 2022 (Codeforces Gym)",
+    "level": 6,
+    "note": "Hewan ditukar berputar di siklus. Jembatan dibuang dulu, karena tidak ada siklus yang melewatinya.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2022",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2022-ICPC-World-Finals/finals2022solutions.pdf"
+    }
+  }
+]

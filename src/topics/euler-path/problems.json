@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Mail Delivery",
+    "url": "https://cses.fi/problemset/task/1691",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Rute yang kembali ke titik awal, di graf tak berarah.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1691"
+    }
+  },
+  {
+    "name": "Teleporters Path",
+    "url": "https://cses.fi/problemset/task/1693",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Versi berarah, dari simpul 1 ke simpul n.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1693"
+    }
+  },
+  {
+    "name": "De Bruijn Sequence",
+    "url": "https://cses.fi/problemset/task/1692",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Teks biner terpendek yang memuat semua potongan sepanjang n. Potongannya menjadi sisi.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1692"
+    }
+  },
+  {
+    "name": "2014 - Postmen",
+    "url": "https://oj.uz/problem/view/BOI14_postmen",
+    "judge": "Baltic OI",
+    "level": 2,
+    "note": "Pecah rutenya menjadi beberapa putaran yang tidak mengunjungi simpul dua kali.",
+    "via": {
+      "label": "USACO Guide: Eulerian Tours",
+      "url": "https://usaco.guide/adv/eulerian-tours"
+    }
+  },
+  {
+    "name": "Tanya and Password",
+    "url": "https://codeforces.com/contest/508/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Menyusun kata sandi dari potongan tiga huruf.",
+    "via": {
+      "label": "USACO Guide: Eulerian Tours",
+      "url": "https://usaco.guide/adv/eulerian-tours"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "Melody",
+    "url": "https://codeforces.com/contest/2110/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Nada dan volume bergantian berubah. Tiap bunyi adalah sisi antara keduanya.",
+    "via": {
+      "label": "cp-algorithms: Finding the Eulerian path",
+      "url": "https://cp-algorithms.com/graph/euler_path.html"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "Turtle and Multiplication",
+    "url": "https://codeforces.com/contest/1981/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Barisan dengan angka berbeda sesedikit mungkin: rute Euler di graf lengkap.",
+    "via": {
+      "label": "USACO Guide: Eulerian Tours",
+      "url": "https://usaco.guide/adv/eulerian-tours"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Johnny and Megan's Necklace",
+    "url": "https://codeforces.com/contest/1361/problem/C",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Menyambung mutiara. Tebak dulu jawabannya, lalu periksa derajat dan keterhubungan.",
+    "via": {
+      "label": "USACO Guide: Eulerian Tours",
+      "url": "https://usaco.guide/adv/eulerian-tours"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "Data Center Drama",
+    "url": "https://codeforces.com/contest/527/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Tambah kabel sesedikit mungkin supaya kabel masuk dan keluar di tiap komputer genap.",
+    "via": {
+      "label": "USACO Guide: Eulerian Tours",
+      "url": "https://usaco.guide/adv/eulerian-tours"
+    },
+    "rating": 2600
+  }
+]

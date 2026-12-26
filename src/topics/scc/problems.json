@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Flight Routes Check",
+    "url": "https://cses.fi/problemset/task/1682",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Apakah seluruh graf hanya satu SCC?",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1682"
+    }
+  },
+  {
+    "name": "Planets and Kingdoms",
+    "url": "https://cses.fi/problemset/task/1683",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1683"
+    }
+  },
+  {
+    "name": "Come and Go",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2938",
+    "judge": "UVa 11838",
+    "level": 1,
+    "note": "Pertanyaan yang sama dengan jalan satu dan dua arah.",
+    "via": {
+      "label": "cp-algorithms: Strongly connected components",
+      "url": "https://cp-algorithms.com/graph/strongly-connected-components.html"
+    }
+  },
+  {
+    "name": "Coin Collector",
+    "url": "https://cses.fi/problemset/task/1686",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Ciutkan SCC, lalu DP di DAG-nya.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1686"
+    }
+  },
+  {
+    "name": "Checkposts",
+    "url": "https://codeforces.com/contest/427/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Tiap SCC memilih pos termurah. Hitung juga ada berapa cara.",
+    "via": {
+      "label": "cp-algorithms: Strongly connected components",
+      "url": "https://cp-algorithms.com/graph/strongly-connected-components.html"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Ralph and Mushrooms",
+    "url": "https://codeforces.com/contest/894/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Jamur di dalam SCC bisa dipetik sampai habis. Jumlahnya butuh rumus.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Grass Cownoisseur",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=516",
+    "judge": "USACO Old Gold",
+    "level": 3,
+    "note": "Sekali saja boleh melawan arah. DP dari depan dan dari belakang.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    }
+  },
+  {
+    "name": "The Largest Clique",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2299",
+    "judge": "UVa 11324",
+    "level": 3,
+    "note": "Himpunan terbesar yang tiap pasangannya terhubung paling sedikit satu arah.",
+    "via": {
+      "label": "cp-algorithms: Strongly connected components",
+      "url": "https://cp-algorithms.com/graph/strongly-connected-components.html"
+    }
+  },
+  {
+    "name": "New Flight Routes",
+    "url": "https://cses.fi/problemset/task/1685",
+    "judge": "CSES",
+    "level": 4,
+    "note": "Tambah panah sesedikit mungkin supaya semuanya menjadi satu SCC. Mengeluarkan panahnya jauh lebih sulit dari menghitungnya.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1685"
+    }
+  },
+  {
+    "name": "Catowice City",
+    "url": "https://codeforces.com/contest/1239/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Membagi juri dan kucing. Cari SCC yang tidak punya panah keluar.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Falling Sand (Hard Version)",
+    "url": "https://codeforces.com/contest/1534/problem/F2",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Pasir yang jatuh menyeret pasir lain. SCC hanya langkah pertamanya.",
+    "via": {
+      "label": "USACO Guide: Strongly Connected Components",
+      "url": "https://usaco.guide/adv/SCC"
+    },
+    "rating": 3000
+  }
+]

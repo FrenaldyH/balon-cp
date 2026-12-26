@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Cycle Finding",
+    "url": "https://cses.fi/problemset/task/1197",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis kode di halaman ini, tapi siklusnya boleh ada di mana saja: mulai semua jarak dari 0.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1197"
+    }
+  },
+  {
+    "name": "Wormholes",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=499",
+    "judge": "UVa 558",
+    "level": 1,
+    "note": "Hanya bertanya apakah ada siklus negatif.",
+    "via": {
+      "label": "cp-algorithms: Finding a negative cycle",
+      "url": "https://cp-algorithms.com/graph/finding-negative-cycle-in-graph.html"
+    }
+  },
+  {
+    "name": "High Score",
+    "url": "https://cses.fi/problemset/task/1673",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Skor terbesar, jadi tandanya dibalik. Siklusnya hanya berpengaruh kalau bisa mencapai tujuan.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1673"
+    }
+  },
+  {
+    "name": "King",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=456",
+    "judge": "UVa 515",
+    "level": 2,
+    "note": "Syarat tentang jumlah potongan barisan. Ubah menjadi selisih dua prefix sum.",
+    "via": {
+      "label": "cp-algorithms: Bellman-Ford",
+      "url": "https://cp-algorithms.com/graph/bellman_ford.html"
+    }
+  },
+  {
+    "name": "The Farnsworth Parabox",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3964",
+    "judge": "UVa 12519",
+    "level": 2,
+    "note": "Pindah tempat menggeser waktu. Cari putaran yang waktunya tidak kembali ke semula.",
+    "via": {
+      "label": "cp-algorithms: Bellman-Ford",
+      "url": "https://cp-algorithms.com/graph/bellman_ford.html"
+    }
+  },
+  {
+    "name": "Restore Array",
+    "url": "https://oj.uz/problem/view/RMI19_restore",
+    "judge": "RMI",
+    "level": 3,
+    "note": "Barisan 0 dan 1 dengan syarat per rentang: sistem selisih lagi.",
+    "via": {
+      "label": "USACO Guide: Shortest Paths with Negative Edge Weights",
+      "url": "https://usaco.guide/adv/sp-neg"
+    }
+  },
+  {
+    "name": "2017 - Traveling Merchant",
+    "url": "https://oj.uz/problem/view/APIO17_merchant",
+    "judge": "APIO",
+    "level": 4,
+    "note": "Perbandingan untung dan waktu yang terbesar: tebak dengan binary search, lalu cari siklus.",
+    "via": {
+      "label": "USACO Guide: Shortest Paths with Negative Edge Weights",
+      "url": "https://usaco.guide/adv/sp-neg"
+    }
+  },
+  {
+    "name": "2013 - Tasksauthor",
+    "url": "https://tlx.toki.id/problems/apio-2013/C",
+    "judge": "APIO",
+    "level": 4,
+    "note": "Terbalik: kamu yang membuat data supaya program orang lain terlalu lambat.",
+    "via": {
+      "label": "USACO Guide: Shortest Paths with Negative Edge Weights",
+      "url": "https://usaco.guide/adv/sp-neg"
+    }
+  },
+  {
+    "name": "K. Alea Iacta Est",
+    "url": "https://codeforces.com/gym/105255#K",
+    "judge": "World Finals 2023 (Codeforces Gym)",
+    "level": 6,
+    "note": "Sketsa juri mengubahnya menjadi graf, lalu memakai Dijkstra atau Bellman-Ford.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2023",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2023-ICPC-World-Finals/finals2023solutions.pdf"
+    }
+  }
+]
