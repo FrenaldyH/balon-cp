@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Shortest Routes I",
+    "url": "https://cses.fi/problemset/task/1671",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "cp-algorithms: Dijkstra",
+      "url": "https://cp-algorithms.com/graph/dijkstra.html"
+    }
+  },
+  {
+    "name": "Dijkstra?",
+    "url": "https://codeforces.com/contest/20/problem/C",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Sama, tapi jalurnya dicetak.",
+    "via": {
+      "label": "cp-algorithms: Dijkstra",
+      "url": "https://cp-algorithms.com/graph/dijkstra.html"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Flight Discount",
+    "url": "https://cses.fi/problemset/task/1195",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Satu kupon diskon: simpulnya menjadi (kota, kupon sudah dipakai).",
+    "via": {
+      "label": "cp-algorithms: Dijkstra",
+      "url": "https://cp-algorithms.com/graph/dijkstra.html"
+    }
+  },
+  {
+    "name": "Investigation",
+    "url": "https://cses.fi/problemset/task/1202",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Selain jarak: banyak jalur, serta jalur dengan penerbangan paling sedikit dan paling banyak.",
+    "via": {
+      "label": "USACO Guide: Shortest Paths",
+      "url": "https://usaco.guide/gold/shortest-paths"
+    }
+  },
+  {
+    "name": "Not Escaping",
+    "url": "https://codeforces.com/contest/1627/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Grid terlalu besar; cukup pakai ujung-ujung tangga sebagai simpul.",
+    "via": {
+      "label": "USACO Guide: Shortest Paths",
+      "url": "https://usaco.guide/gold/shortest-paths"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "President and Roads",
+    "url": "https://codeforces.com/contest/567/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Untuk tiap jalan: apakah ia pasti dilewati, dan kalau tidak, berapa biaya perbaikannya?",
+    "via": {
+      "label": "cp-algorithms: Dijkstra",
+      "url": "https://cp-algorithms.com/graph/dijkstra.html"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "There and Back Again",
+    "url": "https://codeforces.com/contest/1938/problem/J",
+    "judge": "ICPC Asia Pacific Championship 2024",
+    "level": 5,
+    "note": "Jalur terbaik kedua dengan sisi yang berbeda, dari dua kali Dijkstra.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2024",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2024-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "B. Branch Assignment",
+    "url": "https://codeforces.com/gym/101242#B",
+    "judge": "World Finals 2016 (Codeforces Gym)",
+    "level": 6,
+    "note": "Dijkstra di graf asli dan graf terbalik, lalu DP untuk membagi cabang.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2016",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2016-ICPC-World-Finals/finals2016solutions.pdf"
+    }
+  }
+]

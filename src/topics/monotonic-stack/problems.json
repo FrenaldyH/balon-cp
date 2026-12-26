@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Nearest Smaller Values",
+    "url": "https://cses.fi/problemset/task/1645",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "USACO Guide: Stacks",
+      "url": "https://usaco.guide/gold/stacks"
+    }
+  },
+  {
+    "name": "Advertisement",
+    "url": "https://cses.fi/problemset/task/1142",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Persegi panjang terbesar di histogram: butuh batas kiri dan kanan sekaligus.",
+    "via": {
+      "label": "USACO Guide: Stacks",
+      "url": "https://usaco.guide/gold/stacks"
+    }
+  },
+  {
+    "name": "Mike and Feet",
+    "url": "https://codeforces.com/contest/547/problem/B",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Untuk tiap elemen, cari jendela terlebar tempat ia menjadi minimum, lalu gabungkan jawabannya.",
+    "via": {
+      "label": "USACO Guide: Stacks",
+      "url": "https://usaco.guide/gold/stacks"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Maximum Building I",
+    "url": "https://cses.fi/problemset/task/1147",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Setiap baris grid menjadi satu histogram.",
+    "via": {
+      "label": "USACO Guide: Stacks",
+      "url": "https://usaco.guide/gold/stacks"
+    }
+  },
+  {
+    "name": "Skyline Photo",
+    "url": "https://codeforces.com/contest/1482/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Stack menyimpan nilai DP terbaik, bukan hanya indeks.",
+    "via": {
+      "label": "USACO Guide: Stacks",
+      "url": "https://usaco.guide/gold/stacks"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Hold the Star",
+    "url": "https://codeforces.com/contest/2073/problem/F",
+    "judge": "ICPC Asia Pacific Championship 2025",
+    "level": 5,
+    "note": "Suffix minimum yang berubah saat batas bergeser dijaga dengan stack, lalu digabung convex hull trick.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2025-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 3500
+  },
+  {
+    "name": "I. Pirate Chest",
+    "url": "https://codeforces.com/gym/101208#I",
+    "judge": "World Finals 2013 (Codeforces Gym)",
+    "level": 6,
+    "note": "Versi 1D-nya soal histogram; sisanya mengurangi satu faktor n dari versi 2D.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2013",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2013-ICPC-World-Finals/finals2013solutions.pdf"
+    }
+  }
+]

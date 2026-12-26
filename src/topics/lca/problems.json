@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Company Queries I",
+    "url": "https://cses.fi/problemset/task/1687",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Baru setengahnya: leluhur ke-k dengan lompatan pangkat dua.",
+    "via": {
+      "label": "USACO Guide: Binary Jumping",
+      "url": "https://usaco.guide/plat/binary-jump"
+    }
+  },
+  {
+    "name": "Company Queries II",
+    "url": "https://cses.fi/problemset/task/1688",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "USACO Guide: Binary Jumping",
+      "url": "https://usaco.guide/plat/binary-jump"
+    }
+  },
+  {
+    "name": "Distance Queries",
+    "url": "https://cses.fi/problemset/task/1135",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Jarak dua simpul dari kedalaman dan LCA.",
+    "via": {
+      "label": "USACO Guide: Binary Jumping",
+      "url": "https://usaco.guide/plat/binary-jump"
+    }
+  },
+  {
+    "name": "Minimum spanning tree for each edge",
+    "url": "https://codeforces.com/contest/609/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Simpan sisi terbesar di tiap lompatan, di atas minimum spanning tree.",
+    "via": {
+      "label": "USACO Guide: Binary Jumping",
+      "url": "https://usaco.guide/plat/binary-jump"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Omsk Metro (hard version)",
+    "url": "https://codeforces.com/contest/1843/problem/F2",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Tiap lompatan menyimpan jumlah subsegmen terbesar dan terkecil, dan harus bisa dibalik.",
+    "via": {
+      "label": "USACO Guide: Binary Jumping",
+      "url": "https://usaco.guide/plat/binary-jump"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "The Shortest Statement",
+    "url": "https://codeforces.com/contest/1051/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Hampir tree: jarak lewat tree dengan LCA, sisanya Dijkstra dari sedikit simpul.",
+    "via": {
+      "label": "USACO Guide: Binary Jumping",
+      "url": "https://usaco.guide/plat/binary-jump"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "L. Increase the Toll Fees",
+    "url": "https://qoj.ac/contest/1109#L",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Buat MST kedua, lalu cari tol termahal di jalurnya dengan LCA.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  }
+]

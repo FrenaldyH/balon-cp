@@ -1,0 +1,93 @@
+[
+  {
+    "name": "String Matching",
+    "url": "https://cses.fi/problemset/task/1753",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "Finding Borders",
+    "url": "https://cses.fi/problemset/task/1732",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Telusuri rantai pi dari huruf terakhir.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "Finding Periods",
+    "url": "https://cses.fi/problemset/task/1733",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Hubungan periode dan border.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "MUH and Cube Walls",
+    "url": "https://codeforces.com/contest/471/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Bandingkan selisih tinggi yang bersebelahan, bukan tingginya.",
+    "via": {
+      "label": "cp-algorithms: Prefix function",
+      "url": "https://cp-algorithms.com/string/prefix-function.html"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Prefixes and Suffixes",
+    "url": "https://codeforces.com/contest/432/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Selain daftar border, hitung berapa kali tiap awalan muncul.",
+    "via": {
+      "label": "cp-algorithms: Prefix function",
+      "url": "https://cp-algorithms.com/string/prefix-function.html"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Anthem of Berland",
+    "url": "https://codeforces.com/contest/808/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "DP di atas KMP: j menjadi keadaan, dan tanda tanya boleh menjadi huruf apa pun.",
+    "via": {
+      "label": "cp-algorithms: Prefix function",
+      "url": "https://cp-algorithms.com/string/prefix-function.html"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "E. Mugen E",
+    "url": "https://qoj.ac/contest/2755#E",
+    "judge": "ICPC Jakarta 2025 (QOJ)",
+    "level": 5,
+    "note": "DP atas panjang awalan yang cocok; perpindahannya disiapkan dengan KMP, Z, atau hashing.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2025",
+      "url": "https://competition.binus.ac.id/icpc2025/icpc_analysis.pdf"
+    }
+  },
+  {
+    "name": "K. Tarot Sham Boast",
+    "url": "https://codeforces.com/gym/101471#K",
+    "judge": "World Finals 2017 (Codeforces Gym)",
+    "level": 6,
+    "note": "Urutkan kata menurut daftar border-nya.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2017",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2017-ICPC-World-Finals/finals2017solutions.pdf"
+    }
+  }
+]

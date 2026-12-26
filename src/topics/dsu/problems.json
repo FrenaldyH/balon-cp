@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Unionfind",
+    "url": "https://judge.yosupo.jp/problem/unionfind",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Gabungkan dan tanya, tanpa cerita. Cocok untuk menguji template.",
+    "via": {
+      "label": "USACO Guide: Disjoint Set Union",
+      "url": "https://usaco.guide/gold/dsu"
+    }
+  },
+  {
+    "name": "Road Construction",
+    "url": "https://cses.fi/problemset/task/1676",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Laporkan banyak komponen dan ukuran terbesar setiap kali jalan ditambah.",
+    "via": {
+      "label": "USACO Guide: Disjoint Set Union",
+      "url": "https://usaco.guide/gold/dsu"
+    }
+  },
+  {
+    "name": "Roads not only in Berland",
+    "url": "https://codeforces.com/contest/25/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Sisi yang membentuk siklus dipindahkan untuk menyambung komponen.",
+    "via": {
+      "label": "cp-algorithms: Disjoint Set Union",
+      "url": "https://cp-algorithms.com/data_structures/disjoint_set_union.html"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Two Sets",
+    "url": "https://codeforces.com/contest/468/problem/B",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Yang digabung bukan graf, melainkan aturan \"jika x di sini maka a − x juga\".",
+    "via": {
+      "label": "USACO Guide: Disjoint Set Union",
+      "url": "https://usaco.guide/gold/dsu"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "New Roads Queries",
+    "url": "https://cses.fi/problemset/task/2101",
+    "judge": "CSES",
+    "level": 4,
+    "note": "Kapan dua kota pertama kali terhubung? Simpan waktu penggabungannya.",
+    "via": {
+      "label": "USACO Guide: Disjoint Set Union",
+      "url": "https://usaco.guide/gold/dsu"
+    }
+  },
+  {
+    "name": "F. Not One",
+    "url": "https://qoj.ac/contest/989#F",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Untuk tiap bilangan prima, gabungkan sisi yang FPB-nya habis dibagi prima itu.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "Narrower Passageway",
+    "url": "https://codeforces.com/contest/2045/problem/E",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Aktifkan sel dari nilai terkecil; DSU menjaga rentang sel yang sudah aktif.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "G. Lava Moat",
+    "url": "https://github.com/icpcarchive/icpcarchive.github.io/blob/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-problems.pdf#G",
+    "judge": "World Finals 2025 (naskah soal, PDF)",
+    "level": 6,
+    "note": "Sapu ketinggian dari bawah ke atas; DSU dengan undo menjaga komponen saat sisi datang dan pergi.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-ICPC-Solutions.pdf"
+    }
+  }
+]

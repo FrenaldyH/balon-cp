@@ -1,0 +1,84 @@
+[
+  {
+    "name": "Almost Prime",
+    "url": "https://codeforces.com/contest/26/problem/A",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Hitung faktor prima berbeda untuk tiap bilangan sampai n.",
+    "via": {
+      "label": "cp-algorithms: Sieve of Eratosthenes",
+      "url": "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html"
+    },
+    "rating": 900
+  },
+  {
+    "name": "Sherlock and his girlfriend",
+    "url": "https://codeforces.com/contest/776/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Prima dan bukan prima menentukan warnanya.",
+    "via": {
+      "label": "cp-algorithms: Sieve of Eratosthenes",
+      "url": "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html"
+    },
+    "rating": 1200
+  },
+  {
+    "name": "Counting Divisors",
+    "url": "https://cses.fi/problemset/task/1713",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Banyak query: siapkan faktorisasinya lebih dulu.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    }
+  },
+  {
+    "name": "Common Divisors",
+    "url": "https://cses.fi/problemset/task/1081",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Loop kelipatan yang sama, dipakai untuk mencari FPB terbesar.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    }
+  },
+  {
+    "name": "Colliders",
+    "url": "https://codeforces.com/contest/154/problem/B",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Simpan untuk tiap prima siapa yang sedang memakainya.",
+    "via": {
+      "label": "cp-algorithms: Sieve of Eratosthenes",
+      "url": "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "The Number of Pairs",
+    "url": "https://codeforces.com/contest/1499/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Sederhanakan persamaannya, lalu hitung banyak faktor prima dari ribuan bilangan.",
+    "via": {
+      "label": "USACO Guide: Divisibility",
+      "url": "https://usaco.guide/gold/divisibility"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "GCDDCG",
+    "url": "https://codeforces.com/contest/2045/problem/K",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Loop bergaya sieve untuk kelipatan, digabung fungsi Möbius.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2900
+  }
+]

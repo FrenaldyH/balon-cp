@@ -1,0 +1,115 @@
+[
+  {
+    "name": "Download Speed",
+    "url": "https://cses.fi/problemset/task/1694",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "USACO Guide: Maximum Flow",
+      "url": "https://usaco.guide/adv/max-flow"
+    }
+  },
+  {
+    "name": "School Dance",
+    "url": "https://cses.fi/problemset/task/1696",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Memasangkan dua kelompok, lalu cetak pasangannya.",
+    "via": {
+      "label": "USACO Guide: Maximum Flow",
+      "url": "https://usaco.guide/adv/max-flow"
+    }
+  },
+  {
+    "name": "Distinct Routes",
+    "url": "https://cses.fi/problemset/task/1711",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Jalur yang tidak berbagi sisi: kapasitas 1, lalu telusuri alirannya.",
+    "via": {
+      "label": "USACO Guide: Maximum Flow",
+      "url": "https://usaco.guide/adv/max-flow"
+    }
+  },
+  {
+    "name": "Police Chase",
+    "url": "https://cses.fi/problemset/task/1695",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Potongan minimum: cari sisi yang memisahkan s dari t.",
+    "via": {
+      "label": "cp-algorithms: Edmonds-Karp",
+      "url": "https://cp-algorithms.com/graph/edmonds_karp.html"
+    }
+  },
+  {
+    "name": "Array and Operations",
+    "url": "https://codeforces.com/contest/498/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Indeks ganjil dan genap menjadi dua kelompok; aliran dihitung untuk tiap faktor prima.",
+    "via": {
+      "label": "cp-algorithms: Edmonds-Karp",
+      "url": "https://cp-algorithms.com/graph/edmonds_karp.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Red-Blue Graph",
+    "url": "https://codeforces.com/contest/1288/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Tiap simpul berwarna menuntut selisih minimum: batas bawah aliran ditambah biaya.",
+    "via": {
+      "label": "cp-algorithms: Edmonds-Karp",
+      "url": "https://cp-algorithms.com/graph/edmonds_karp.html"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "C. Energy Generation",
+    "url": "https://qoj.ac/contest/989#C",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Pisahkan dua sumbu, lalu pilih arah tiap menara dengan potongan minimum.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "Contingency Plan 2",
+    "url": "https://codeforces.com/contest/1906/problem/I",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Banyak sisi yang perlu ditambah ditentukan oleh bipartite matching pada DAG.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "C. Surely You Congest",
+    "url": "https://codeforces.com/gym/101208#C",
+    "judge": "World Finals 2013 (Codeforces Gym)",
+    "level": 6,
+    "note": "Dijkstra menyaring jalan yang dipakai, lalu satu flow untuk tiap jarak yang sama.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2013",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2013-ICPC-World-Finals/finals2013solutions.pdf"
+    }
+  },
+  {
+    "name": "C. Advance Catering Map",
+    "url": "https://codeforces.com/gym/101239#C",
+    "judge": "World Finals 2015 (Codeforces Gym)",
+    "level": 6,
+    "note": "Matching berbiaya: tim mana yang melanjutkan ke lokasi mana.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2015",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2015-ICPC-World-Finals/finals2015solutions.pdf"
+    }
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Message Route",
+    "url": "https://cses.fi/problemset/task/1667",
+    "judge": "CSES",
+    "level": 1,
+    "note": "BFS di graf biasa, lalu cetak jalurnya.",
+    "via": {
+      "label": "cp-algorithms: Breadth-first search",
+      "url": "https://cp-algorithms.com/graph/breadth-first-search.html"
+    }
+  },
+  {
+    "name": "Labyrinth",
+    "url": "https://cses.fi/problemset/task/1193",
+    "judge": "CSES",
+    "level": 1,
+    "note": "BFS di grid, lalu cetak arah tiap langkah.",
+    "via": {
+      "label": "cp-algorithms: Breadth-first search",
+      "url": "https://cp-algorithms.com/graph/breadth-first-search.html"
+    }
+  },
+  {
+    "name": "Monsters",
+    "url": "https://cses.fi/problemset/task/1194",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Banyak titik awal: hitung dulu kapan monster sampai di tiap sel.",
+    "via": {
+      "label": "cp-algorithms: Breadth-first search",
+      "url": "https://cp-algorithms.com/graph/breadth-first-search.html"
+    }
+  },
+  {
+    "name": "Police Stations",
+    "url": "https://codeforces.com/contest/796/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "BFS dari semua kantor polisi sekaligus, lalu lihat sisi mana yang tidak terpakai.",
+    "via": {
+      "label": "cp-algorithms: Breadth-first search",
+      "url": "https://cp-algorithms.com/graph/breadth-first-search.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "D/D/D",
+    "url": "https://codeforces.com/contest/2109/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Simpan dua jarak per simpul: terpendek yang ganjil dan yang genap.",
+    "via": {
+      "label": "USACO Guide: Unweighted Shortest Paths",
+      "url": "https://usaco.guide/gold/unweighted-shortest-paths"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Small Multiple",
+    "url": "https://atcoder.jp/contests/arc084/tasks/arc084_b",
+    "judge": "AtCoder",
+    "level": 4,
+    "note": "Simpulnya bukan posisi, melainkan sisa pembagian. Bobotnya 0 atau 1.",
+    "via": {
+      "label": "USACO Guide: Unweighted Shortest Paths",
+      "url": "https://usaco.guide/gold/unweighted-shortest-paths"
+    }
+  },
+  {
+    "name": "Count BFS Graph",
+    "url": "https://codeforces.com/contest/1906/problem/J",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Hitung graf yang menghasilkan urutan BFS tertentu, dengan DP yang meniru isi antrean.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "F. Keyboarding",
+    "url": "https://codeforces.com/gym/101239#F",
+    "judge": "World Finals 2015 (Codeforces Gym)",
+    "level": 6,
+    "note": "Keadaan = (posisi kursor, huruf yang sudah diketik).",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2015",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2015-ICPC-World-Finals/finals2015solutions.pdf"
+    }
+  },
+  {
+    "name": "B. Comma Sprinkler",
+    "url": "https://codeforces.com/gym/102482#B",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Koma menyebar lewat kata yang bertetangga: ubah menjadi graf, lalu telusuri.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]

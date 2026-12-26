@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Search Insert Position",
+    "url": "https://leetcode.com/problems/search-insert-position/",
+    "judge": "LeetCode",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "cp-algorithms: Binary search",
+      "url": "https://cp-algorithms.com/num_methods/binary_search.html"
+    }
+  },
+  {
+    "name": "Interesting drink",
+    "url": "https://codeforces.com/contest/706/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Urutkan harga, lalu untuk tiap hari hitung berapa toko yang terjangkau.",
+    "via": {
+      "label": "cp-algorithms: Binary search",
+      "url": "https://cp-algorithms.com/num_methods/binary_search.html"
+    },
+    "rating": 1100
+  },
+  {
+    "name": "Counting Haybales",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=666",
+    "judge": "USACO Silver",
+    "level": 2,
+    "note": "Dua pencarian: banyak yang di bawah B + 1 dikurangi banyak yang di bawah A.",
+    "via": {
+      "label": "USACO Guide: Binary Search on a Sorted Array",
+      "url": "https://usaco.guide/silver/binary-search-sorted-array"
+    }
+  },
+  {
+    "name": "Points on Line",
+    "url": "https://codeforces.com/contest/251/problem/A",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Untuk tiap titik paling kiri, cari titik terjauh yang masih berjarak d.",
+    "via": {
+      "label": "cp-algorithms: Binary search",
+      "url": "https://cp-algorithms.com/num_methods/binary_search.html"
+    },
+    "rating": 1300
+  },
+  {
+    "name": "Cow-libi",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1303",
+    "judge": "USACO Silver",
+    "level": 3,
+    "note": "Cari dua ladang yang mengapit waktu alibi, lalu periksa keduanya.",
+    "via": {
+      "label": "USACO Guide: Binary Search on a Sorted Array",
+      "url": "https://usaco.guide/silver/binary-search-sorted-array"
+    }
+  },
+  {
+    "name": "Guess the K-th Zero (Easy version)",
+    "url": "https://codeforces.com/contest/1520/problem/F1",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Interaktif: hitung nol di separuh kiri, lalu buang separuh yang salah.",
+    "via": {
+      "label": "USACO Guide: Binary Search",
+      "url": "https://usaco.guide/silver/binary-search"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Handshake",
+    "url": "https://atcoder.jp/contests/abc149/tasks/abc149_e",
+    "judge": "AtCoder",
+    "level": 4,
+    "note": "Dua lapis: tebak batas jumlah, dan hitung pasangannya dengan pencarian di array urut.",
+    "via": {
+      "label": "USACO Guide: Binary Search",
+      "url": "https://usaco.guide/silver/binary-search"
+    }
+  },
+  {
+    "name": "Secret Lilies and Roses",
+    "url": "https://codeforces.com/contest/2073/problem/H",
+    "judge": "ICPC Asia Pacific Championship 2025",
+    "level": 5,
+    "note": "Interaktif: cari tempat bunga berganti jenis. Isinya tidak urut, tapi pergantian pasti ada.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2025-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "E. Need for Speed",
+    "url": "https://codeforces.com/gym/101471#E",
+    "judge": "World Finals 2017 (Codeforces Gym)",
+    "level": 6,
+    "note": "Pencarian pada bilangan real: jarak yang ditempuh naik bersama c.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2017",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2017-ICPC-World-Finals/finals2017solutions.pdf"
+    }
+  }
+]

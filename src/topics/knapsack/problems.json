@@ -1,0 +1,104 @@
+[
+  {
+    "name": "D - Knapsack 1",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_d",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "cp-algorithms: Knapsack",
+      "url": "https://cp-algorithms.com/dynamic_programming/knapsack.html"
+    }
+  },
+  {
+    "name": "Book Shop",
+    "url": "https://cses.fi/problemset/task/1158",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Soal yang sama dengan cerita lain. Tabel dua dimensi bisa terlalu besar.",
+    "via": {
+      "label": "USACO Guide: Knapsack DP",
+      "url": "https://usaco.guide/gold/knapsack"
+    }
+  },
+  {
+    "name": "Money Sums",
+    "url": "https://cses.fi/problemset/task/1745",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Bukan nilai terbaik, tapi jumlah mana saja yang bisa dibentuk.",
+    "via": {
+      "label": "USACO Guide: Knapsack DP",
+      "url": "https://usaco.guide/gold/knapsack"
+    }
+  },
+  {
+    "name": "E - Knapsack 2",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_e",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Kapasitas sampai 10⁹: tukar peran berat dan nilai.",
+    "via": {
+      "label": "cp-algorithms: Knapsack",
+      "url": "https://cp-algorithms.com/dynamic_programming/knapsack.html"
+    }
+  },
+  {
+    "name": "Two Sets II",
+    "url": "https://cses.fi/problemset/task/1093",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Berapa cara membagi 1 sampai n menjadi dua kelompok berjumlah sama?",
+    "via": {
+      "label": "USACO Guide: Knapsack DP",
+      "url": "https://usaco.guide/gold/knapsack"
+    }
+  },
+  {
+    "name": "Round Subset",
+    "url": "https://codeforces.com/contest/837/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Dua besaran sekaligus: tetapkan banyak faktor 5, maksimalkan faktor 2.",
+    "via": {
+      "label": "USACO Guide: Knapsack DP",
+      "url": "https://usaco.guide/gold/knapsack"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Glass Half Spilled",
+    "url": "https://codeforces.com/contest/1458/problem/B",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Pilih k gelas; dimensi tambahannya total kapasitas gelas yang dipilih.",
+    "via": {
+      "label": "USACO Guide: Knapsack DP",
+      "url": "https://usaco.guide/gold/knapsack"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Merge Not Sort",
+    "url": "https://codeforces.com/contest/1906/problem/E",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Pecah gabungan dua barisan menjadi blok, lalu isi tepat N dengan knapsack.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "J. Pyramids",
+    "url": "https://codeforces.com/gym/101175#J",
+    "judge": "World Finals 2011 (Codeforces Gym)",
+    "level": 6,
+    "note": "Barangnya piramida, kapasitasnya kubus. Meminimalkan banyak piramida lebih dulu.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2011",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2011-ICPC-World-Finals/finals2011solutions.pdf"
+    }
+  }
+]

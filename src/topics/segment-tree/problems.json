@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Dynamic Range Sum Queries",
+    "url": "https://cses.fi/problemset/task/1648",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung.",
+    "via": {
+      "label": "USACO Guide: Point Update Range Sum",
+      "url": "https://usaco.guide/gold/PURS"
+    }
+  },
+  {
+    "name": "Dynamic Range Minimum Queries",
+    "url": "https://cses.fi/problemset/task/1649",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Ganti penjumlahan dengan minimum, dan ganti nilai netralnya.",
+    "via": {
+      "label": "USACO Guide: Point Update Range Sum",
+      "url": "https://usaco.guide/gold/PURS"
+    }
+  },
+  {
+    "name": "Hotel Queries",
+    "url": "https://cses.fi/problemset/task/1143",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Turun dari akar untuk menemukan elemen pertama yang cukup besar.",
+    "via": {
+      "label": "USACO Guide: More Applications of Segment Tree",
+      "url": "https://usaco.guide/plat/segtree-ext"
+    }
+  },
+  {
+    "name": "Subarray Sum Queries",
+    "url": "https://cses.fi/problemset/task/1190",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Tiap simpul menyimpan empat nilai: jumlah, awalan, akhiran, dan subarray terbaik.",
+    "via": {
+      "label": "USACO Guide: More Applications of Segment Tree",
+      "url": "https://usaco.guide/plat/segtree-ext"
+    }
+  },
+  {
+    "name": "Sereja and Brackets",
+    "url": "https://codeforces.com/contest/380/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Simpul menyimpan kurung yang belum berpasangan, lalu digabung.",
+    "via": {
+      "label": "cp-algorithms: Segment Tree",
+      "url": "https://cp-algorithms.com/data_structures/segment_tree.html"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Serge and Dining Room",
+    "url": "https://codeforces.com/contest/1179/problem/C",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Ubah ceritanya menjadi \"posisi paling kanan dengan jumlah akhiran positif\".",
+    "via": {
+      "label": "USACO Guide: More Applications of Segment Tree",
+      "url": "https://usaco.guide/plat/segtree-ext"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "Maximize The Value",
+    "url": "https://codeforces.com/contest/1906/problem/F",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Sapu posisi dari kiri ke kanan; pohonnya di atas daftar operasi, menyimpan subarray terbesar.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Microwavable Subsequence",
+    "url": "https://codeforces.com/contest/2045/problem/I",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Hitung nilai berbeda di antara dua kemunculan dengan menyimpan kemunculan terakhir.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "G. Lava Moat",
+    "url": "https://github.com/icpcarchive/icpcarchive.github.io/blob/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-problems.pdf#G",
+    "judge": "World Finals 2025 (naskah soal, PDF)",
+    "level": 6,
+    "note": "Tiap sisi hidup di satu rentang ketinggian; rentang itu dibagi ke simpul segment tree.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-ICPC-Solutions.pdf"
+    }
+  }
+]
