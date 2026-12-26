@@ -1,0 +1,161 @@
+[
+  {
+    "name": "Convolution",
+    "url": "https://atcoder.jp/contests/practice2/tasks/practice2_f",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Persis kode di halaman ini.",
+    "via": {
+      "label": "AtCoder: naskah soal",
+      "url": "https://atcoder.jp/contests/practice2/tasks/practice2_f"
+    }
+  },
+  {
+    "name": "Convolution Mod",
+    "url": "https://judge.yosupo.jp/problem/convolution_mod",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Soal yang sama di juri lain.",
+    "via": {
+      "label": "USACO Guide: Introduction to Fast Fourier Transform",
+      "url": "https://usaco.guide/adv/fft"
+    }
+  },
+  {
+    "name": "Apples and Bananas",
+    "url": "https://cses.fi/problemset/task/2111",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Banyak pasangan apel dan pisang untuk tiap berat total. Koefisiennya adalah hitungan.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2111"
+    }
+  },
+  {
+    "name": "One Bit Positions",
+    "url": "https://cses.fi/problemset/task/2112",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Selisih posisi, bukan jumlah. Balik salah satunya.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2112"
+    }
+  },
+  {
+    "name": "Signal Processing",
+    "url": "https://cses.fi/problemset/task/2113",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Topeng digeser di atas sinyal: konvolusi dengan topeng yang dibalik.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2113"
+    }
+  },
+  {
+    "name": "Maximum Self-Matching",
+    "url": "https://www.spoj.com/problems/MAXMATCH/",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Geseran dengan huruf sama terbanyak. Satu konvolusi untuk tiap huruf.",
+    "via": {
+      "label": "cp-algorithms: Fast Fourier transform",
+      "url": "https://cp-algorithms.com/algebra/fft.html"
+    }
+  },
+  {
+    "name": "Convolution Mod 10^9+7",
+    "url": "https://judge.yosupo.jp/problem/convolution_mod_1000000007",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Modulusnya tidak cocok untuk NTT. Tiga modulus dan CRT.",
+    "via": {
+      "label": "USACO Guide: Introduction to Fast Fourier Transform",
+      "url": "https://usaco.guide/adv/fft"
+    }
+  },
+  {
+    "name": "Thief in a Shop",
+    "url": "https://codeforces.com/contest/632/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Ambil tepat k barang, boleh berulang. Pangkatkan polinomnya.",
+    "via": {
+      "label": "USACO Guide: Introduction to Fast Fourier Transform",
+      "url": "https://usaco.guide/adv/fft"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Running Competition",
+    "url": "https://codeforces.com/contest/1398/problem/G",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Panjang lintasan yang mungkin adalah selisih dua tiang. Satu konvolusi, lalu sieve kelipatan.",
+    "via": {
+      "label": "cp-algorithms: Fast Fourier transform",
+      "url": "https://cp-algorithms.com/algebra/fft.html"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Yet Another String Matching Problem",
+    "url": "https://codeforces.com/contest/954/problem/I",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Ongkos menyamakan pola di tiap geseran. Huruf yang harus disamakan digabung dengan DSU.",
+    "via": {
+      "label": "cp-algorithms: Fast Fourier transform",
+      "url": "https://cp-algorithms.com/algebra/fft.html"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "Frequency Table of Tree Distance",
+    "url": "https://judge.yosupo.jp/problem/frequency_table_of_tree_distance",
+    "judge": "Library Checker",
+    "level": 4,
+    "note": "Banyak pasangan simpul untuk tiap jarak. Centroid decomposition ditambah konvolusi.",
+    "via": {
+      "label": "USACO Guide: Introduction to Fast Fourier Transform",
+      "url": "https://usaco.guide/adv/fft"
+    }
+  },
+  {
+    "name": "Bánh Bò",
+    "url": "https://codeforces.com/contest/1938/problem/D",
+    "judge": "ICPC Asia Pacific Championship 2024",
+    "level": 5,
+    "note": "Menghitung pola garis di petak yang berulang. Generating function banyak variabel, lalu FFT.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2024",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2024-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 3300
+  },
+  {
+    "name": "Deck-Building Game",
+    "url": "https://codeforces.com/contest/1906/problem/K",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Konvolusi XOR, bukan jumlah. Belah dua supaya ukurannya tetap kecil.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "J. Tile Cutting",
+    "url": "https://codeforces.com/gym/101239#J",
+    "judge": "World Finals 2015 (Codeforces Gym)",
+    "level": 6,
+    "note": "Konvolusi banyak pembagi dengan dirinya sendiri, lalu nilai terbesar di sebuah rentang.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2015",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2015-ICPC-World-Finals/finals2015solutions.pdf"
+    }
+  }
+]

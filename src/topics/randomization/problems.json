@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Fall in Line",
+    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/practice-round/problems/C",
+    "judge": "MHC",
+    "level": 1,
+    "note": "Berapa titik yang harus pindah supaya semuanya segaris? Pilih dua titik acak, lalu hitung.",
+    "via": {
+      "label": "USACO Guide: Randomness",
+      "url": "https://usaco.guide/adv/random"
+    }
+  },
+  {
+    "name": "DZY Loves FFT",
+    "url": "https://codeforces.com/contest/444/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Inputnya sendiri acak, jadi cara yang tampak lambat ternyata cepat.",
+    "via": {
+      "label": "USACO Guide: Randomness",
+      "url": "https://usaco.guide/adv/random"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "Destiny",
+    "url": "https://codeforces.com/contest/840/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Angka yang mengisi lebih dari 1/k rentang. Lanjutan langsung dari panggung.",
+    "via": {
+      "label": "USACO Guide: Randomness",
+      "url": "https://usaco.guide/adv/random"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "共价大爷游长沙",
+    "url": "https://uoj.ac/problem/207",
+    "judge": "UOJ 207",
+    "level": 3,
+    "note": "Apakah satu sisi dilewati semua pasangan? Beri tiap pasangan angka acak, bandingkan XOR. Butuh link-cut tree.",
+    "via": {
+      "label": "OI Wiki: Randomised techniques",
+      "url": "https://oi-wiki.org/misc/rand-technique/"
+    }
+  },
+  {
+    "name": "Ghd",
+    "url": "https://codeforces.com/contest/364/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "FPB terbesar dari separuh angka. Satu angka acak masuk ke separuh itu dengan peluang ½.",
+    "via": {
+      "label": "USACO Guide: Randomness",
+      "url": "https://usaco.guide/adv/random"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "Gena and Second Distance",
+    "url": "https://codeforces.com/contest/442/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Titik di persegi panjang yang jarak terdekat keduanya sebesar mungkin. Urutan yang diacak membuat binary search jarang dijalankan.",
+    "via": {
+      "label": "USACO Guide: Randomness",
+      "url": "https://usaco.guide/adv/random"
+    },
+    "rating": 3100
+  },
+  {
+    "name": "同构判定鸭",
+    "url": "https://uoj.ac/problem/552",
+    "judge": "UOJ 552",
+    "level": 4,
+    "note": "Membandingkan himpunan kata yang tak terhingga dari dua graf. Hash-nya harus dirancang hati-hati.",
+    "via": {
+      "label": "OI Wiki: Randomised techniques",
+      "url": "https://oi-wiki.org/misc/rand-technique/"
+    }
+  },
+  {
+    "name": "New Flight Routes",
+    "url": "https://cses.fi/problemset/task/1685",
+    "judge": "CSES",
+    "level": 4,
+    "note": "Tambah penerbangan sesedikit mungkin supaya semua terhubung. Ada cara yang mengacak pasangannya.",
+    "via": {
+      "label": "OI Wiki: Randomised techniques",
+      "url": "https://oi-wiki.org/misc/rand-technique/"
+    }
+  },
+  {
+    "name": "Cursed Game",
+    "url": "https://codeforces.com/contest/1906/problem/C",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Interaktif. Untuk N = 3, kirim kertas acak: tiap percobaan menang dengan peluang ½.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 3000
+  },
+  {
+    "name": "I. Slot Machine",
+    "url": "https://github.com/icpcarchive/icpcarchive.github.io/blob/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-problems.pdf#I",
+    "judge": "World Finals 2025 (naskah soal, PDF)",
+    "level": 6,
+    "note": "Interaktif. Cara pastinya sekitar 3n² putaran, dan pengacakan bisa menghematnya lagi.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-ICPC-Solutions.pdf"
+    }
+  }
+]

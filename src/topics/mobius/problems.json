@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Counting Coprime Pairs",
+    "url": "https://cses.fi/problemset/task/2417",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis fungsi kedua di kode. Hitung kelipatan tiap d dengan sieve.",
+    "via": {
+      "label": "USACO Guide: Inclusion-Exclusion Principle",
+      "url": "https://usaco.guide/plat/PIE"
+    }
+  },
+  {
+    "name": "Enumerate Quotients",
+    "url": "https://judge.yosupo.jp/problem/enumerate_quotients",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Semua nilai ⌊N/x⌋ yang berbeda. Dasar dari penjumlahan per blok.",
+    "via": {
+      "label": "USACO Guide: Prefix Sums of Number-Theoretic Functions (Part 1)",
+      "url": "https://usaco.guide/adv/prefix-sums-nt-1"
+    }
+  },
+  {
+    "name": "[HAOI2011] Problem b",
+    "url": "https://www.luogu.com.cn/problem/P2522",
+    "judge": "Luogu P2522",
+    "level": 2,
+    "note": "Pasangan ber-FPB tepat k di sebuah persegi panjang, banyak pertanyaan.",
+    "via": {
+      "label": "OI Wiki: Möbius inversion",
+      "url": "https://oi-wiki.org/math/number-theory/mobius/"
+    }
+  },
+  {
+    "name": "Counting Square-free Integers",
+    "url": "https://judge.yosupo.jp/problem/counting_squarefrees",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Bilangan yang tidak habis dibagi kuadrat: jumlah μ(d) × ⌊n/d²⌋.",
+    "via": {
+      "label": "USACO Guide: Prefix Sums of Number-Theoretic Functions (Part 1)",
+      "url": "https://usaco.guide/adv/prefix-sums-nt-1"
+    }
+  },
+  {
+    "name": "LCM Sum",
+    "url": "https://www.spoj.com/problems/LCMSUM/",
+    "judge": "SPOJ",
+    "level": 3,
+    "note": "Jumlah KPK(i, n) untuk satu n, banyak pertanyaan.",
+    "via": {
+      "label": "OI Wiki: Möbius inversion",
+      "url": "https://oi-wiki.org/math/number-theory/mobius/"
+    }
+  },
+  {
+    "name": "Steps to One",
+    "url": "https://codeforces.com/contest/1139/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Nilai harapan sampai FPB menjadi 1. Jumlahkan peluang \"belum 1\" lewat μ.",
+    "via": {
+      "label": "OI Wiki: Möbius inversion",
+      "url": "https://oi-wiki.org/math/number-theory/mobius/"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "LCMs",
+    "url": "https://atcoder.jp/contests/agc038/tasks/agc038_c",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Jumlah KPK semua pasangan di array.",
+    "via": {
+      "label": "OI Wiki: Möbius inversion",
+      "url": "https://oi-wiki.org/math/number-theory/mobius/"
+    }
+  },
+  {
+    "name": "Sum of Totient Function",
+    "url": "https://judge.yosupo.jp/problem/sum_of_totient_function",
+    "judge": "Library Checker",
+    "level": 4,
+    "note": "Jumlah φ sampai 10¹⁰, tanpa menyimpan semuanya.",
+    "via": {
+      "label": "USACO Guide: Prefix Sums of Number-Theoretic Functions (Part 1)",
+      "url": "https://usaco.guide/adv/prefix-sums-nt-1"
+    }
+  },
+  {
+    "name": "简单的数学题",
+    "url": "https://www.luogu.com.cn/problem/P3768",
+    "judge": "Luogu P3768",
+    "level": 4,
+    "note": "Jumlah i·j·FPB(i, j) sampai 10¹⁰.",
+    "via": {
+      "label": "OI Wiki: Möbius inversion",
+      "url": "https://oi-wiki.org/math/number-theory/mobius/"
+    }
+  },
+  {
+    "name": "GCDDCG",
+    "url": "https://codeforces.com/contest/2045/problem/K",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Dua tumpukan kartu yang tidak berbagi kartu, masing-masing dengan FPB tertentu. μ dipakai dua kali.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2900
+  }
+]

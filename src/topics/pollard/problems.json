@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Primality Test",
+    "url": "https://judge.yosupo.jp/problem/primality_test",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Miller-Rabin saja, untuk bilangan sampai 10¹⁸.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/primality_test"
+    }
+  },
+  {
+    "name": "Prime or Not",
+    "url": "https://www.spoj.com/problems/PON/",
+    "judge": "SPOJ",
+    "level": 1,
+    "note": "Soal yang sama di juri lain.",
+    "via": {
+      "label": "cp-algorithms: Primality tests",
+      "url": "https://cp-algorithms.com/algebra/primality_tests.html"
+    }
+  },
+  {
+    "name": "Factorize",
+    "url": "https://judge.yosupo.jp/problem/factorize",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Persis kode di halaman ini.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/factorize"
+    }
+  },
+  {
+    "name": "【模板】Pollard-Rho",
+    "url": "https://www.luogu.com.cn/problem/P4718",
+    "judge": "Luogu P4718",
+    "level": 2,
+    "note": "Faktor prima terbesar, dengan batas waktu ketat. Kalikan dulu banyak selisih sebelum menghitung FPB.",
+    "via": {
+      "label": "OI Wiki: Pollard rho",
+      "url": "https://oi-wiki.org/math/number-theory/pollard-rho/"
+    }
+  },
+  {
+    "name": "Integer Factorization (15 digits)",
+    "url": "https://www.spoj.com/problems/FACT0/",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Masih bisa dengan pembagian biasa yang rapi. Bandingkan waktunya.",
+    "via": {
+      "label": "cp-algorithms: Integer factorization",
+      "url": "https://cp-algorithms.com/algebra/factorization.html"
+    }
+  },
+  {
+    "name": "Divisions",
+    "url": "https://codeforces.com/gym/100753",
+    "judge": "GCPC 2015 (Codeforces Gym)",
+    "level": 3,
+    "note": "Banyak pembagi dari satu bilangan besar.",
+    "via": {
+      "label": "cp-algorithms: Integer factorization",
+      "url": "https://cp-algorithms.com/algebra/factorization.html"
+    }
+  },
+  {
+    "name": "Division",
+    "url": "https://codeforces.com/contest/1444/problem/A",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Bilangannya sampai 10¹⁸, tapi yang perlu difaktorkan hanya yang kecil. Pilih angka yang tepat dulu.",
+    "via": {
+      "label": "OI Wiki: Pollard rho",
+      "url": "https://oi-wiki.org/math/number-theory/pollard-rho/"
+    },
+    "rating": 1500
+  },
+  {
+    "name": "Investigating a Prime Pattern",
+    "url": "https://projecteuler.net/problem=146",
+    "judge": "Project Euler 146",
+    "level": 3,
+    "note": "Enam bilangan prima berurutan di sekitar n². Saring dengan sisa bagi, sisanya uji prima.",
+    "via": {
+      "label": "cp-algorithms: Primality tests",
+      "url": "https://cp-algorithms.com/algebra/primality_tests.html"
+    }
+  },
+  {
+    "name": "Integer Factorization (29 digits)",
+    "url": "https://www.spoj.com/problems/FACT2/",
+    "judge": "SPOJ",
+    "level": 4,
+    "note": "Lewat dari 64 bit, jadi perkalian modulonya harus ditulis sendiri.",
+    "via": {
+      "label": "cp-algorithms: Integer factorization",
+      "url": "https://cp-algorithms.com/algebra/factorization.html"
+    }
+  }
+]
