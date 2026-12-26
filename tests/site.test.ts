@@ -77,7 +77,8 @@ describe.each(Object.entries(topics))('%s', (path, topic) => {
     expect(new Set(list.map((p) => p.url)).size).toBe(list.length)
     for (const p of list) {
       expect(p.name && p.judge && p.note && p.via.label).toBeTruthy()
-      for (const url of [p.url, p.via.url]) expect(url).toMatch(/^https:\/\//)
+      // POJ has no https.
+      for (const url of [p.url, p.via.url]) expect(url).toMatch(/^(https:\/\/|http:\/\/poj\.org\/)/)
     }
   })
 })

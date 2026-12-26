@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Minimum Euclidean Distance",
+    "url": "https://cses.fi/problemset/task/2194",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2194"
+    }
+  },
+  {
+    "name": "Closest Pair of Points",
+    "url": "https://judge.yosupo.jp/problem/closest_pair",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Cetak nomor kedua titiknya, untuk banyak kasus uji.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/closest_pair"
+    }
+  },
+  {
+    "name": "The Closest Pair Problem",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1186",
+    "judge": "UVa 10245",
+    "level": 1,
+    "note": "Jaraknya pecahan, dan ada pesan khusus kalau terlalu jauh.",
+    "via": {
+      "label": "cp-algorithms: Finding the nearest pair of points",
+      "url": "https://cp-algorithms.com/geometry/nearest_points.html"
+    }
+  },
+  {
+    "name": "Minimum Sum",
+    "url": "https://codeforces.com/contest/120/problem/J",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Tiap vektor boleh dibalik tandanya. Berapa jumlah terpendek dua vektor?",
+    "via": {
+      "label": "cp-algorithms: Finding the nearest pair of points",
+      "url": "https://cp-algorithms.com/geometry/nearest_points.html"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Closest Triple",
+    "url": "https://www.spoj.com/problems/CLOSEST/",
+    "judge": "SPOJ CLOSEST",
+    "level": 3,
+    "note": "Tiga titik dengan jumlah jarak terkecil.",
+    "via": {
+      "label": "cp-algorithms: Finding the nearest pair of points",
+      "url": "https://cp-algorithms.com/geometry/nearest_points.html"
+    }
+  },
+  {
+    "name": "National Park",
+    "url": "https://acm.timus.ru/problem.aspx?space=1&num=1514",
+    "judge": "Timus 1514",
+    "level": 3,
+    "note": "Segitiga dengan keliling terkecil di antara banyak pohon.",
+    "via": {
+      "label": "cp-algorithms: Finding the nearest pair of points",
+      "url": "https://cp-algorithms.com/geometry/nearest_points.html"
+    }
+  },
+  {
+    "name": "I. Stable Planetary System",
+    "url": "https://qoj.ac/contest/989#I",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Dua planet dengan periode sama jaraknya tetap, jadi bagian itu menjadi closest pair.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  }
+]

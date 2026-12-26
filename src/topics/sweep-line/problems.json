@@ -1,0 +1,124 @@
+[
+  {
+    "name": "Restaurant Customers",
+    "url": "https://cses.fi/problemset/task/1619",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Sapuan paling sederhana: orang datang dan pergi.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "No Smoking!",
+    "url": "https://acm.timus.ru/problem.aspx?space=1&num=1469",
+    "judge": "Timus 1469",
+    "level": 2,
+    "note": "Persis soal di panggung, dan harus menyebut pasangannya.",
+    "via": {
+      "label": "cp-algorithms: Search for a pair of intersecting segments",
+      "url": "https://cp-algorithms.com/geometry/intersecting_segments.html"
+    }
+  },
+  {
+    "name": "Cow Steeplechase II",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=943",
+    "judge": "USACO Silver",
+    "level": 2,
+    "note": "Temukan satu pasangan, lalu tentukan mana yang dibuang.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "Square Overlap",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=227",
+    "judge": "USACO Old Silver",
+    "level": 2,
+    "note": "Dua persegi yang bertumpuk: jaga jendela selebar satu persegi.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "Hill Walk",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=266",
+    "judge": "USACO Old Gold",
+    "level": 3,
+    "note": "Bessie turun dari bukit ke bukit: cari ruas tepat di bawahnya.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "2017 - Plahte",
+    "url": "https://oj.uz/problem/view/COCI17_plahte",
+    "judge": "COI",
+    "level": 3,
+    "note": "Susun lembaran bersarang menjadi tree, lalu hitung warnanya.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "2006 - Walk",
+    "url": "https://oj.uz/problem/view/CEOI06_walk",
+    "judge": "CEOI",
+    "level": 4,
+    "note": "Jalan terpendek melewati gedung, dengan DP di ujung gedung.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "Roads",
+    "url": "https://codeforces.com/contest/1402/problem/B",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Hubungkan ruas yang tidak berpotongan dengan jalan baru.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "G. Oil",
+    "url": "https://codeforces.com/gym/101242#G",
+    "judge": "World Finals 2016 (Codeforces Gym)",
+    "level": 6,
+    "note": "Sapuannya berputar mengelilingi tiap titik, bukan bergeser.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2016",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2016-ICPC-World-Finals/finals2016solutions.pdf"
+    }
+  },
+  {
+    "name": "L. Visual Python++",
+    "url": "https://codeforces.com/gym/101471#L",
+    "judge": "World Finals 2017 (Codeforces Gym)",
+    "level": 6,
+    "note": "Pasangkan sudut persegi panjang, lalu sapu sekali lagi untuk memeriksa.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2017",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2017-ICPC-World-Finals/finals2017solutions.pdf"
+    }
+  },
+  {
+    "name": "F. Directing Rainfall",
+    "url": "https://codeforces.com/gym/102511#F",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Sapuan menentukan urutan terpal dari atas ke bawah. Setelahnya soal struktur data.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Line Segment Intersection",
+    "url": "https://cses.fi/problemset/task/2190",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis fungsi di halaman ini.",
+    "via": {
+      "label": "USACO Guide: Geometry Primitives",
+      "url": "https://usaco.guide/plat/geo-pri"
+    }
+  },
+  {
+    "name": "No Smoking!",
+    "url": "https://acm.timus.ru/problem.aspx?space=1&num=1469",
+    "judge": "Timus 1469",
+    "level": 2,
+    "note": "Cari dua rokok yang bersentuhan di antara 50.000. Semua pasangan terlalu lambat.",
+    "via": {
+      "label": "cp-algorithms: Search for a pair of intersecting segments",
+      "url": "https://cp-algorithms.com/geometry/intersecting_segments.html"
+    }
+  },
+  {
+    "name": "Cow Steeplechase II",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=943",
+    "judge": "USACO Silver",
+    "level": 2,
+    "note": "Buang satu ruas supaya tidak ada lagi yang bersentuhan.",
+    "via": {
+      "label": "USACO Guide: Sweep Line",
+      "url": "https://usaco.guide/plat/sweep-line"
+    }
+  },
+  {
+    "name": "Cut Length",
+    "url": "https://codeforces.com/contest/598/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Panjang garis yang ada di dalam poligon yang boleh melekuk.",
+    "via": {
+      "label": "USACO Guide: Geometry Primitives",
+      "url": "https://usaco.guide/plat/geo-pri"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "Spaceship Exploration",
+    "url": "https://codeforces.com/contest/1906/problem/D",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Garis lurus lawan poligon cembung, untuk banyak pertanyaan.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "G. Panda Preserve",
+    "url": "https://codeforces.com/gym/102482#G",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Sisi diagram Voronoi dipotongkan dengan sisi poligon.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]

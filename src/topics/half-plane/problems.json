@@ -1,0 +1,90 @@
+[
+  {
+    "name": "G - Intersection of Polygons",
+    "url": "https://atcoder.jp/contests/abc251/tasks/abc251_g",
+    "judge": "AtCoder ABC 251",
+    "level": 1,
+    "note": "Banyak salinan poligon yang digeser: per arah sisi, cukup simpan yang paling ketat.",
+    "via": {
+      "label": "Pembahasan ABC 251 G",
+      "url": "https://atcoder.jp/contests/abc251/editorial/3992"
+    }
+  },
+  {
+    "name": "Art Gallery",
+    "url": "http://poj.org/problem?id=1279",
+    "judge": "POJ 1279",
+    "level": 1,
+    "note": "Luas tempat yang bisa melihat seluruh dinding.",
+    "via": {
+      "label": "cp-algorithms: Half-plane intersection",
+      "url": "https://cp-algorithms.com/geometry/halfplane-intersection.html"
+    }
+  },
+  {
+    "name": "Uyuw's Concert",
+    "url": "http://poj.org/problem?id=2451",
+    "judge": "POJ 2451",
+    "level": 2,
+    "note": "Sampai 20.000 garis, jadi harus O(n log n).",
+    "via": {
+      "label": "cp-algorithms: Half-plane intersection",
+      "url": "https://cp-algorithms.com/geometry/halfplane-intersection.html"
+    }
+  },
+  {
+    "name": "凸多边形 (Convex Polygons)",
+    "url": "https://www.luogu.com.cn/problem/P4196",
+    "judge": "Luogu P4196 (CQOI 2006)",
+    "level": 2,
+    "note": "Luas irisan beberapa poligon cembung.",
+    "via": {
+      "label": "OI Wiki: Half-plane intersection",
+      "url": "https://oi-wiki.org/geometry/half-plane/"
+    }
+  },
+  {
+    "name": "Most Distant Point from the Sea",
+    "url": "http://poj.org/problem?id=3525",
+    "judge": "POJ 3525",
+    "level": 3,
+    "note": "Binary search jarak, geser semua sisi ke dalam.",
+    "via": {
+      "label": "cp-algorithms: Half-plane intersection",
+      "url": "https://cp-algorithms.com/geometry/halfplane-intersection.html"
+    }
+  },
+  {
+    "name": "Feng Shui",
+    "url": "http://poj.org/problem?id=3384",
+    "judge": "POJ 3384",
+    "level": 3,
+    "note": "Dua karpet bundar: geser sisi, lalu cari dua titik terjauh.",
+    "via": {
+      "label": "cp-algorithms: Half-plane intersection",
+      "url": "https://cp-algorithms.com/geometry/halfplane-intersection.html"
+    }
+  },
+  {
+    "name": "Triathlon",
+    "url": "http://poj.org/problem?id=1755",
+    "judge": "POJ 1755",
+    "level": 4,
+    "note": "Siapa yang bisa menang? Kecepatan diubah menjadi syarat linear.",
+    "via": {
+      "label": "cp-algorithms: Half-plane intersection",
+      "url": "https://cp-algorithms.com/geometry/halfplane-intersection.html"
+    }
+  },
+  {
+    "name": "Arrow",
+    "url": "https://dmoj.ca/problem/ccoprep3p3",
+    "judge": "DMOJ ccoprep3p3",
+    "level": 4,
+    "note": "Di daftar cp-algorithms ditandai menengah ke sulit. Baca dulu, lalu cari syarat linearnya.",
+    "via": {
+      "label": "cp-algorithms: Half-plane intersection",
+      "url": "https://cp-algorithms.com/geometry/halfplane-intersection.html"
+    }
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Point in Polygon",
+    "url": "https://cses.fi/problemset/task/2192",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Geometry Primitives",
+      "url": "https://usaco.guide/plat/geo-pri"
+    }
+  },
+  {
+    "name": "G - Polygon and Points",
+    "url": "https://atcoder.jp/contests/abc296/tasks/abc296_g",
+    "judge": "AtCoder ABC 296",
+    "level": 2,
+    "note": "Poligon cembung dan banyak pertanyaan: pakai versi O(log n).",
+    "via": {
+      "label": "Pembahasan ABC 296 G (bahasa Jepang)",
+      "url": "https://atcoder.jp/contests/abc296/editorial/6109"
+    }
+  },
+  {
+    "name": "Polygons",
+    "url": "https://codeforces.com/contest/166/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Apakah seluruh poligon ada di dalam poligon cembung yang lain?",
+    "via": {
+      "label": "cp-algorithms: Point inside convex polygon",
+      "url": "https://cp-algorithms.com/geometry/point-in-convex-polygon.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Very simple problem",
+    "url": "https://codeforces.com/contest/55/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Banyak segitiga yang memuat satu titik: hitung yang tidak memuatnya.",
+    "via": {
+      "label": "cp-algorithms: Point inside convex polygon",
+      "url": "https://cp-algorithms.com/geometry/point-in-convex-polygon.html"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "Cut Length",
+    "url": "https://codeforces.com/contest/598/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Bagian garis di antara dua perpotongan: di dalam atau di luar?",
+    "via": {
+      "label": "USACO Guide: Geometry Primitives",
+      "url": "https://usaco.guide/plat/geo-pri"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "G. Panda Preserve",
+    "url": "https://codeforces.com/gym/102482#G",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Titik diagram Voronoi hanya dihitung kalau ada di dalam poligon.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]

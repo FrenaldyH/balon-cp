@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Point Location Test",
+    "url": "https://cses.fi/problemset/task/2189",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Geometry Primitives",
+      "url": "https://usaco.guide/plat/geo-pri"
+    }
+  },
+  {
+    "name": "C - Convex Quadrilateral",
+    "url": "https://atcoder.jp/contests/abc266/tasks/abc266_c",
+    "judge": "AtCoder ABC 266",
+    "level": 1,
+    "note": "Periksa arah belok di keempat sudut.",
+    "via": {
+      "label": "Pembahasan ABC 266 C",
+      "url": "https://atcoder.jp/contests/abc266/editorial/4703"
+    }
+  },
+  {
+    "name": "Max Points on a Line",
+    "url": "https://leetcode.com/problems/max-points-on-a-line/description",
+    "judge": "LeetCode",
+    "level": 2,
+    "note": "Titik segaris terbanyak: cross product nol.",
+    "via": {
+      "label": "USACO Guide: Geometry Primitives",
+      "url": "https://usaco.guide/plat/geo-pri"
+    }
+  },
+  {
+    "name": "Sort Points by Argument",
+    "url": "https://judge.yosupo.jp/problem/sort_points_by_argument",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Urutkan menurut sudut tanpa atan2.",
+    "via": {
+      "label": "USACO Guide: Geometry Primitives",
+      "url": "https://usaco.guide/plat/geo-pri"
+    }
+  },
+  {
+    "name": "Laser Takahashi",
+    "url": "https://atcoder.jp/contests/abc442/tasks/abc442_e",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Berputar searah jarum jam dan hitung monster yang terlewati.",
+    "via": {
+      "label": "USACO Guide: Geometry Primitives",
+      "url": "https://usaco.guide/plat/geo-pri"
+    }
+  },
+  {
+    "name": "B. Magical Barrier",
+    "url": "https://qoj.ac/contest/1109#B",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Untuk tiap ruas, titik lain dibagi menjadi kiri dan kanan, lalu dihitung dengan sapuan melingkar.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  }
+]

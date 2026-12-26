@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Beauty Contest G",
+    "url": "https://www.luogu.com.cn/problem/P1452",
+    "judge": "Luogu P1452",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "OI Wiki: Rotating calipers",
+      "url": "https://oi-wiki.org/geometry/rotating-calipers/"
+    }
+  },
+  {
+    "name": "Furthest Pair of Points",
+    "url": "https://judge.yosupo.jp/problem/furthest_pair",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Cetak nomor kedua titiknya, untuk banyak kasus uji.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/furthest_pair"
+    }
+  },
+  {
+    "name": "最小矩形覆盖 (Minimum Rectangle Cover)",
+    "url": "https://www.luogu.com.cn/problem/P3187",
+    "judge": "Luogu P3187",
+    "level": 2,
+    "note": "Tiga penunjuk sekaligus: seberang, kiri, dan kanan.",
+    "via": {
+      "label": "OI Wiki: Rotating calipers",
+      "url": "https://oi-wiki.org/geometry/rotating-calipers/"
+    }
+  },
+  {
+    "name": "Bridge Across Islands",
+    "url": "http://poj.org/problem?id=3608",
+    "judge": "POJ 3608",
+    "level": 3,
+    "note": "Jarak terdekat dua poligon cembung yang terpisah.",
+    "via": {
+      "label": "OI Wiki: Rotating calipers",
+      "url": "https://oi-wiki.org/geometry/rotating-calipers/"
+    }
+  },
+  {
+    "name": "Framing Pictures",
+    "url": "https://codeforces.com/contest/1578/problem/F",
+    "judge": "ICPC WF Moscow Invitational 2021",
+    "level": 4,
+    "note": "Rata-rata luas bingkai kalau fotonya diputar.",
+    "via": {
+      "label": "OI Wiki: Rotating calipers",
+      "url": "https://oi-wiki.org/geometry/rotating-calipers/"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "K. Trash Removal",
+    "url": "https://codeforces.com/gym/101175#K",
+    "judge": "World Finals 2011 (Codeforces Gym)",
+    "level": 6,
+    "note": "Lebar celah terkecil yang bisa dilewati sebuah poligon.",
+    "via": {
+      "label": "OI Wiki: Rotating calipers",
+      "url": "https://oi-wiki.org/geometry/rotating-calipers/"
+    }
+  },
+  {
+    "name": "J. Spin Doctor",
+    "url": "https://codeforces.com/gym/101242#J",
+    "judge": "World Finals 2016 (Codeforces Gym)",
+    "level": 6,
+    "note": "Dua garis singgung sejajar diputar mengelilingi selubung.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2016",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2016-ICPC-World-Finals/finals2016solutions.pdf"
+    }
+  }
+]

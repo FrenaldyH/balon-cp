@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Non-Flying Weather",
+    "url": "https://acm.timus.ru/problem.aspx?space=1&num=1894",
+    "judge": "Timus 1894",
+    "level": 1,
+    "note": "Berapa jauh awan harus bergeser, paling sedikit, sampai lepas dari bandara?",
+    "via": {
+      "label": "cp-algorithms: Minkowski sum of convex polygons",
+      "url": "https://cp-algorithms.com/geometry/minkowski.html"
+    }
+  },
+  {
+    "name": "战争 (War)",
+    "url": "https://loj.ac/p/2549",
+    "judge": "LibreOJ 2549 (JSOI 2018)",
+    "level": 2,
+    "note": "Setelah digeser, apakah dua kelompok masih bertabrakan? Satu titik dalam poligon per pertanyaan.",
+    "via": {
+      "label": "OI Wiki: Convex hull, bagian Minkowski sum",
+      "url": "https://oi-wiki.org/geometry/convex-hull/"
+    }
+  },
+  {
+    "name": "Mogohu-Rea Idol",
+    "url": "https://codeforces.com/contest/87/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Tiga bentuk dijumlahkan, dan tiap pertanyaan menjadi titik dalam poligon.",
+    "via": {
+      "label": "cp-algorithms: Minkowski sum of convex polygons",
+      "url": "https://cp-algorithms.com/geometry/minkowski.html"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Geometers Anonymous Club",
+    "url": "https://codeforces.com/contest/1195/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Berapa sudut hasil penjumlahan poligon l sampai r? Hitung arah sisi yang berbeda.",
+    "via": {
+      "label": "cp-algorithms: Minkowski sum of convex polygons",
+      "url": "https://cp-algorithms.com/geometry/minkowski.html"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "C. Conquer the World",
+    "url": "https://codeforces.com/gym/102482#C",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Fungsi biaya yang cembung digabung dengan Minkowski sum di tiap simpul tree.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]
