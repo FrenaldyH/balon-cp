@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Salary Queries",
+    "url": "https://cses.fi/problemset/task/1144",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Gaji sampai 10⁹: hitung banyak karyawan per rentang gaji.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1144"
+    }
+  },
+  {
+    "name": "2012 - Monkey and Apple-trees",
+    "url": "https://oj.uz/problem/view/IZhO12_apple",
+    "judge": "IZhO",
+    "level": 2,
+    "note": "Isi rentang dengan 1 dan jumlahkan, posisi sampai 10⁹. Perlu lazy juga.",
+    "via": {
+      "label": "USACO Guide: Sparse Segment Trees",
+      "url": "https://usaco.guide/plat/sparse-segtree"
+    }
+  },
+  {
+    "name": "2005 - Mountain",
+    "url": "https://dmoj.ca/problem/ioi05p2",
+    "judge": "IOI",
+    "level": 2,
+    "note": "Jalur roller coaster sepanjang 10⁹, dengan isi rentang.",
+    "via": {
+      "label": "USACO Guide: Sparse Segment Trees",
+      "url": "https://usaco.guide/plat/sparse-segtree"
+    }
+  },
+  {
+    "name": "2015 - Happiness",
+    "url": "https://oj.uz/problem/view/Balkan15_HAPPINESS",
+    "judge": "Balkan OI",
+    "level": 3,
+    "note": "Nilai koin sampai 10¹². Cari jumlah pertama yang tidak bisa dibentuk.",
+    "via": {
+      "label": "USACO Guide: Sparse Segment Trees",
+      "url": "https://usaco.guide/plat/sparse-segtree"
+    }
+  },
+  {
+    "name": "2013 - Game",
+    "url": "https://oj.uz/problem/view/IOI13_game",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Segment tree di dalam segment tree, dan memorinya ketat.",
+    "via": {
+      "label": "USACO Guide: 2D Range Queries",
+      "url": "https://usaco.guide/plat/2DRQ"
+    }
+  }
+]

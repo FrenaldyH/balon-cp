@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Distinct Values Queries",
+    "url": "https://cses.fi/problemset/task/1734",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1734"
+    }
+  },
+  {
+    "name": "Intersection Points",
+    "url": "https://cses.fi/problemset/task/1740",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Garis datar menambah dan menghapus tanda, garis tegak menjumlahkan.",
+    "via": {
+      "label": "USACO Guide: Range Queries with Sweep Line",
+      "url": "https://usaco.guide/plat/range-sweep"
+    }
+  },
+  {
+    "name": "Why Did the Cow Cross the Road II",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=721",
+    "judge": "USACO Platinum",
+    "level": 2,
+    "note": "Penyeberangan terbanyak tanpa berpotongan: seperti LCS, tapi nilai terbaiknya dicari di segment tree.",
+    "via": {
+      "label": "USACO Guide: Range Queries with Sweep Line",
+      "url": "https://usaco.guide/plat/range-sweep"
+    }
+  },
+  {
+    "name": "Slingshot",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=816",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Uraikan nilai mutlaknya, lalu sapu dua kali.",
+    "via": {
+      "label": "USACO Guide: Range Queries with Sweep Line",
+      "url": "https://usaco.guide/plat/range-sweep"
+    }
+  },
+  {
+    "name": "Load Balancing",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=624",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Sapu garis tegak, dan cari garis datar terbaik di segment tree.",
+    "via": {
+      "label": "USACO Guide: Range Queries with Sweep Line",
+      "url": "https://usaco.guide/plat/range-sweep"
+    }
+  },
+  {
+    "name": "Robot Path",
+    "url": "https://cses.fi/problemset/task/1742",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Cari tabrakan pertama robot dengan jejaknya sendiri.",
+    "via": {
+      "label": "USACO Guide: Range Queries with Sweep Line",
+      "url": "https://usaco.guide/plat/range-sweep"
+    }
+  },
+  {
+    "name": "2019 - Hedgehog Daniyar and Algorithms",
+    "url": "https://oj.uz/problem/view/IZhO19_sortbooks",
+    "judge": "IZhO",
+    "level": 4,
+    "note": "Pasangan terbesar di tiap rentang, dengan bantuan stack.",
+    "via": {
+      "label": "USACO Guide: Range Queries with Sweep Line",
+      "url": "https://usaco.guide/plat/range-sweep"
+    }
+  },
+  {
+    "name": "Maximize The Value",
+    "url": "https://codeforces.com/contest/1906/problem/F",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Query diurutkan menurut K, dan operasinya masuk dan keluar dari segment tree.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "I. A Safe Bet",
+    "url": "https://codeforces.com/gym/101205#I",
+    "judge": "World Finals 2012 (Codeforces Gym)",
+    "level": 6,
+    "note": "Hitung perpotongan jejak sinar dari dua arah, dengan sweep dan Fenwick tree.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2012",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2012-ICPC-World-Finals/finals2012solutions.pdf"
+    }
+  }
+]

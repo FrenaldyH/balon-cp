@@ -1,0 +1,95 @@
+[
+  {
+    "name": "D-query",
+    "url": "https://www.spoj.com/problems/DQUERY",
+    "judge": "SPOJ",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    }
+  },
+  {
+    "name": "XOR and Favorite Number",
+    "url": "https://codeforces.com/contest/617/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Prefix XOR, lalu hitung pasangan yang XOR-nya k di dalam jendela.",
+    "via": {
+      "label": "cp-algorithms: Sqrt Decomposition",
+      "url": "https://cp-algorithms.com/data_structures/sqrt_decomposition.html"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "Powerful array",
+    "url": "https://codeforces.com/contest/86/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Saat satu elemen masuk, jawabannya berubah sebesar nilai itu dikali selisih kuadrat hitungannya.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "Robin Hood Archery",
+    "url": "https://codeforces.com/contest/2014/problem/H",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Yang dijaga: banyak nilai yang muncul ganjil kali.",
+    "via": {
+      "label": "cp-algorithms: Sqrt Decomposition",
+      "url": "https://cp-algorithms.com/data_structures/sqrt_decomposition.html"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Tree and Queries",
+    "url": "https://codeforces.com/contest/375/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Tree dulu diubah menjadi array dengan Euler tour.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Ann and Books",
+    "url": "https://codeforces.com/contest/877/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Pasangan dengan selisih prefix tepat k.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "COT2 - Count on a tree II",
+    "url": "https://www.spoj.com/problems/COT2",
+    "judge": "SPOJ",
+    "level": 4,
+    "note": "Mo pada jalur di tree, bukan pada rentang.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    }
+  },
+  {
+    "name": "2019 - Examination",
+    "url": "https://oj.uz/problem/view/JOI19_examination",
+    "judge": "JOI",
+    "level": 4,
+    "note": "Tiga syarat sekaligus. Bisa juga dengan CDQ.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    }
+  }
+]

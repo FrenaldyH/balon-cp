@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Forest Queries II",
+    "url": "https://cses.fi/problemset/task/1739",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, isinya 0 dan 1.",
+    "via": {
+      "label": "USACO Guide: 2D Range Queries",
+      "url": "https://usaco.guide/plat/2DRQ"
+    }
+  },
+  {
+    "name": "Why Did the Cow Cross the Road III",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=722",
+    "judge": "USACO Platinum",
+    "level": 2,
+    "note": "Hitung pasangan dengan tiga syarat. Satu dihilangkan dengan mengurutkan.",
+    "via": {
+      "label": "USACO Guide: 2D Range Queries",
+      "url": "https://usaco.guide/plat/2DRQ"
+    }
+  },
+  {
+    "name": "Mowing the Field",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=601",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Jejak pemotong rumput yang saling berpotongan, dengan jeda waktu.",
+    "via": {
+      "label": "USACO Guide: 2D Range Queries",
+      "url": "https://usaco.guide/plat/2DRQ"
+    }
+  },
+  {
+    "name": "2019 - Street Lamps",
+    "url": "https://oj.uz/problem/view/APIO19_street_lamps",
+    "judge": "APIO",
+    "level": 4,
+    "note": "Tiap perubahan lampu menjadi penambahan di sebuah persegi panjang.",
+    "via": {
+      "label": "USACO Guide: 2D Range Queries",
+      "url": "https://usaco.guide/plat/2DRQ"
+    }
+  },
+  {
+    "name": "2013 - Game",
+    "url": "https://oj.uz/problem/view/IOI13_game",
+    "judge": "IOI",
+    "level": 4,
+    "note": "FPB persegi panjang di grid yang sangat besar.",
+    "via": {
+      "label": "USACO Guide: 2D Range Queries",
+      "url": "https://usaco.guide/plat/2DRQ"
+    }
+  },
+  {
+    "name": "L. Happy Travelling",
+    "url": "https://qoj.ac/contest/989#L",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "DP yang tiap langkahnya mencari maksimum di dua persegi panjang.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "G. The Only Mode",
+    "url": "https://qoj.ac/contest/1109#G",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Ubah menjadi titik dengan tiga syarat, lalu hilangkan satu dengan urutan proses.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  }
+]

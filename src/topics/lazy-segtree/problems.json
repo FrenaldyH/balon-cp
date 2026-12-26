@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Range Updates and Sums",
+    "url": "https://cses.fi/problemset/task/1735",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Tambah rentang, isi rentang, jumlah rentang. Perhatikan urutan titipannya.",
+    "via": {
+      "label": "USACO Guide: Range Update Range Query",
+      "url": "https://usaco.guide/plat/RURQ"
+    }
+  },
+  {
+    "name": "Counting Haybales",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=578",
+    "judge": "USACO Platinum",
+    "level": 1,
+    "note": "Tambah rentang, lalu tanya minimum dan jumlah.",
+    "via": {
+      "label": "USACO Guide: Range Update Range Query",
+      "url": "https://usaco.guide/plat/RURQ"
+    }
+  },
+  {
+    "name": "Range Affine Range Sum",
+    "url": "https://judge.yosupo.jp/problem/range_affine_range_sum",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Titipannya fungsi b·x + c. Pikirkan cara menumpuk dua fungsi.",
+    "via": {
+      "label": "USACO Guide: Range Update Range Query",
+      "url": "https://usaco.guide/plat/RURQ"
+    }
+  },
+  {
+    "name": "Polynomial Queries",
+    "url": "https://cses.fi/problemset/task/1736",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Yang ditambahkan 1, 2, 3, … Titipannya dua angka, bukan satu.",
+    "via": {
+      "label": "USACO Guide: Range Update Range Query",
+      "url": "https://usaco.guide/plat/RURQ"
+    }
+  },
+  {
+    "name": "Prefix Sum Queries",
+    "url": "https://cses.fi/problemset/task/2166",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Simpan prefix sum di pohonnya: mengubah satu elemen berarti menambah satu rentang.",
+    "via": {
+      "label": "USACO Guide: Range Update Range Query",
+      "url": "https://usaco.guide/plat/RURQ"
+    }
+  },
+  {
+    "name": "Bessie's Snow Cow",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=973",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Subtree menjadi rentang lewat Euler tour, lalu buang warna yang bertumpuk.",
+    "via": {
+      "label": "USACO Guide: Range Update Range Query",
+      "url": "https://usaco.guide/plat/RURQ"
+    }
+  },
+  {
+    "name": "Please, another Queries on Array?",
+    "url": "https://codeforces.com/contest/1114/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Titipan perkalian, ditambah bitmask faktor prima untuk totient.",
+    "via": {
+      "label": "cp-algorithms: Segment Tree",
+      "url": "https://cp-algorithms.com/data_structures/segment_tree.html"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "DZY Loves Fibonacci Numbers",
+    "url": "https://codeforces.com/contest/446/problem/C",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Yang ditambahkan potongan Fibonacci. Jumlah dua potongan tetap berpola sama.",
+    "via": {
+      "label": "cp-algorithms: Segment Tree",
+      "url": "https://cp-algorithms.com/data_structures/segment_tree.html"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Aquatic Dragon",
+    "url": "https://codeforces.com/contest/2045/problem/D",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "DP dengan segment tree yang rentangnya terus digeser nilainya.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 3500
+  }
+]

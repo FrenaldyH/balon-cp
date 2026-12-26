@@ -1,0 +1,90 @@
+[
+  {
+    "name": "School Excursion",
+    "url": "https://cses.fi/problemset/task/1706",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung. Beratnya ukuran komponen graf.",
+    "via": {
+      "label": "USACO Guide: (Optional) Bitsets",
+      "url": "https://usaco.guide/plat/bitsets"
+    }
+  },
+  {
+    "name": "Triangle",
+    "url": "https://atcoder.jp/contests/abc258/tasks/abc258_g",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Hitung segitiga: irisan dua baris matriks ketetanggaan.",
+    "via": {
+      "label": "USACO Guide: (Optional) Bitsets",
+      "url": "https://usaco.guide/plat/bitsets"
+    }
+  },
+  {
+    "name": "Reachable Nodes",
+    "url": "https://cses.fi/problemset/task/2138",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Satu bitset per simpul, digabung menurut urutan topologis.",
+    "via": {
+      "label": "USACO Guide: (Optional) Bitsets",
+      "url": "https://usaco.guide/plat/bitsets"
+    }
+  },
+  {
+    "name": "2019 - Nautilus",
+    "url": "https://oj.uz/problem/view/BOI19_nautilus",
+    "judge": "Baltic OI",
+    "level": 2,
+    "note": "Semua posisi kapal digeser sekaligus di grid.",
+    "via": {
+      "label": "USACO Guide: (Optional) Bitsets",
+      "url": "https://usaco.guide/plat/bitsets"
+    }
+  },
+  {
+    "name": "Cowpatibility",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=862",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "Pasangan yang tidak punya rasa yang sama.",
+    "via": {
+      "label": "USACO Guide: (Optional) Bitsets",
+      "url": "https://usaco.guide/plat/bitsets"
+    }
+  },
+  {
+    "name": "Lots of Triangles",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=672",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Titik di dalam segitiga = irisan tiga himpunan.",
+    "via": {
+      "label": "USACO Guide: (Optional) Bitsets",
+      "url": "https://usaco.guide/plat/bitsets"
+    }
+  },
+  {
+    "name": "2017 - Bootfall",
+    "url": "https://oj.uz/problem/view/IZhO17_bootfall",
+    "judge": "IZhO",
+    "level": 4,
+    "note": "Subset sum yang barangnya bisa dikeluarkan lagi.",
+    "via": {
+      "label": "USACO Guide: (Optional) Bitsets",
+      "url": "https://usaco.guide/plat/bitsets"
+    }
+  },
+  {
+    "name": "Balancing Network (T=1)",
+    "url": "https://atcoder.jp/contests/agc041/tasks/agc041_e",
+    "judge": "AtCoder",
+    "level": 4,
+    "note": "Proses jaringannya dari belakang, satu bitset per kabel.",
+    "via": {
+      "label": "USACO Guide: (Optional) Bitsets",
+      "url": "https://usaco.guide/plat/bitsets"
+    }
+  }
+]

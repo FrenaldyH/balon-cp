@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Dynamic Range Sum Queries",
+    "url": "https://cses.fi/problemset/task/1648",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    }
+  },
+  {
+    "name": "Holes",
+    "url": "https://codeforces.com/contest/13/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Lompatan antar lubang: simpan tujuan pertama di luar blok.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "Hop Sugoroku",
+    "url": "https://atcoder.jp/contests/abc335/tasks/abc335_f",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Lompatan sepanjang A: yang kecil dan yang besar ditangani berbeda.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    }
+  },
+  {
+    "name": "Points on Plane",
+    "url": "https://codeforces.com/contest/576/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Urutkan titik per kolom blok, naik lalu turun bergantian.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Tree Queries",
+    "url": "https://codeforces.com/contest/1254/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Tetangga dibagi menurut derajat, berat dan ringan.",
+    "via": {
+      "label": "USACO Guide: Square Root Decomposition",
+      "url": "https://usaco.guide/plat/sqrt"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "E. Substring Sort",
+    "url": "https://qoj.ac/contest/1109#E",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Pembahasan resminya membagi string menjadi √N blok.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  }
+]
