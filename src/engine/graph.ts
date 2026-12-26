@@ -5,11 +5,11 @@ import { rand } from './run.ts'
 export type Edge = [from: number, to: number]
 export type WeightedEdge = [from: number, to: number, weight: number]
 
-/** Rejects loops and repeated edges, which the drawing cannot show. */
+/** Rejects unknown nodes, loops and repeated edges, which the drawing cannot show. */
 function checkEdges(rows: number[][], n: number, directed: boolean) {
   const seen = new Set<string>()
   rows.forEach(([a, b], i) => {
-    if (a > n || b > n) throw new Error(`Sisi, baris ${i + 1}: simpul harus 1 sampai ${n}.`)
+    if (a < 1 || b < 1 || a > n || b > n) throw new Error(`Sisi, baris ${i + 1}: simpul harus 1 sampai ${n}.`)
     if (a === b) throw new Error(`Sisi, baris ${i + 1}: simpul ${a} terhubung ke dirinya sendiri.`)
     const key = directed ? `${a} ${b}` : `${Math.min(a, b)} ${Math.max(a, b)}`
     if (seen.has(key)) throw new Error(`Sisi, baris ${i + 1}: ${a} dan ${b} sudah dihubungkan sebelumnya.`)
@@ -17,19 +17,18 @@ function checkEdges(rows: number[][], n: number, directed: boolean) {
   })
 }
 
-/** Lines of "u v w". */
-export function parseEdges(text: string | undefined, n: number, max: number, directed: boolean): WeightedEdge[] {
-  const rows = parseRows(text, { name: 'Sisi', min: 1, max: 99 }, 3, 1, max) as WeightedEdge[]
+/** Lines of "u v" followed by other numbers, `width` numbers in total and none below `min`. */
+export function parseGraph(text: string | undefined, n: number, max: number, directed: boolean, width: number, min = 1): number[][] {
+  const rows = parseRows(text, { name: 'Sisi', min, max: 99 }, width, 1, max)
   checkEdges(rows, n, directed)
   return rows
 }
 
+/** Lines of "u v w". */
+export const parseEdges = (text: string | undefined, n: number, max: number, directed: boolean, min = 1) => parseGraph(text, n, max, directed, 3, min) as WeightedEdge[]
+
 /** Lines of "u v", without weights. */
-export function parsePairs(text: string | undefined, n: number, max: number, directed = false): Edge[] {
-  const rows = parseRows(text, { name: 'Sisi', min: 1, max: 99 }, 2, 1, max) as Edge[]
-  checkEdges(rows, n, directed)
-  return rows
-}
+export const parsePairs = (text: string | undefined, n: number, max: number, directed = false) => parseGraph(text, n, max, directed, 2) as Edge[]
 
 /** A tree with root 1: the parents of nodes 2, 3, 4, …, each with a smaller number than its child. */
 export function parseParents(text: string | undefined, minCount: number, maxCount: number): number[] {
