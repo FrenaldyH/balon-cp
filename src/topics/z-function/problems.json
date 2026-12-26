@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Z Algorithm",
+    "url": "https://judge.yosupo.jp/problem/zalgorithm",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Persis kode di halaman ini. Perhatikan isi z[0] yang diminta.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "String Functions",
+    "url": "https://cses.fi/problemset/task/2107",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Hitung z dan pi untuk kata yang sama, lalu bandingkan keduanya.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/2107"
+    }
+  },
+  {
+    "name": "Finding Periods",
+    "url": "https://cses.fi/problemset/task/1733",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Semua periode: cari i dengan i + z[i] = n.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "Password",
+    "url": "https://codeforces.com/contest/126/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Potongan yang ada di awal, di akhir, dan juga di tengah.",
+    "via": {
+      "label": "cp-algorithms: Z-function",
+      "url": "https://cp-algorithms.com/string/z-function.html"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Periodic Strings",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=396",
+    "judge": "UVa 455",
+    "level": 2,
+    "note": "Periode terpendek yang membagi panjang kata.",
+    "via": {
+      "label": "cp-algorithms: Z-function",
+      "url": "https://cp-algorithms.com/string/z-function.html"
+    }
+  },
+  {
+    "name": "Vasya and Big Integers",
+    "url": "https://codeforces.com/contest/1051/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Potong angka raksasa menjadi bagian yang nilainya dibatasi. DP, dan perbandingannya dengan z.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "''a'' String Problem",
+    "url": "https://codeforces.com/contest/1984/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Potong kata menurut letak huruf selain a. Berapa banyak a yang boleh ikut di depan?",
+    "via": {
+      "label": "cp-algorithms: Z-function",
+      "url": "https://cp-algorithms.com/string/z-function.html"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Concatenation with intersection",
+    "url": "https://codeforces.com/contest/1313/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Dua z: satu dari depan, satu dari belakang. Lalu gabungkan dengan struktur data.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "E. Mugen E",
+    "url": "https://qoj.ac/contest/2755#E",
+    "judge": "ICPC Jakarta 2025 (QOJ)",
+    "level": 5,
+    "note": "DP atas panjang awalan yang cocok. Perpindahannya disiapkan dengan KMP, Z, atau hashing.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2025",
+      "url": "https://competition.binus.ac.id/icpc2025/icpc_analysis.pdf"
+    }
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Longest Palindrome",
+    "url": "https://cses.fi/problemset/task/1111",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "Enumerate Palindromes",
+    "url": "https://judge.yosupo.jp/problem/enumerate_palindromes",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Cetak semua panjangnya, termasuk pusat di antara huruf.",
+    "via": {
+      "label": "cp-algorithms: Manacher",
+      "url": "https://cp-algorithms.com/string/manacher.html"
+    }
+  },
+  {
+    "name": "All Palindromes",
+    "url": "https://cses.fi/problemset/task/3138",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Untuk tiap posisi, palindrom terpanjang yang berakhir di sana. Sapu dari pusat paling kiri.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3138"
+    }
+  },
+  {
+    "name": "Extend to Palindrome",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2470",
+    "judge": "UVa 11475",
+    "level": 2,
+    "note": "Tambah huruf sesedikit mungkin di belakang. Cari palindrom yang menyentuh ujung.",
+    "via": {
+      "label": "cp-algorithms: Manacher",
+      "url": "https://cp-algorithms.com/string/manacher.html"
+    }
+  },
+  {
+    "name": "Prefix-Suffix Palindrome (Hard version)",
+    "url": "https://codeforces.com/contest/1326/problem/D2",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Ambil dulu bagian depan dan belakang yang saling mencerminkan, lalu cari palindrom di ujung sisanya.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Number of Palindromes",
+    "url": "https://www.spoj.com/problems/NUMOFPAL/",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Hitung semuanya: tiap pusat menyumbang beberapa.",
+    "via": {
+      "label": "cp-algorithms: Manacher",
+      "url": "https://cp-algorithms.com/string/manacher.html"
+    }
+  },
+  {
+    "name": "Sonya and Matrix Beauty",
+    "url": "https://codeforces.com/contest/1080/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Kolom demi kolom menjadi satu kata, dan \"huruf\"-nya adalah isi baris yang diringkas.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Palisection",
+    "url": "https://codeforces.com/contest/17/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Pasangan palindrom yang bersinggungan. Lebih mudah menghitung yang tidak.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 2900
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Eertree",
+    "url": "https://judge.yosupo.jp/problem/eertree",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Cetak pohonnya: induk dan link tiap simpul.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/eertree"
+    }
+  },
+  {
+    "name": "【模板】回文自动机",
+    "url": "https://www.luogu.com.cn/problem/P5496",
+    "judge": "Luogu P5496",
+    "level": 1,
+    "note": "Untuk tiap posisi, berapa palindrom yang berakhir di sana? Itu kedalaman di pohon link.",
+    "via": {
+      "label": "Luogu: naskah soal",
+      "url": "https://www.luogu.com.cn/problem/P5496"
+    }
+  },
+  {
+    "name": "2014 - Palindrome",
+    "url": "https://oj.uz/problem/view/APIO14_palindrome",
+    "judge": "APIO",
+    "level": 2,
+    "note": "Panjang kali banyak kemunculan, cari yang terbesar.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "[国家集训队] 拉拉队排练",
+    "url": "https://www.luogu.com.cn/problem/P1659",
+    "judge": "Luogu P1659",
+    "level": 2,
+    "note": "Kalikan k palindrom ganjil terpanjang. Butuh banyak kemunculan dan pangkat cepat.",
+    "via": {
+      "label": "OI Wiki: Palindromic tree",
+      "url": "https://oi-wiki.org/string/pam/"
+    }
+  },
+  {
+    "name": "[国家集训队] 最长双回文串",
+    "url": "https://www.luogu.com.cn/problem/P4555",
+    "judge": "Luogu P4555",
+    "level": 3,
+    "note": "Dua palindrom bersambung sepanjang mungkin. Kerjakan dari depan dan dari belakang.",
+    "via": {
+      "label": "OI Wiki: Palindromic tree",
+      "url": "https://oi-wiki.org/string/pam/"
+    }
+  },
+  {
+    "name": "[SHOI2011] 双倍回文",
+    "url": "https://www.luogu.com.cn/problem/P4287",
+    "judge": "Luogu P4287",
+    "level": 3,
+    "note": "Palindrom yang separuhnya juga palindrom. Butuh link kedua: yang panjangnya paling banyak separuh.",
+    "via": {
+      "label": "OI Wiki: Palindromic tree",
+      "url": "https://oi-wiki.org/string/pam/"
+    }
+  },
+  {
+    "name": "Palindrome Partition",
+    "url": "https://codeforces.com/contest/932/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Potong kata supaya potongan depan dan belakang berpasangan. Selang-seling dulu, lalu pecah menjadi palindrom.",
+    "via": {
+      "label": "USACO Guide: String Suffix Structures",
+      "url": "https://usaco.guide/adv/string-suffix"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "Palindromic Magic",
+    "url": "https://codeforces.com/contest/1081/problem/H",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Palindrom berbeda dari menggabungkan dua kata. Sangat sulit.",
+    "via": {
+      "label": "USACO Guide: String Suffix Structures",
+      "url": "https://usaco.guide/adv/string-suffix"
+    },
+    "rating": 3500
+  }
+]

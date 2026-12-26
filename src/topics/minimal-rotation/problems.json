@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Minimal Rotation",
+    "url": "https://cses.fi/problemset/task/1110",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "【模板】最小表示法",
+    "url": "https://www.luogu.com.cn/problem/P1368",
+    "judge": "Luogu P1368",
+    "level": 1,
+    "note": "Soal yang sama dengan angka sebagai huruf.",
+    "via": {
+      "label": "Luogu: naskah soal",
+      "url": "https://www.luogu.com.cn/problem/P1368"
+    }
+  },
+  {
+    "name": "Glass Beads",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=660",
+    "judge": "UVa 719",
+    "level": 1,
+    "note": "Titik potong terbaik di kalung manik. Kalau seri, posisi paling kecil.",
+    "via": {
+      "label": "cp-algorithms: Lyndon factorization",
+      "url": "https://cp-algorithms.com/string/lyndon_factorization.html"
+    }
+  },
+  {
+    "name": "Lyndon Factorization",
+    "url": "https://judge.yosupo.jp/problem/lyndon_factorization",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Pecah kata menjadi bagian yang masing-masing adalah rotasi terkecilnya sendiri.",
+    "via": {
+      "label": "Library Checker: naskah soal",
+      "url": "https://judge.yosupo.jp/problem/lyndon_factorization"
+    }
+  },
+  {
+    "name": "[JSOI2019] 节日庆典",
+    "url": "https://www.luogu.com.cn/problem/P5334",
+    "judge": "Luogu P5334",
+    "level": 4,
+    "note": "Rotasi terkecil untuk tiap awalan kata, bukan hanya kata lengkapnya.",
+    "via": {
+      "label": "Luogu: naskah soal",
+      "url": "https://www.luogu.com.cn/problem/P5334"
+    }
+  }
+]

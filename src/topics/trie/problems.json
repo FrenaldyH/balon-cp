@@ -1,0 +1,116 @@
+[
+  {
+    "name": "于是他错误的点名开始了",
+    "url": "https://www.luogu.com.cn/problem/P2580",
+    "judge": "Luogu P2580",
+    "level": 1,
+    "note": "Daftar nama, lalu pertanyaan: ada, tidak ada, atau sudah pernah disebut?",
+    "via": {
+      "label": "OI Wiki: Trie",
+      "url": "https://oi-wiki.org/string/trie/"
+    }
+  },
+  {
+    "name": "Word Combinations",
+    "url": "https://cses.fi/problemset/task/1731",
+    "judge": "CSES",
+    "level": 1,
+    "note": "DP memecah teks menjadi kata kamus, sambil berjalan di trie.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "Vlak",
+    "url": "https://oj.uz/problem/view/COCI20_vlak",
+    "judge": "COCI",
+    "level": 2,
+    "note": "Dua pemain mengetik huruf bergantian. Tiap simpul trie menang atau kalah.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "Type Printer",
+    "url": "https://oj.uz/problem/view/IOI08_printer",
+    "judge": "IOI",
+    "level": 2,
+    "note": "Mencetak semua kata dengan tombol sesedikit mungkin. DFS, dan kata terpanjang terakhir.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "Maximum Xor Subarray",
+    "url": "https://cses.fi/problemset/task/1655",
+    "judge": "CSES",
+    "level": 2,
+    "note": "XOR terbesar dari potongan berurutan: prefix XOR dan trie biner.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "Beautiful Subarrays",
+    "url": "https://codeforces.com/contest/665/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Hitung potongan dengan XOR paling sedikit k. Simpan banyaknya di tiap simpul.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Short Code",
+    "url": "https://codeforces.com/contest/965/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Pendekkan tiap kata menjadi awalan yang berbeda. Serakah di trie, dengan heap per subtree.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 2200
+  },
+  {
+    "name": "Xor-MST",
+    "url": "https://codeforces.com/contest/888/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Minimum spanning tree dengan bobot XOR. Belah menurut bit terbesar.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "2016 - Selling RNA Strands",
+    "url": "https://oj.uz/problem/view/JOI16_selling_rna",
+    "judge": "JOI",
+    "level": 4,
+    "note": "Awalan dan akhiran sekaligus: dua trie, lalu pertanyaan persegi panjang.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "Xorderable Array",
+    "url": "https://codeforces.com/contest/2045/problem/J",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Aturan urutan yang bergantung pada P dan Q, diperiksa bit demi bit di trie.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2600
+  }
+]

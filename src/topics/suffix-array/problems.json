@@ -1,0 +1,126 @@
+[
+  {
+    "name": "Suffix Array",
+    "url": "https://judge.yosupo.jp/problem/suffixarray",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Persis kode di halaman ini. Untuk panjang 500.000, pakai versi radix sort.",
+    "via": {
+      "label": "USACO Guide: Suffix Array",
+      "url": "https://usaco.guide/adv/suffix-array"
+    }
+  },
+  {
+    "name": "Number of Substrings",
+    "url": "https://judge.yosupo.jp/problem/number_of_substrings",
+    "judge": "Library Checker",
+    "level": 1,
+    "note": "Semua potongan dikurangi jumlah LCP.",
+    "via": {
+      "label": "USACO Guide: Suffix Array",
+      "url": "https://usaco.guide/adv/suffix-array"
+    }
+  },
+  {
+    "name": "Lexicographical Substring Search",
+    "url": "https://www.spoj.com/problems/SUBLEX/",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Potongan ke-k menurut kamus. Tiap akhiran menyumbang beberapa potongan baru.",
+    "via": {
+      "label": "cp-algorithms: Suffix array",
+      "url": "https://cp-algorithms.com/string/suffix-array.html"
+    }
+  },
+  {
+    "name": "Longest Common Substring",
+    "url": "https://www.spoj.com/problems/LCS/",
+    "judge": "SPOJ",
+    "level": 2,
+    "note": "Gabungkan dua kata dengan pemisah.",
+    "via": {
+      "label": "cp-algorithms: Suffix array",
+      "url": "https://cp-algorithms.com/string/suffix-array.html"
+    }
+  },
+  {
+    "name": "Stammering Aliens",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3358",
+    "judge": "UVa 12206",
+    "level": 3,
+    "note": "Potongan terpanjang yang muncul paling sedikit m kali: LCP terkecil di jendela.",
+    "via": {
+      "label": "cp-algorithms: Suffix array",
+      "url": "https://cp-algorithms.com/string/suffix-array.html"
+    }
+  },
+  {
+    "name": "Forbidden Indices",
+    "url": "https://codeforces.com/contest/873/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Sebagian posisi tidak boleh menjadi akhir. Balik katanya, lalu histogram di atas LCP.",
+    "via": {
+      "label": "cp-algorithms: Suffix array",
+      "url": "https://cp-algorithms.com/string/suffix-array.html"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "Standing Out from the Herd",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=768",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Potongan yang hanya dimiliki satu sapi, untuk tiap sapi.",
+    "via": {
+      "label": "USACO Guide: Suffix Array",
+      "url": "https://usaco.guide/adv/suffix-array"
+    }
+  },
+  {
+    "name": "String Transform",
+    "url": "https://cses.fi/problemset/task/1113",
+    "judge": "CSES",
+    "level": 4,
+    "note": "Kebalikan Burrows-Wheeler: kembalikan kata dari kolom terakhirnya.",
+    "via": {
+      "label": "USACO Guide: Suffix Array",
+      "url": "https://usaco.guide/adv/suffix-array"
+    }
+  },
+  {
+    "name": "Yet Another LCP Problem",
+    "url": "https://codeforces.com/contest/1073/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Jumlah LCP antara dua himpunan akhiran.",
+    "via": {
+      "label": "USACO Guide: String Suffix Structures",
+      "url": "https://usaco.guide/adv/string-suffix"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Compare Suffixes",
+    "url": "https://codeforces.com/contest/2206/problem/A",
+    "judge": "ICPC Asia Pacific Championship 2026",
+    "level": 5,
+    "note": "Interaktif: juri hanya mau membandingkan dua akhiran. Bangun urutannya dari belakang.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2026",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2026-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 3500
+  },
+  {
+    "name": "G. First of Her Name",
+    "url": "https://codeforces.com/gym/102511#G",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Urutkan semua nama dengan cara penggandaan yang sama, lalu binary search.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]

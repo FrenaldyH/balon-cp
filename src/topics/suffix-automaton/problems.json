@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Distinct Substrings",
+    "url": "https://cses.fi/problemset/task/2105",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "cp-algorithms: Suffix automaton",
+      "url": "https://cp-algorithms.com/string/suffix-automaton.html"
+    }
+  },
+  {
+    "name": "Counting Patterns",
+    "url": "https://cses.fi/problemset/task/2103",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Ikuti panah untuk tiap pola, lalu baca berapa kali keadaan itu muncul.",
+    "via": {
+      "label": "cp-algorithms: Suffix automaton",
+      "url": "https://cp-algorithms.com/string/suffix-automaton.html"
+    }
+  },
+  {
+    "name": "Pattern Positions",
+    "url": "https://cses.fi/problemset/task/2104",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Posisi pertama tiap pola. Simpan ujung pertama di tiap keadaan.",
+    "via": {
+      "label": "cp-algorithms: Suffix automaton",
+      "url": "https://cp-algorithms.com/string/suffix-automaton.html"
+    }
+  },
+  {
+    "name": "Substring Distribution",
+    "url": "https://cses.fi/problemset/task/2110",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Banyak potongan berbeda untuk tiap panjang. Tiap keadaan mencakup satu rentang panjang.",
+    "via": {
+      "label": "cp-algorithms: Suffix automaton",
+      "url": "https://cp-algorithms.com/string/suffix-automaton.html"
+    }
+  },
+  {
+    "name": "String",
+    "url": "https://codeforces.com/contest/128/problem/B",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Potongan ke-k, dan yang kembar dihitung sebanyak kemunculannya.",
+    "via": {
+      "label": "cp-algorithms: Suffix automaton",
+      "url": "https://cp-algorithms.com/string/suffix-automaton.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "[SDOI2016] 生成魔咒",
+    "url": "https://loj.ac/p/2033",
+    "judge": "LibreOJ 2033",
+    "level": 3,
+    "note": "Banyak potongan berbeda setelah tiap huruf ditambahkan. Hurufnya sampai 10⁹, jadi pakai map.",
+    "via": {
+      "label": "OI Wiki: Suffix automaton",
+      "url": "https://oi-wiki.org/string/sam/"
+    }
+  },
+  {
+    "name": "Cyclical Quest",
+    "url": "https://codeforces.com/contest/235/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Berapa kali rotasi sebuah kata muncul. Tambah huruf di belakang, buang di depan lewat link.",
+    "via": {
+      "label": "USACO Guide: String Suffix Structures",
+      "url": "https://usaco.guide/adv/string-suffix"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "Paper task",
+    "url": "https://codeforces.com/contest/653/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Potongan berbeda yang juga kurung sah.",
+    "via": {
+      "label": "USACO Guide: String Suffix Structures",
+      "url": "https://usaco.guide/adv/string-suffix"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Indie Album",
+    "url": "https://codeforces.com/contest/1207/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Lagu disimpan sebagai pohon versi. Hitung kemunculan lewat pohon link.",
+    "via": {
+      "label": "USACO Guide: String Suffix Structures",
+      "url": "https://usaco.guide/adv/string-suffix"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "Security",
+    "url": "https://codeforces.com/contest/1037/problem/H",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Potongan terkecil yang lebih besar dari sebuah kata, hanya dari rentang [l, r].",
+    "via": {
+      "label": "USACO Guide: String Suffix Structures",
+      "url": "https://usaco.guide/adv/string-suffix"
+    },
+    "rating": 3200
+  }
+]

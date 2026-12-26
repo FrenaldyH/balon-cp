@@ -1,0 +1,104 @@
+[
+  {
+    "name": "AC 自动机（简单版）",
+    "url": "https://www.luogu.com.cn/problem/P3808",
+    "judge": "Luogu P3808",
+    "level": 1,
+    "note": "Berapa pola yang muncul paling sedikit sekali?",
+    "via": {
+      "label": "OI Wiki: AC automaton",
+      "url": "https://oi-wiki.org/string/ac-automaton/"
+    }
+  },
+  {
+    "name": "Finding Patterns",
+    "url": "https://cses.fi/problemset/task/2102",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Untuk tiap pola: muncul atau tidak.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "【模板】AC 自动机",
+    "url": "https://www.luogu.com.cn/problem/P5357",
+    "judge": "Luogu P5357",
+    "level": 2,
+    "note": "Berapa kali tiap pola muncul. Alirkan hitungan lewat link.",
+    "via": {
+      "label": "OI Wiki: AC automaton",
+      "url": "https://oi-wiki.org/string/ac-automaton/"
+    }
+  },
+  {
+    "name": "I Love Strings!!",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1620",
+    "judge": "UVa 10679",
+    "level": 2,
+    "note": "Banyak pertanyaan pendek terhadap satu teks panjang.",
+    "via": {
+      "label": "cp-algorithms: Aho-Corasick",
+      "url": "https://cp-algorithms.com/string/aho_corasick.html"
+    }
+  },
+  {
+    "name": "Censoring",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=533",
+    "judge": "USACO Gold",
+    "level": 2,
+    "note": "Kata terlarang dihapus sambil jalan. Simpan keadaan automaton di tumpukan.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    }
+  },
+  {
+    "name": "You Are Given Some Strings...",
+    "url": "https://codeforces.com/contest/1202/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Gabungan dua pola di dalam teks. Hitung yang berakhir dan yang mulai di tiap posisi.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "x-prime Substrings",
+    "url": "https://codeforces.com/contest/1400/problem/F",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Hapus digit supaya tidak ada potongan berjumlah x. DP dengan simpul automaton.",
+    "via": {
+      "label": "cp-algorithms: Aho-Corasick",
+      "url": "https://cp-algorithms.com/string/aho_corasick.html"
+    },
+    "rating": 2800
+  },
+  {
+    "name": "Frequency of String",
+    "url": "https://codeforces.com/contest/963/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Potongan terpendek yang memuat pola k kali. Panjang pola yang berbeda hanya sekitar √n.",
+    "via": {
+      "label": "USACO Guide: String Searching",
+      "url": "https://usaco.guide/adv/string-search"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "G. First of Her Name",
+    "url": "https://codeforces.com/gym/102511#G",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Tiap nama adalah huruf ditambah nama ibunya. Balik semuanya, lalu taruh pertanyaannya di trie.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]
