@@ -1,0 +1,123 @@
+[
+  {
+    "name": "Hidden Integer",
+    "url": "https://cses.fi/problemset/task/3112",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Tebak angka 1 sampai 10⁹ dengan paling banyak 30 pertanyaan. Tempat terbaik untuk belajar format dan flush.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3112"
+    }
+  },
+  {
+    "name": "Hidden Permutation",
+    "url": "https://cses.fi/problemset/task/3139",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3139"
+    }
+  },
+  {
+    "name": "Colored Chairs",
+    "url": "https://cses.fi/problemset/task/3273",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Cari dua kursi bersebelahan yang sewarna. Apa yang pasti ada di separuh lingkaran?",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3273"
+    }
+  },
+  {
+    "name": "2017 - Easter Eggs",
+    "url": "https://oj.uz/problem/view/info1cup17_eastereggs",
+    "judge": "InfO(1) Cup",
+    "level": 2,
+    "note": "Binary search di tree: urutan DFS membuat tiap awalan tetap terhubung.",
+    "via": {
+      "label": "USACO Guide: Interactive and Communication Problems",
+      "url": "https://usaco.guide/adv/interactive"
+    }
+  },
+  {
+    "name": "Permuted Binary Strings",
+    "url": "https://cses.fi/problemset/task/3228",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Satu pertanyaan menjawab semua posisi sekaligus. Pikirkan bit demi bit.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3228"
+    }
+  },
+  {
+    "name": "2013 - Cave",
+    "url": "https://oj.uz/problem/view/IOI13_cave",
+    "judge": "IOI",
+    "level": 3,
+    "note": "Saklar dan pintu. Tiap saklar dicari dengan binary search.",
+    "via": {
+      "label": "USACO Guide: Interactive and Communication Problems",
+      "url": "https://usaco.guide/adv/interactive"
+    }
+  },
+  {
+    "name": "2018 - Combo",
+    "url": "https://oj.uz/problem/view/IOI18_combo",
+    "judge": "IOI",
+    "level": 3,
+    "note": "Menebak kombinasi tombol huruf demi huruf. Satu pertanyaan bisa menguji beberapa tebakan.",
+    "via": {
+      "label": "USACO Guide: Interactive and Communication Problems",
+      "url": "https://usaco.guide/adv/interactive"
+    }
+  },
+  {
+    "name": "2017 - The Big Prize",
+    "url": "https://oj.uz/problem/view/IOI17_prize",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Mencari hadiah terbesar di antara banyak kotak. Hadiah besar selalu sedikit.",
+    "via": {
+      "label": "USACO Guide: Interactive and Communication Problems",
+      "url": "https://usaco.guide/adv/interactive"
+    }
+  },
+  {
+    "name": "2016 - Gap",
+    "url": "https://oj.uz/problem/view/APIO16_gap",
+    "judge": "APIO",
+    "level": 4,
+    "note": "Mencari selisih terbesar, dan yang bisa ditanya hanya terkecil dan terbesar di sebuah rentang nilai.",
+    "via": {
+      "label": "USACO Guide: Interactive and Communication Problems",
+      "url": "https://usaco.guide/adv/interactive"
+    }
+  },
+  {
+    "name": "2014 - Rail",
+    "url": "https://oj.uz/problem/view/IOI14_rail",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Letak semua stasiun ditentukan hanya dari pertanyaan jarak.",
+    "via": {
+      "label": "USACO Guide: Interactive and Communication Problems",
+      "url": "https://usaco.guide/adv/interactive"
+    }
+  },
+  {
+    "name": "A. Riddle of the Sphinx",
+    "url": "https://codeforces.com/gym/105255#A",
+    "judge": "World Finals 2023 (Codeforces Gym)",
+    "level": 6,
+    "note": "Lima pertanyaan, dan satu jawabannya bohong. Sketsa juri menyebutnya soal interaktif yang mudah.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2023",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2023-ICPC-World-Finals/finals2023solutions.pdf"
+    }
+  }
+]

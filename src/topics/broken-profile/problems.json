@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Counting Tilings",
+    "url": "https://cses.fi/problemset/task/2181",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, dengan panjang sampai 1000.",
+    "via": {
+      "label": "USACO Guide: DP on Broken Profile",
+      "url": "https://usaco.guide/adv/dp-broken-profile"
+    }
+  },
+  {
+    "name": "Tri Tiling",
+    "url": "https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1859",
+    "judge": "UVa 10918",
+    "level": 1,
+    "note": "Papan 3 × n. Coba dulu dengan kode ini, lalu cari rumusnya.",
+    "via": {
+      "label": "cp-algorithms: Broken profile",
+      "url": "https://cp-algorithms.com/dynamic_programming/profile-dynamics.html"
+    }
+  },
+  {
+    "name": "Mondriaan's Dream",
+    "url": "https://acm.hdu.edu.cn/showproblem.php?pid=1400",
+    "judge": "HDU 1400",
+    "level": 1,
+    "note": "Papan sampai 11 × 11.",
+    "via": {
+      "label": "OI Wiki: Plug DP",
+      "url": "https://oi-wiki.org/dp/plug/"
+    }
+  },
+  {
+    "name": "Eat the Trees",
+    "url": "https://acm.hdu.edu.cn/showproblem.php?pid=1693",
+    "judge": "HDU 1693",
+    "level": 2,
+    "note": "Menutup papan dengan putaran, bukan domino. Yang diingat batas antar sel.",
+    "via": {
+      "label": "OI Wiki: Plug DP",
+      "url": "https://oi-wiki.org/dp/plug/"
+    }
+  },
+  {
+    "name": "Guards In The Storehouse",
+    "url": "https://codeforces.com/contest/845/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Penjaga melihat ke kanan dan ke bawah. Satu sel boleh dibiarkan tidak terjaga.",
+    "via": {
+      "label": "USACO Guide: DP on Broken Profile",
+      "url": "https://usaco.guide/adv/dp-broken-profile"
+    },
+    "rating": 2500
+  },
+  {
+    "name": "2020 - Selotejp",
+    "url": "https://dmoj.ca/problem/coci20c3p4",
+    "judge": "COCI",
+    "level": 3,
+    "note": "Menutup lubang dengan selotip mendatar dan tegak, sesedikit mungkin potongan.",
+    "via": {
+      "label": "USACO Guide: DP on Broken Profile",
+      "url": "https://usaco.guide/adv/dp-broken-profile"
+    }
+  },
+  {
+    "name": "2006 - Connect",
+    "url": "https://qoj.ac/contest/3174/problem/17237",
+    "judge": "CEOI",
+    "level": 4,
+    "note": "Menurut USACO Guide, keadaannya batas antar sel, bukan selnya.",
+    "via": {
+      "label": "USACO Guide: DP on Broken Profile",
+      "url": "https://usaco.guide/adv/dp-broken-profile"
+    }
+  },
+  {
+    "name": "Formula 1",
+    "url": "https://acm.timus.ru/problem.aspx?space=1&num=1519",
+    "judge": "Timus 1519",
+    "level": 4,
+    "note": "Satu putaran saja yang menutup semua sel. Keadaannya harus mencatat ujung mana yang tersambung.",
+    "via": {
+      "label": "cp-algorithms: Broken profile",
+      "url": "https://cp-algorithms.com/dynamic_programming/profile-dynamics.html"
+    }
+  },
+  {
+    "name": "Compound Escape",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=949",
+    "judge": "USACO Platinum",
+    "level": 4,
+    "note": "Graf berbentuk kisi yang panjang dan tipis, dengan keadaan yang juga mencatat keterhubungan.",
+    "via": {
+      "label": "USACO Guide: DP on Broken Profile",
+      "url": "https://usaco.guide/adv/dp-broken-profile"
+    }
+  }
+]
