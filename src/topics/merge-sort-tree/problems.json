@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Range Interval Queries",
+    "url": "https://cses.fi/problemset/task/3163",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Banyak angka bernilai c sampai d di rentang: selisih dua pertanyaan seperti di panggung.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/3163"
+    }
+  },
+  {
+    "name": "K-query",
+    "url": "https://www.spoj.com/problems/KQUERY",
+    "judge": "SPOJ",
+    "level": 1,
+    "note": "Banyak angka yang lebih besar dari k di rentang.",
+    "via": {
+      "label": "USACO Guide: Wavelet Tree",
+      "url": "https://usaco.guide/adv/wavelet"
+    }
+  },
+  {
+    "name": "Smaller Sum",
+    "url": "https://atcoder.jp/contests/abc339/tasks/abc339_g",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Yang diminta jumlahnya, bukan banyaknya: simpan juga prefix sum di tiap simpul.",
+    "via": {
+      "label": "USACO Guide: Wavelet Tree",
+      "url": "https://usaco.guide/adv/wavelet"
+    }
+  },
+  {
+    "name": "Rectangle Sum",
+    "url": "https://judge.yosupo.jp/problem/rectangle_sum",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Titik berbobot di persegi panjang: urutkan titik menurut x, daftar terurut menurut y.",
+    "via": {
+      "label": "USACO Guide: Wavelet Tree",
+      "url": "https://usaco.guide/adv/wavelet"
+    }
+  },
+  {
+    "name": "Range K-th Smallest",
+    "url": "https://judge.yosupo.jp/problem/range_kth_smallest",
+    "judge": "Library Checker",
+    "level": 3,
+    "note": "Dibalik: pohonnya di atas nilai, dan daftarnya berisi indeks. Turun ke kiri atau ke kanan.",
+    "via": {
+      "label": "USACO Guide: Wavelet Tree",
+      "url": "https://usaco.guide/adv/wavelet"
+    }
+  }
+]

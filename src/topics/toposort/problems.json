@@ -1,0 +1,116 @@
+[
+  {
+    "name": "Course Schedule",
+    "url": "https://cses.fi/problemset/task/1679",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Topological Sort",
+      "url": "https://usaco.guide/gold/toposort"
+    }
+  },
+  {
+    "name": "Longest Flight Route",
+    "url": "https://cses.fi/problemset/task/1680",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Jalur terpanjang: isi DP menurut urutan topologis.",
+    "via": {
+      "label": "USACO Guide: Topological Sort",
+      "url": "https://usaco.guide/gold/toposort"
+    }
+  },
+  {
+    "name": "Game Routes",
+    "url": "https://cses.fi/problemset/task/1681",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Banyak jalur dari 1 ke n, dengan urutan yang sama.",
+    "via": {
+      "label": "USACO Guide: Topological Sort",
+      "url": "https://usaco.guide/gold/toposort"
+    }
+  },
+  {
+    "name": "Fox And Names",
+    "url": "https://codeforces.com/contest/510/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Bangun panahnya dari pasangan kata yang bersebelahan.",
+    "via": {
+      "label": "USACO Guide: Topological Sort",
+      "url": "https://usaco.guide/gold/toposort"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Substring",
+    "url": "https://codeforces.com/contest/919/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "DP untuk tiap huruf. Kalau ada siklus, jawabannya -1.",
+    "via": {
+      "label": "USACO Guide: Topological Sort",
+      "url": "https://usaco.guide/gold/toposort"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Milking Order",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=838",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "Binary search banyak aturan yang bisa dipenuhi, lalu urutan terkecil secara leksikografis.",
+    "via": {
+      "label": "USACO Guide: Topological Sort",
+      "url": "https://usaco.guide/gold/toposort"
+    }
+  },
+  {
+    "name": "Directing Edges",
+    "url": "https://codeforces.com/contest/1385/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Sebagian sisi belum berarah. Urutkan yang sudah berarah dulu, lalu arahkan sisanya.",
+    "via": {
+      "label": "USACO Guide: Topological Sort",
+      "url": "https://usaco.guide/gold/toposort"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Contingency Plan 2",
+    "url": "https://codeforces.com/contest/1906/problem/I",
+    "judge": "ICPC Jakarta 2023",
+    "level": 5,
+    "note": "Tambahkan panah sesedikit mungkin supaya urutan topologisnya tunggal.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2023",
+      "url": "https://competition.binus.ac.id/icpc2023/problem_analysis.pdf"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "E. Parallel Evolution",
+    "url": "https://codeforces.com/gym/101239#E",
+    "judge": "World Finals 2015 (Codeforces Gym)",
+    "level": 6,
+    "note": "Urutkan string menurut panjangnya, dan bagi menjadi dua rantai.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2015",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2015-ICPC-World-Finals/finals2015solutions.pdf"
+    }
+  },
+  {
+    "name": "F. Directing Rainfall",
+    "url": "https://codeforces.com/gym/102511#F",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Urutan topologis ruas garis, ditemukan dengan sweep line.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]

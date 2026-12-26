@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Dynamic Range Sum Queries",
+    "url": "https://cses.fi/problemset/task/1648",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Point Update Range Sum",
+      "url": "https://usaco.guide/gold/PURS"
+    }
+  },
+  {
+    "name": "Balanced Photo",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=693",
+    "judge": "USACO Gold",
+    "level": 1,
+    "note": "Untuk tiap sapi, hitung yang lebih tinggi di kirinya dan di kanannya.",
+    "via": {
+      "label": "USACO Guide: Point Update Range Sum",
+      "url": "https://usaco.guide/gold/PURS"
+    }
+  },
+  {
+    "name": "List Removals",
+    "url": "https://cses.fi/problemset/task/1749",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Cari elemen ke-k yang belum dihapus, dengan binary search di atas Fenwick.",
+    "via": {
+      "label": "USACO Guide: Point Update Range Sum",
+      "url": "https://usaco.guide/gold/PURS"
+    }
+  },
+  {
+    "name": "Salary Queries",
+    "url": "https://cses.fi/problemset/task/1144",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Fenwick di atas nilai, bukan posisi. Kompresi koordinat dulu.",
+    "via": {
+      "label": "USACO Guide: Point Update Range Sum",
+      "url": "https://usaco.guide/gold/PURS"
+    }
+  },
+  {
+    "name": "Distinct Values Queries",
+    "url": "https://cses.fi/problemset/task/1734",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Urutkan pertanyaan menurut ujung kanan, dan tandai hanya kemunculan terakhir tiap nilai.",
+    "via": {
+      "label": "USACO Guide: Point Update Range Sum",
+      "url": "https://usaco.guide/gold/PURS"
+    }
+  },
+  {
+    "name": "Subsequences",
+    "url": "https://codeforces.com/contest/597/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Satu Fenwick untuk tiap panjang subsequence.",
+    "via": {
+      "label": "cp-algorithms: Fenwick tree",
+      "url": "https://cp-algorithms.com/data_structures/fenwick.html"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Haircut",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1041",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Batasi semua nilai menjadi j, untuk setiap j. Inversi mana yang mulai dihitung?",
+    "via": {
+      "label": "USACO Guide: Point Update Range Sum",
+      "url": "https://usaco.guide/gold/PURS"
+    }
+  },
+  {
+    "name": "Microwavable Subsequence",
+    "url": "https://codeforces.com/contest/2045/problem/I",
+    "judge": "ICPC Jakarta 2024",
+    "level": 5,
+    "note": "Untuk tiap pasangan nilai, hitung pergantiannya. Yang diperlukan banyak nilai berbeda di sebuah rentang.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2024",
+      "url": "https://competition.binus.ac.id/icpc2024/problem_analysis.pdf"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "I. Triangles",
+    "url": "https://codeforces.com/gym/102482#I",
+    "judge": "World Finals 2018 (Codeforces Gym)",
+    "level": 6,
+    "note": "Untuk tiap titik, hitung ujung segitiga yang jangkauannya cukup.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2018",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2018-ICPC-World-Finals/finals2018solutions.pdf"
+    }
+  }
+]

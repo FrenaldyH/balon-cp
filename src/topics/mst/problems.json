@@ -1,0 +1,115 @@
+[
+  {
+    "name": "Road Reparation",
+    "url": "https://cses.fi/problemset/task/1675",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Minimum Spanning Trees",
+      "url": "https://usaco.guide/gold/mst"
+    }
+  },
+  {
+    "name": "Superbull",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=531",
+    "judge": "USACO Old Silver",
+    "level": 1,
+    "note": "Cari yang terbesar, bukan yang terkecil: urutkan terbalik.",
+    "via": {
+      "label": "USACO Guide: Minimum Spanning Trees",
+      "url": "https://usaco.guide/gold/mst"
+    }
+  },
+  {
+    "name": "Design Tutorial: Inverse the Problem",
+    "url": "https://codeforces.com/contest/472/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Kalau matriksnya memang jarak di tree, MST-nya adalah tree itu sendiri.",
+    "via": {
+      "label": "USACO Guide: Minimum Spanning Trees",
+      "url": "https://usaco.guide/gold/mst"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "GCD and MST",
+    "url": "https://codeforces.com/contest/1513/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Dari tiap elemen, melebar ke kiri dan kanan selama masih habis dibagi. Selebihnya sisi berbobot p.",
+    "via": {
+      "label": "USACO Guide: Minimum Spanning Trees",
+      "url": "https://usaco.guide/gold/mst"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Moo Network",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1211",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "Koordinat y sangat kecil, jadi tiap titik hanya punya sedikit tetangga yang berguna.",
+    "via": {
+      "label": "USACO Guide: Minimum Spanning Trees",
+      "url": "https://usaco.guide/gold/mst"
+    }
+  },
+  {
+    "name": "Fenced In",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=623",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Terlalu banyak sisi untuk ditulis satu per satu. Proses satu baris atau kolom pagar sekaligus.",
+    "via": {
+      "label": "USACO Guide: Minimum Spanning Trees",
+      "url": "https://usaco.guide/gold/mst"
+    }
+  },
+  {
+    "name": "Edges in MST",
+    "url": "https://codeforces.com/contest/160/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Bedakan sisi yang selalu, kadang, dan tidak pernah ada di MST. Butuh bridge.",
+    "via": {
+      "label": "cp-algorithms: Kruskal",
+      "url": "https://cp-algorithms.com/graph/mst_kruskal.html"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "B. Bicycle Tour",
+    "url": "https://qoj.ac/contest/989#B",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Sisi diurutkan menurut tanjakan, lalu dicari kapan tiap simpul masuk ke siklus.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "L. Increase the Toll Fees",
+    "url": "https://qoj.ac/contest/1109#L",
+    "judge": "ICPC Jakarta 2022 (QOJ)",
+    "level": 5,
+    "note": "Cari MST kedua tanpa sisi MST pertama, lalu naikkan tiap sisi lama sampai kalah dari jalur penggantinya.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2022",
+      "url": "https://competition.binus.ac.id/icpc2022/problem_analysis.pdf"
+    }
+  },
+  {
+    "name": "A. Asteroid Rangers",
+    "url": "https://codeforces.com/gym/101205#A",
+    "judge": "World Finals 2012 (Codeforces Gym)",
+    "level": 6,
+    "note": "Titiknya bergerak. MST hanya mungkin berubah saat urutan panjang dua sisi bertukar.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2012",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2012-ICPC-World-Finals/finals2012solutions.pdf"
+    }
+  }
+]

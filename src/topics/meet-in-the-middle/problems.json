@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Meet in the Middle",
+    "url": "https://cses.fi/problemset/task/1628",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, dengan n sampai 40.",
+    "via": {
+      "label": "USACO Guide: (Optional) Meet In The Middle",
+      "url": "https://usaco.guide/gold/meet-in-the-middle"
+    }
+  },
+  {
+    "name": "Maximum Subsequence",
+    "url": "https://codeforces.com/contest/888/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Yang dimaksimalkan jumlah modulo m. Pasangan terbaiknya ada di dua tempat saja.",
+    "via": {
+      "label": "USACO Guide: (Optional) Meet In The Middle",
+      "url": "https://usaco.guide/gold/meet-in-the-middle"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Robot Instructions",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1207",
+    "judge": "USACO Silver",
+    "level": 2,
+    "note": "Jumlahnya berupa titik (x, y), dan jawabannya dipisah menurut banyaknya perintah.",
+    "via": {
+      "label": "USACO Guide: (Optional) Meet In The Middle",
+      "url": "https://usaco.guide/gold/meet-in-the-middle"
+    }
+  },
+  {
+    "name": "Xor-Paths",
+    "url": "https://codeforces.com/contest/1006/problem/F",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Jalur di grid dari dua sudut, bertemu di diagonal tengah.",
+    "via": {
+      "label": "USACO Guide: (Optional) Meet In The Middle",
+      "url": "https://usaco.guide/gold/meet-in-the-middle"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Lizard Era: Beginning",
+    "url": "https://codeforces.com/contest/585/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Yang dicocokkan selisih antar pemain, bukan nilainya.",
+    "via": {
+      "label": "USACO Guide: (Optional) Meet In The Middle",
+      "url": "https://usaco.guide/gold/meet-in-the-middle"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "Prime Gift",
+    "url": "https://codeforces.com/contest/912/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Bagi bilangan primanya menjadi dua kelompok, lalu binary search jawabannya dengan dua pointer.",
+    "via": {
+      "label": "USACO Guide: (Optional) Meet In The Middle",
+      "url": "https://usaco.guide/gold/meet-in-the-middle"
+    },
+    "rating": 2400
+  }
+]

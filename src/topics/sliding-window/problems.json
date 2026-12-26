@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Sliding Window Minimum",
+    "url": "https://cses.fi/problemset/task/3221",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis algoritma di panggung, dengan minimum.",
+    "via": {
+      "label": "cp-algorithms: Minimum stack and queue",
+      "url": "https://cp-algorithms.com/data_structures/stack_queue_modification.html"
+    }
+  },
+  {
+    "name": "Playlist",
+    "url": "https://cses.fi/problemset/task/1141",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Jendelanya memanjang selama semua lagunya berbeda. Simpan kemunculan terakhir tiap lagu.",
+    "via": {
+      "label": "USACO Guide: Sliding Window",
+      "url": "https://usaco.guide/gold/sliding-window"
+    }
+  },
+  {
+    "name": "Distinct Values Subarrays II",
+    "url": "https://cses.fi/problemset/task/2428",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Paling banyak k nilai berbeda: hitung kemunculan tiap nilai di dalam jendela.",
+    "via": {
+      "label": "USACO Guide: Sliding Window",
+      "url": "https://usaco.guide/gold/sliding-window"
+    }
+  },
+  {
+    "name": "Longest k-Good Segment",
+    "url": "https://codeforces.com/contest/616/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Sama, tapi yang dicari segmen terpanjang.",
+    "via": {
+      "label": "USACO Guide: Sliding Window",
+      "url": "https://usaco.guide/gold/sliding-window"
+    },
+    "rating": 1600
+  },
+  {
+    "name": "Mex Min",
+    "url": "https://atcoder.jp/contests/abc194/tasks/abc194_e",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Mex tiap jendela. Kapan sebuah nilai hilang dari jendela?",
+    "via": {
+      "label": "USACO Guide: Sliding Window",
+      "url": "https://usaco.guide/gold/sliding-window"
+    }
+  },
+  {
+    "name": "Maximum Subarray Sum II",
+    "url": "https://cses.fi/problemset/task/1644",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Jendela berjalan di atas prefix sum: cari prefix terkecil di antara dua batas panjang.",
+    "via": {
+      "label": "USACO Guide: Sliding Window",
+      "url": "https://usaco.guide/gold/sliding-window"
+    }
+  },
+  {
+    "name": "Sliding Window Median",
+    "url": "https://cses.fi/problemset/task/1076",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Median jendela: dua multiset yang dijaga seimbang.",
+    "via": {
+      "label": "USACO Guide: Sliding Window",
+      "url": "https://usaco.guide/gold/sliding-window"
+    }
+  },
+  {
+    "name": "Haybale Feast",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=767",
+    "judge": "USACO Gold",
+    "level": 4,
+    "note": "Cari jendela yang jumlahnya cukup, lalu kecilkan nilai terbesarnya.",
+    "via": {
+      "label": "USACO Guide: Sliding Window",
+      "url": "https://usaco.guide/gold/sliding-window"
+    }
+  }
+]

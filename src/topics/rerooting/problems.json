@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Tree Distances II",
+    "url": "https://cses.fi/problemset/task/1133",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "CSES: naskah soal",
+      "url": "https://cses.fi/problemset/task/1133"
+    }
+  },
+  {
+    "name": "Tree Distances I",
+    "url": "https://cses.fi/problemset/task/1132",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Yang disimpan maksimum, jadi butuh dua anak terbaik.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Solving For All Roots",
+      "url": "https://usaco.guide/gold/all-roots"
+    }
+  },
+  {
+    "name": "Directory Traversal",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=814",
+    "judge": "USACO Gold",
+    "level": 2,
+    "note": "Panjang nama berkas menggantikan jarak. Yang masuk folder dan yang keluar berubah berbeda.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Solving For All Roots",
+      "url": "https://usaco.guide/gold/all-roots"
+    }
+  },
+  {
+    "name": "Tree Painting",
+    "url": "https://codeforces.com/contest/1187/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Pilih simpul awal terbaik. Nilainya jumlah ukuran subtree.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Solving For All Roots",
+      "url": "https://usaco.guide/gold/all-roots"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Subtree",
+    "url": "https://atcoder.jp/contests/dp/tasks/dp_v",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Hasil kali modulo M tanpa invers: prefix dan suffix dari anak-anaknya.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Solving For All Roots",
+      "url": "https://usaco.guide/gold/all-roots"
+    }
+  },
+  {
+    "name": "2017 - Hard route",
+    "url": "https://oj.uz/problem/view/IZhO17_road",
+    "judge": "IZhO",
+    "level": 4,
+    "note": "Tiga cabang terdalam dari tiap simpul, dan banyaknya cara.",
+    "via": {
+      "label": "USACO Guide: DP on Trees - Solving For All Roots",
+      "url": "https://usaco.guide/gold/all-roots"
+    }
+  }
+]

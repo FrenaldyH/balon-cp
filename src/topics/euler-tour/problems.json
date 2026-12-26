@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Subtree Queries",
+    "url": "https://cses.fi/problemset/task/1137",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung, dengan nilai yang berubah: pakai Fenwick tree.",
+    "via": {
+      "label": "USACO Guide: (Optional) Euler Tour Technique",
+      "url": "https://usaco.guide/gold/tree-euler"
+    }
+  },
+  {
+    "name": "Path Queries",
+    "url": "https://cses.fi/problemset/task/1138",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Dibalik: mengubah simpul v memengaruhi seluruh subtree v.",
+    "via": {
+      "label": "USACO Guide: (Optional) Euler Tour Technique",
+      "url": "https://usaco.guide/gold/tree-euler"
+    }
+  },
+  {
+    "name": "Promotion Counting",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=696",
+    "judge": "USACO Platinum",
+    "level": 2,
+    "note": "Banyak nilai lebih besar di subtree: masukkan simpul dari yang terbesar.",
+    "via": {
+      "label": "USACO Guide: (Optional) Euler Tour Technique",
+      "url": "https://usaco.guide/gold/tree-euler"
+    }
+  },
+  {
+    "name": "Count Descendants",
+    "url": "https://atcoder.jp/contests/abc202/tasks/abc202_e",
+    "judge": "AtCoder",
+    "level": 2,
+    "note": "Kelompokkan waktu masuk menurut kedalaman, lalu binary search.",
+    "via": {
+      "label": "USACO Guide: (Optional) Euler Tour Technique",
+      "url": "https://usaco.guide/gold/tree-euler"
+    }
+  },
+  {
+    "name": "Distinct Colors",
+    "url": "https://cses.fi/problemset/task/1139",
+    "judge": "CSES",
+    "level": 3,
+    "note": "Warna berbeda di subtree menjadi nilai berbeda di rentang.",
+    "via": {
+      "label": "USACO Guide: (Optional) Euler Tour Technique",
+      "url": "https://usaco.guide/gold/tree-euler"
+    }
+  },
+  {
+    "name": "Bessie's Snow Cow",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=973",
+    "judge": "USACO Platinum",
+    "level": 4,
+    "note": "Simpan hanya simpul berwarna yang paling atas, dalam satu set per warna.",
+    "via": {
+      "label": "USACO Guide: (Optional) Euler Tour Technique",
+      "url": "https://usaco.guide/gold/tree-euler"
+    }
+  },
+  {
+    "name": "2009 - Regions",
+    "url": "https://oj.uz/problem/view/IOI09_regions",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Dua cara menghitung pasangan wilayah, dipilih menurut ukurannya.",
+    "via": {
+      "label": "USACO Guide: (Optional) Euler Tour Technique",
+      "url": "https://usaco.guide/gold/tree-euler"
+    }
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Small Multiple",
+    "url": "https://atcoder.jp/contests/arc084/tasks/arc084_b",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Simpulnya sisa pembagian: kali 10 gratis, tambah 1 berbiaya 1.",
+    "via": {
+      "label": "USACO Guide: Shortest Paths with Unweighted Edges",
+      "url": "https://usaco.guide/gold/unweighted-shortest-paths"
+    }
+  },
+  {
+    "name": "2013 - Tracks in the Snow",
+    "url": "https://oj.uz/problem/view/BOI13_tracks",
+    "judge": "Baltic OI",
+    "level": 1,
+    "note": "Pindah ke jejak yang sama gratis, ke jejak lain berbiaya 1.",
+    "via": {
+      "label": "USACO Guide: Shortest Paths with Unweighted Edges",
+      "url": "https://usaco.guide/gold/unweighted-shortest-paths"
+    }
+  },
+  {
+    "name": "Labyrinth",
+    "url": "https://codeforces.com/contest/1063/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Langkah ke satu arah berbiaya, arah lain gratis. Banyak langkah ke kiri menentukan banyak langkah ke kanan.",
+    "via": {
+      "label": "cp-algorithms: 0-1 BFS",
+      "url": "https://cp-algorithms.com/graph/01_bfs.html"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Chamber of Secrets",
+    "url": "https://codeforces.com/contest/173/problem/B",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Simpulnya baris dan kolom, bukan sel.",
+    "via": {
+      "label": "cp-algorithms: 0-1 BFS",
+      "url": "https://cp-algorithms.com/graph/01_bfs.html"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Olya and Energy Drinks",
+    "url": "https://codeforces.com/contest/877/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Sekali lari bisa beberapa sel sejauh k. Perhatikan kapan sebuah arah boleh dihentikan.",
+    "via": {
+      "label": "cp-algorithms: 0-1 BFS",
+      "url": "https://cp-algorithms.com/graph/01_bfs.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Three States",
+    "url": "https://codeforces.com/contest/590/problem/C",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Jalankan dari tiga negara, lalu coba tiap sel sebagai titik temu.",
+    "via": {
+      "label": "cp-algorithms: 0-1 BFS",
+      "url": "https://cp-algorithms.com/graph/01_bfs.html"
+    },
+    "rating": 2200
+  }
+]

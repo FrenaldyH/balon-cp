@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Shortest Routes II",
+    "url": "https://cses.fi/problemset/task/1672",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung. Hati-hati dengan sisi kembar.",
+    "via": {
+      "label": "USACO Guide: Shortest Paths with Non-Negative Edge Weights",
+      "url": "https://usaco.guide/gold/shortest-paths"
+    }
+  },
+  {
+    "name": "String Problem",
+    "url": "https://codeforces.com/contest/33/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Simpulnya 26 huruf. Untuk tiap posisi, coba semua huruf sebagai titik temu.",
+    "via": {
+      "label": "cp-algorithms: Floyd-Warshall",
+      "url": "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html"
+    },
+    "rating": 1800
+  },
+  {
+    "name": "Greg and Graph",
+    "url": "https://codeforces.com/contest/295/problem/B",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Simpul dihapus satu per satu. Baca terbalik: simpul ditambahkan, persis perulangan k.",
+    "via": {
+      "label": "cp-algorithms: Floyd-Warshall",
+      "url": "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Roads in Berland",
+    "url": "https://codeforces.com/contest/25/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Satu sisi baru ditambahkan. Cukup coba semua pasangan lewat sisi itu, O(n²).",
+    "via": {
+      "label": "cp-algorithms: Floyd-Warshall",
+      "url": "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html"
+    },
+    "rating": 1900
+  },
+  {
+    "name": "Moortal Cowmbat",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=971",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "Biaya mengubah huruf lewat huruf perantara, lalu DP per blok.",
+    "via": {
+      "label": "USACO Guide: Shortest Paths with Non-Negative Edge Weights",
+      "url": "https://usaco.guide/gold/shortest-paths"
+    }
+  },
+  {
+    "name": "Traveling Graph",
+    "url": "https://codeforces.com/contest/21/problem/D",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Lewati semua sisi dan kembali. Simpul berderajat ganjil dipasangkan dengan bitmask DP.",
+    "via": {
+      "label": "cp-algorithms: Floyd-Warshall",
+      "url": "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "I. Secret Chamber at Mount Rushmore",
+    "url": "https://codeforces.com/gym/101471#I",
+    "judge": "World Finals 2017 (Codeforces Gym)",
+    "level": 6,
+    "note": "Yang dicari hanya \"bisa atau tidak\" antara dua huruf.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2017",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2017-ICPC-World-Finals/finals2017solutions.pdf"
+    }
+  }
+]

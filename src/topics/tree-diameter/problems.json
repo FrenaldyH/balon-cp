@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Tree Diameter",
+    "url": "https://cses.fi/problemset/task/1131",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: (Optional) Tree Diameter",
+      "url": "https://usaco.guide/gold/tree-diameter"
+    }
+  },
+  {
+    "name": "Tree Distances I",
+    "url": "https://cses.fi/problemset/task/1132",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Untuk tiap simpul, yang terjauh selalu salah satu ujung diameter.",
+    "via": {
+      "label": "USACO Guide: (Optional) Tree Diameter",
+      "url": "https://usaco.guide/gold/tree-diameter"
+    }
+  },
+  {
+    "name": "PolandBall and Forest",
+    "url": "https://codeforces.com/contest/755/problem/C",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Tiap simpul menunjuk yang terjauh darinya. Hitung pohonnya dari ujung-ujung itu.",
+    "via": {
+      "label": "USACO Guide: (Optional) Tree Diameter",
+      "url": "https://usaco.guide/gold/tree-diameter"
+    },
+    "rating": 1300
+  },
+  {
+    "name": "Exactly K Steps",
+    "url": "https://atcoder.jp/contests/abc267/tasks/abc267_f",
+    "judge": "AtCoder",
+    "level": 3,
+    "note": "Kalau simpul berjarak k ada, pasti ada juga di arah salah satu ujung diameter.",
+    "via": {
+      "label": "USACO Guide: (Optional) Tree Diameter",
+      "url": "https://usaco.guide/gold/tree-diameter"
+    }
+  },
+  {
+    "name": "Minimize the Diameter",
+    "url": "https://codeforces.com/gym/104536/problem/F",
+    "judge": "CF",
+    "level": 3,
+    "note": "Bagaimana diameternya berubah kalau tree-nya diubah?",
+    "via": {
+      "label": "USACO Guide: (Optional) Tree Diameter",
+      "url": "https://usaco.guide/gold/tree-diameter"
+    }
+  }
+]

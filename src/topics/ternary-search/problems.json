@@ -1,0 +1,117 @@
+[
+  {
+    "name": "New Bakery",
+    "url": "https://codeforces.com/contest/1978/problem/B",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Keuntungannya naik lalu turun terhadap banyak roti bonus. Bisa juga dengan rumus.",
+    "via": {
+      "label": "cp-algorithms: Ternary search",
+      "url": "https://cp-algorithms.com/num_methods/ternary_search.html"
+    },
+    "rating": 800
+  },
+  {
+    "name": "Freefall",
+    "url": "https://atcoder.jp/contests/abc279/tasks/abc279_d",
+    "judge": "AtCoder",
+    "level": 1,
+    "note": "Turun lalu naik terhadap banyak kali tombol ditekan. Cari di bilangan bulat.",
+    "via": {
+      "label": "USACO Guide: Optimizing Unimodal Functions",
+      "url": "https://usaco.guide/gold/ternary-search"
+    }
+  },
+  {
+    "name": "Devu and his Brother",
+    "url": "https://codeforces.com/contest/439/problem/D",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Jumlah biaya dua array terhadap satu batas.",
+    "via": {
+      "label": "cp-algorithms: Ternary search",
+      "url": "https://cp-algorithms.com/num_methods/ternary_search.html"
+    },
+    "rating": 1700
+  },
+  {
+    "name": "Haybale Distribution",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1355",
+    "judge": "USACO Gold",
+    "level": 2,
+    "note": "Biaya ke kiri dan ke kanan berbeda. Hitung f(y) dengan prefix sum.",
+    "via": {
+      "label": "USACO Guide: Optimizing Unimodal Functions",
+      "url": "https://usaco.guide/gold/ternary-search"
+    }
+  },
+  {
+    "name": "Weakness and Poorness",
+    "url": "https://codeforces.com/contest/578/problem/C",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Nilai mutlak subarray terbesar, setelah semua elemen dikurangi x pecahan.",
+    "via": {
+      "label": "cp-algorithms: Ternary search",
+      "url": "https://cp-algorithms.com/num_methods/ternary_search.html"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "Restorer Distance",
+    "url": "https://codeforces.com/contest/1355/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Biaya terhadap tinggi akhir. Pindah mungkin lebih murah daripada menambah dan mengurangi.",
+    "via": {
+      "label": "cp-algorithms: Ternary search",
+      "url": "https://cp-algorithms.com/num_methods/ternary_search.html"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Simple Skewness",
+    "url": "https://codeforces.com/contest/626/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Untuk tiap median, tentukan berapa elemen yang diambil dari kedua sisi.",
+    "via": {
+      "label": "USACO Guide: Optimizing Unimodal Functions",
+      "url": "https://usaco.guide/gold/ternary-search"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "B. Asteroids",
+    "url": "https://codeforces.com/gym/101239#B",
+    "judge": "World Finals 2015 (Codeforces Gym)",
+    "level": 6,
+    "note": "Luas irisan dua poligon yang bergerak.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2015",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2015-ICPC-World-Finals/finals2015solutions.pdf"
+    }
+  },
+  {
+    "name": "D. Carl's Vacation",
+    "url": "https://codeforces.com/gym/105255#D",
+    "judge": "World Finals 2023 (Codeforces Gym)",
+    "level": 6,
+    "note": "Jalur semut di dua limas, ditentukan dua sudut.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2023",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2023-ICPC-World-Finals/finals2023solutions.pdf"
+    }
+  },
+  {
+    "name": "C. Bride of Pipe Stream",
+    "url": "https://github.com/icpcarchive/icpcarchive.github.io/blob/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-problems.pdf#C",
+    "judge": "World Finals 2025 (naskah soal, PDF)",
+    "level": 6,
+    "note": "Ternary search di dalam ternary search.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2025",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2025-ICPC-World-Finals/2025-ICPC-Solutions.pdf"
+    }
+  }
+]
