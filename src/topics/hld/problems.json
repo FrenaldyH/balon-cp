@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Path Queries II",
+    "url": "https://cses.fi/problemset/task/2134",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Ubah nilai simpul, tanya maksimum di jalur.",
+    "via": {
+      "label": "USACO Guide: Heavy-Light Decomposition",
+      "url": "https://usaco.guide/plat/hld"
+    }
+  },
+  {
+    "name": "Cow Land",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=921",
+    "judge": "USACO Gold",
+    "level": 1,
+    "note": "Ubah nilai simpul, tanya XOR di jalur.",
+    "via": {
+      "label": "USACO Guide: Heavy-Light Decomposition",
+      "url": "https://usaco.guide/plat/hld"
+    }
+  },
+  {
+    "name": "Grass Planting",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=102",
+    "judge": "USACO Old Gold",
+    "level": 2,
+    "note": "Tambah ke semua sisi di jalur, tanya satu sisi.",
+    "via": {
+      "label": "USACO Guide: Heavy-Light Decomposition",
+      "url": "https://usaco.guide/plat/hld"
+    }
+  },
+  {
+    "name": "Vertex Set Path Composite",
+    "url": "https://judge.yosupo.jp/problem/vertex_set_path_composite",
+    "judge": "Library Checker",
+    "level": 2,
+    "note": "Gabungan fungsi, jadi arah jalurnya penting.",
+    "via": {
+      "label": "USACO Guide: Heavy-Light Decomposition",
+      "url": "https://usaco.guide/plat/hld"
+    }
+  },
+  {
+    "name": "Milk Visits",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=970",
+    "judge": "USACO Gold",
+    "level": 3,
+    "note": "Adakah jenis susu tertentu di sebuah jalur?",
+    "via": {
+      "label": "USACO Guide: Heavy-Light Decomposition",
+      "url": "https://usaco.guide/plat/hld"
+    }
+  },
+  {
+    "name": "Tree or not Tree",
+    "url": "https://codeforces.com/contest/117/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Graf dengan satu cycle: cycle-nya ditangani terpisah.",
+    "via": {
+      "label": "cp-algorithms: Heavy-light decomposition",
+      "url": "https://cp-algorithms.com/graph/hld.html"
+    },
+    "rating": 2900
+  },
+  {
+    "name": "The Tree",
+    "url": "https://codeforces.com/contest/1017/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Simpul hitam yang menularkan warna ke bawah.",
+    "via": {
+      "label": "USACO Guide: Heavy-Light Decomposition",
+      "url": "https://usaco.guide/plat/hld"
+    },
+    "rating": 3200
+  },
+  {
+    "name": "2018 - Cats or Dogs",
+    "url": "https://oj.uz/problem/view/JOI18_catdog",
+    "judge": "JOI",
+    "level": 4,
+    "note": "DP di tree dengan perubahan, digabung sepanjang rantai.",
+    "via": {
+      "label": "USACO Guide: Heavy-Light Decomposition",
+      "url": "https://usaco.guide/plat/hld"
+    }
+  },
+  {
+    "name": "Christmas Tree Un-decoration",
+    "url": "https://codeforces.com/contest/2206/problem/D",
+    "judge": "ICPC Asia Pacific Championship 2026",
+    "level": 5,
+    "note": "DP di tree dengan perubahan: jaga sumbangan anak ringan, naik per rantai.",
+    "via": {
+      "label": "Pembahasan resmi Asia Pacific Championship 2026",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/Asia-Pacific/ICPC-Asia-Pacific-Championship/2026-ICPC-Asia-Pacific-Championship/solutions.pdf"
+    },
+    "rating": 2600
+  }
+]

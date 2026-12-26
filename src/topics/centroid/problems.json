@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Finding a Centroid",
+    "url": "https://cses.fi/problemset/task/2079",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Hanya mencari centroid pertama.",
+    "via": {
+      "label": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid"
+    }
+  },
+  {
+    "name": "Ciel the Commander",
+    "url": "https://codeforces.com/contest/321/problem/C",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Beri tiap simpul huruf menurut tingkatnya.",
+    "via": {
+      "label": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid"
+    },
+    "rating": 2100
+  },
+  {
+    "name": "Fixed-Length Paths I",
+    "url": "https://cses.fi/problemset/task/2080",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Banyak jalur dengan tepat k sisi.",
+    "via": {
+      "label": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid"
+    }
+  },
+  {
+    "name": "Fixed-Length Paths II",
+    "url": "https://cses.fi/problemset/task/2081",
+    "judge": "CSES",
+    "level": 2,
+    "note": "Panjang jalurnya di antara dua batas, jadi butuh Fenwick tree.",
+    "via": {
+      "label": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid"
+    }
+  },
+  {
+    "name": "Xenia and Tree",
+    "url": "https://codeforces.com/contest/342/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Simpul merah terdekat, sambil warnanya berubah.",
+    "via": {
+      "label": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid"
+    },
+    "rating": 2400
+  },
+  {
+    "name": "2011 - Race",
+    "url": "https://oj.uz/problem/view/IOI11_race",
+    "judge": "IOI",
+    "level": 3,
+    "note": "Jalur berbobot tepat K dengan sisi paling sedikit.",
+    "via": {
+      "label": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid"
+    }
+  },
+  {
+    "name": "New Barns",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=817",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Simpul terus ditambah, dan ditanya jarak terjauh.",
+    "via": {
+      "label": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid"
+    }
+  },
+  {
+    "name": "Digit Tree",
+    "url": "https://codeforces.com/contest/715/problem/C",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Angka di jalur harus habis dibagi M. Butuh invers modular.",
+    "via": {
+      "label": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid"
+    },
+    "rating": 2700
+  },
+  {
+    "name": "Double Tree",
+    "url": "https://codeforces.com/contest/1140/problem/G",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Dua tree kembar yang saling terhubung, dengan DP kecil di tiap tingkat.",
+    "via": {
+      "label": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid"
+    },
+    "rating": 2700
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Qpwoeirut and Vertices",
+    "url": "https://codeforces.com/contest/1706/problem/E",
+    "judge": "Codeforces",
+    "level": 1,
+    "note": "Bobot sisi adalah nomornya. Cari sisi pertama yang menghubungkan l sampai r.",
+    "via": {
+      "label": "USACO Guide: Kruskal Reconstruction Tree",
+      "url": "https://usaco.guide/plat/kruskal-tree"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "TULIPS",
+    "url": "https://www.codechef.com/problems/TULIPS",
+    "judge": "CodeChef",
+    "level": 2,
+    "note": "Persis pertanyaan di panggung, tapi bunganya habis dipetik dan tumbuh lagi.",
+    "via": {
+      "label": "USACO Guide: Kruskal Reconstruction Tree",
+      "url": "https://usaco.guide/plat/kruskal-tree"
+    }
+  },
+  {
+    "name": "Graph and Queries",
+    "url": "https://codeforces.com/contest/1416/problem/D",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Proses dari belakang, lalu cari maksimum di sebuah subtree.",
+    "via": {
+      "label": "USACO Guide: Kruskal Reconstruction Tree",
+      "url": "https://usaco.guide/plat/kruskal-tree"
+    },
+    "rating": 2600
+  },
+  {
+    "name": "Swapping Cities",
+    "url": "https://qoj.ac/problem/436",
+    "judge": "APIO",
+    "level": 3,
+    "note": "Dua mobil bertukar tempat: komponennya tidak boleh berupa jalur saja.",
+    "via": {
+      "label": "USACO Guide: Kruskal Reconstruction Tree",
+      "url": "https://usaco.guide/plat/kruskal-tree"
+    }
+  },
+  {
+    "name": "Groceries in Meteor Town",
+    "url": "https://codeforces.com/contest/1628/problem/E",
+    "judge": "Codeforces",
+    "level": 4,
+    "note": "Warna simpul berubah per rentang. Yang dicari LCA dari semua simpul putih.",
+    "via": {
+      "label": "USACO Guide: Kruskal Reconstruction Tree",
+      "url": "https://usaco.guide/plat/kruskal-tree"
+    },
+    "rating": 3100
+  },
+  {
+    "name": "Werewolf",
+    "url": "https://qoj.ac/problem/2744",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Dua pohon, satu untuk tiap arah batas, lalu hitungan titik di persegi panjang.",
+    "via": {
+      "label": "USACO Guide: Kruskal Reconstruction Tree",
+      "url": "https://usaco.guide/plat/kruskal-tree"
+    }
+  }
+]

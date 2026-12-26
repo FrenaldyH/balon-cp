@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Distinct Colors",
+    "url": "https://cses.fi/problemset/task/1139",
+    "judge": "CSES",
+    "level": 1,
+    "note": "Persis soal di panggung.",
+    "via": {
+      "label": "USACO Guide: Small-To-Large Merging",
+      "url": "https://usaco.guide/plat/merging"
+    }
+  },
+  {
+    "name": "Lomsat gelral",
+    "url": "https://codeforces.com/contest/600/problem/E",
+    "judge": "Codeforces",
+    "level": 2,
+    "note": "Warna terbanyak di tiap subtree: jaga juga hitungannya.",
+    "via": {
+      "label": "USACO Guide: Small-To-Large Merging",
+      "url": "https://usaco.guide/plat/merging"
+    },
+    "rating": 2300
+  },
+  {
+    "name": "Promotion Counting",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=696",
+    "judge": "USACO Platinum",
+    "level": 2,
+    "note": "Banyak bawahan yang lebih hebat dari atasannya.",
+    "via": {
+      "label": "USACO Guide: Small-To-Large Merging",
+      "url": "https://usaco.guide/plat/merging"
+    }
+  },
+  {
+    "name": "Disruption",
+    "url": "https://usaco.org/index.php?page=viewproblem2&cpid=842",
+    "judge": "USACO Platinum",
+    "level": 3,
+    "note": "Jalan pengganti termurah untuk tiap sisi tree.",
+    "via": {
+      "label": "USACO Guide: Small-To-Large Merging",
+      "url": "https://usaco.guide/plat/merging"
+    }
+  },
+  {
+    "name": "Count Paths",
+    "url": "https://codeforces.com/contest/1923/problem/E",
+    "judge": "Codeforces",
+    "level": 3,
+    "note": "Jalur yang kedua ujungnya sewarna, tanpa warna itu di tengahnya.",
+    "via": {
+      "label": "USACO Guide: Small-To-Large Merging",
+      "url": "https://usaco.guide/plat/merging"
+    },
+    "rating": 2000
+  },
+  {
+    "name": "2011 - Race",
+    "url": "https://oj.uz/problem/view/IOI11_race",
+    "judge": "IOI",
+    "level": 4,
+    "note": "Jalur berbobot tepat K dengan sisi paling sedikit. Kumpulannya digeser saat naik.",
+    "via": {
+      "label": "USACO Guide: Small-To-Large Merging",
+      "url": "https://usaco.guide/plat/merging"
+    }
+  },
+  {
+    "name": "2020 - Joitter",
+    "url": "https://oj.uz/problem/view/JOI20_joitter2",
+    "judge": "JOI",
+    "level": 4,
+    "note": "Kelompok yang saling mengikuti bergabung terus-menerus.",
+    "via": {
+      "label": "USACO Guide: Small-To-Large Merging",
+      "url": "https://usaco.guide/plat/merging"
+    }
+  },
+  {
+    "name": "B. Bicycle Tour",
+    "url": "https://qoj.ac/contest/989#B",
+    "judge": "ICPC Jakarta 2021 (QOJ)",
+    "level": 5,
+    "note": "Setelah MST, tiap simpul mencari sisi pertama yang membuatnya masuk ke cycle.",
+    "via": {
+      "label": "Pembahasan resmi ICPC Jakarta 2021",
+      "url": "https://competition.binus.ac.id/icpc2021/icpc21jak-analysis.pdf"
+    }
+  },
+  {
+    "name": "H. Hobson’s Trains",
+    "url": "https://codeforces.com/gym/102511#H",
+    "judge": "World Finals 2019 (Codeforces Gym)",
+    "level": 6,
+    "note": "Salah satu cara di sketsa juri: gabungkan heap kecil ke heap besar.",
+    "via": {
+      "label": "Sketsa solusi juri World Finals 2019",
+      "url": "https://raw.githubusercontent.com/icpcarchive/icpcarchive.github.io/main/ICPC-World-Finals/2019-ICPC-World-Finals/finals2019solutions.pdf"
+    }
+  }
+]
